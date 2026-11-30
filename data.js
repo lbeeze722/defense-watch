@@ -1,5 +1,5 @@
 window.DASHBOARD_DATA = {
- "generatedAt": "2026-11-30T21:17:55.558421+00:00",
+ "generatedAt": "2026-11-30T21:23:27.980845+00:00",
  "threshold": 3.0,
  "verticalOrder": [
   "Prime Contractors",
@@ -248,8 +248,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 2.33,
-    "changePct": 0.53
+    "price": 2.34,
+    "changePct": 0.85
    },
    "relVol": 1.8,
    "avgVolume": 7798158,
@@ -410,8 +410,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 54.28,
-    "changePct": 0.02
+    "price": 54.27,
+    "changePct": 0.0
    },
    "relVol": 1.2,
    "avgVolume": 14631527,
@@ -491,8 +491,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 6.75,
-    "changePct": 0.3
+    "price": 6.78,
+    "changePct": 0.74
    },
    "relVol": 1.0,
    "avgVolume": 11924556,
@@ -653,8 +653,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 100.26,
-    "changePct": 0.0
+    "price": 99.15,
+    "changePct": -1.11
    },
    "relVol": 1.5,
    "avgVolume": 999455,
@@ -896,8 +896,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 366.46,
-    "changePct": 0.0
+    "price": 365.0,
+    "changePct": -0.4
    },
    "relVol": 1.4,
    "avgVolume": 1313245,
@@ -1378,28 +1378,28 @@ window.DASHBOARD_DATA = {
     219.72,
     220.56,
     221.2,
-    221.11
+    221.29
    ],
    "ext": {
     "label": "after-hours",
     "price": 221.29,
-    "changePct": 0.08
+    "changePct": 0.0
    },
-   "relVol": 2.1,
+   "relVol": 1.9,
    "avgVolume": 1951878,
    "symbol": "HWM",
    "name": "Howmet Aerospace",
    "vertical": "Engines & Suppliers",
    "description": "Engineered metal components \u2014 jet engine airfoils, fasteners, and titanium structures for commercial and defense aircraft.",
-   "price": 221.11,
+   "price": 221.29,
    "prevClose": 211.07,
-   "changePct": 4.76,
-   "volume": 4087933,
-   "dayHigh": 221.49,
+   "changePct": 4.84,
+   "volume": 3688718,
+   "dayHigh": 221.57,
    "dayLow": 217.325,
    "fiftyTwoWeekHigh": 310.0,
    "fiftyTwoWeekLow": 183.52,
-   "marketTime": 1796072400,
+   "marketTime": 1796072536,
    "news": [
     {
      "title": "Howmet Aerospace Inc. (HWM) Stock Price, News, Quote & History - Yahoo! Finance Canada",
@@ -1868,8 +1868,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 4.03,
-    "changePct": 0.29
+    "price": 4.05,
+    "changePct": 0.75
    },
    "relVol": 1.2,
    "avgVolume": 21567596,
@@ -2105,8 +2105,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 171.04,
-    "changePct": 1.57
+    "price": 171.0,
+    "changePct": 1.55
    },
    "relVol": 1.7,
    "avgVolume": 17961136,
@@ -2181,28 +2181,29 @@ window.DASHBOARD_DATA = {
     83.0,
     82.75,
     82.95,
-    83.1
+    83.1,
+    83.13
    ],
    "ext": {
     "label": "after-hours",
     "price": 83.13,
-    "changePct": 0.04
+    "changePct": 0.0
    },
-   "relVol": 8.4,
+   "relVol": 7.0,
    "avgVolume": 1513835,
    "symbol": "TXT",
    "name": "Textron",
    "vertical": "Engines & Suppliers",
    "description": "Bell helicopters (V-280 FLRAA winner), Cessna/Beechcraft aircraft, and Textron Systems unmanned/land platforms.",
-   "price": 83.1,
+   "price": 83.13,
    "prevClose": 80.88,
-   "changePct": 2.74,
-   "volume": 12714597,
+   "changePct": 2.78,
+   "volume": 10527530,
    "dayHigh": 83.24,
    "dayLow": 80.08,
    "fiftyTwoWeekHigh": 101.57,
    "fiftyTwoWeekLow": 71.87,
-   "marketTime": 1796072399,
+   "marketTime": 1796072548,
    "news": [
     {
      "title": "Textron Inc. (TXT) stock price, news, quote and history - Yahoo Finance Singapore",
@@ -2341,7 +2342,7 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 267.42,
+    "price": 267.41,
     "changePct": 0.0
    },
    "relVol": 2.6,
@@ -2416,8 +2417,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 610.65,
-    "changePct": 0.0
+    "price": 610.09,
+    "changePct": -0.09
    },
    "relVol": 3.3,
    "avgVolume": 728598,
@@ -2716,7 +2717,7 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 304.4,
+    "price": 304.39,
     "changePct": 0.0
    },
    "relVol": 1.8,
@@ -3073,8 +3074,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 87.31,
-    "changePct": 0.0
+    "price": 87.3,
+    "changePct": -0.01
    },
    "relVol": 2.5,
    "avgVolume": 1018554,
@@ -3298,8 +3299,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 130.76,
-    "changePct": 0.0
+    "price": 130.75,
+    "changePct": -0.01
    },
    "relVol": 2.5,
    "avgVolume": 500041,
@@ -3375,8 +3376,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 2.33,
-    "changePct": 0.53
+    "price": 2.34,
+    "changePct": 0.85
    },
    "relVol": 1.8,
    "avgVolume": 7798158,
@@ -3537,8 +3538,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 54.28,
-    "changePct": 0.02
+    "price": 54.27,
+    "changePct": 0.0
    },
    "relVol": 1.2,
    "avgVolume": 14631527,
@@ -3618,8 +3619,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 6.75,
-    "changePct": 0.3
+    "price": 6.78,
+    "changePct": 0.74
    },
    "relVol": 1.0,
    "avgVolume": 11924556,
@@ -3780,8 +3781,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 100.26,
-    "changePct": 0.0
+    "price": 99.15,
+    "changePct": -1.11
    },
    "relVol": 1.5,
    "avgVolume": 999455,
@@ -4023,8 +4024,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 366.46,
-    "changePct": 0.0
+    "price": 365.0,
+    "changePct": -0.4
    },
    "relVol": 1.4,
    "avgVolume": 1313245,
@@ -4505,28 +4506,28 @@ window.DASHBOARD_DATA = {
     219.72,
     220.56,
     221.2,
-    221.11
+    221.29
    ],
    "ext": {
     "label": "after-hours",
     "price": 221.29,
-    "changePct": 0.08
+    "changePct": 0.0
    },
-   "relVol": 2.1,
+   "relVol": 1.9,
    "avgVolume": 1951878,
    "symbol": "HWM",
    "name": "Howmet Aerospace",
    "vertical": "Engines & Suppliers",
    "description": "Engineered metal components \u2014 jet engine airfoils, fasteners, and titanium structures for commercial and defense aircraft.",
-   "price": 221.11,
+   "price": 221.29,
    "prevClose": 211.07,
-   "changePct": 4.76,
-   "volume": 4087933,
-   "dayHigh": 221.49,
+   "changePct": 4.84,
+   "volume": 3688718,
+   "dayHigh": 221.57,
    "dayLow": 217.325,
    "fiftyTwoWeekHigh": 310.0,
    "fiftyTwoWeekLow": 183.52,
-   "marketTime": 1796072400,
+   "marketTime": 1796072536,
    "news": [
     {
      "title": "Howmet Aerospace Inc. (HWM) Stock Price, News, Quote & History - Yahoo! Finance Canada",
@@ -4995,8 +4996,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 4.03,
-    "changePct": 0.29
+    "price": 4.05,
+    "changePct": 0.75
    },
    "relVol": 1.2,
    "avgVolume": 21567596,
