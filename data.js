@@ -1,5 +1,5 @@
 window.DASHBOARD_DATA = {
- "generatedAt": "2026-11-30T21:04:03.481194+00:00",
+ "generatedAt": "2026-11-30T21:09:36.408129+00:00",
  "threshold": 3.0,
  "verticalOrder": [
   "Prime Contractors",
@@ -248,8 +248,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 2.32,
-    "changePct": 0.0
+    "price": 2.33,
+    "changePct": 0.44
    },
    "relVol": 1.8,
    "avgVolume": 7798158,
@@ -329,8 +329,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 11.0,
-    "changePct": 0.36
+    "price": 11.05,
+    "changePct": 0.82
    },
    "relVol": 1.4,
    "avgVolume": 8791679,
@@ -410,8 +410,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 54.27,
-    "changePct": 0.0
+    "price": 54.48,
+    "changePct": 0.39
    },
    "relVol": 1.1,
    "avgVolume": 14631527,
@@ -490,8 +490,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 6.72,
-    "changePct": -0.15
+    "price": 6.74,
+    "changePct": 0.15
    },
    "relVol": 0.9,
    "avgVolume": 11924556,
@@ -650,8 +650,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 3.33,
-    "changePct": -0.31
+    "price": 3.34,
+    "changePct": 0.0
    },
    "relVol": 0.9,
    "avgVolume": 22634114,
@@ -731,8 +731,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 100.35,
-    "changePct": 0.09
+    "price": 100.26,
+    "changePct": 0.0
    },
    "relVol": 1.4,
    "avgVolume": 999455,
@@ -810,7 +810,11 @@ window.DASHBOARD_DATA = {
     61.59,
     61.55
    ],
-   "ext": null,
+   "ext": {
+    "label": "after-hours",
+    "price": 61.55,
+    "changePct": 0.0
+   },
    "relVol": 1.2,
    "avgVolume": 397152,
    "symbol": "ATRO",
@@ -1049,7 +1053,11 @@ window.DASHBOARD_DATA = {
     30.68,
     30.7
    ],
-   "ext": null,
+   "ext": {
+    "label": "after-hours",
+    "price": 30.6,
+    "changePct": -0.33
+   },
    "relVol": 1.2,
    "avgVolume": 3235305,
    "symbol": "KTOS",
@@ -1591,8 +1599,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 170.98,
-    "changePct": 0.0
+    "price": 170.85,
+    "changePct": -0.08
    },
    "relVol": 1.5,
    "avgVolume": 4898012,
@@ -2055,8 +2063,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 168.38,
-    "changePct": -0.01
+    "price": 169.81,
+    "changePct": 0.84
    },
    "relVol": 1.4,
    "avgVolume": 17961136,
@@ -2135,8 +2143,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 4.03,
-    "changePct": 0.44
+    "price": 4.05,
+    "changePct": 0.92
    },
    "relVol": 0.9,
    "avgVolume": 21567596,
@@ -2213,7 +2221,11 @@ window.DASHBOARD_DATA = {
     82.95,
     83.1
    ],
-   "ext": null,
+   "ext": {
+    "label": "after-hours",
+    "price": 83.1,
+    "changePct": 0.0
+   },
    "relVol": 2.2,
    "avgVolume": 1513835,
    "symbol": "TXT",
@@ -2353,7 +2365,11 @@ window.DASHBOARD_DATA = {
     608.23,
     610.26
    ],
-   "ext": null,
+   "ext": {
+    "label": "after-hours",
+    "price": 610.67,
+    "changePct": 0.07
+   },
    "relVol": 1.1,
    "avgVolume": 728598,
    "symbol": "LMT",
@@ -2707,7 +2723,11 @@ window.DASHBOARD_DATA = {
     198.8,
     198.89
    ],
-   "ext": null,
+   "ext": {
+    "label": "after-hours",
+    "price": 199.02,
+    "changePct": 0.07
+   },
    "relVol": 0.8,
    "avgVolume": 2434030,
    "symbol": "RTX",
@@ -2832,8 +2852,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 147.23,
-    "changePct": 0.0
+    "price": 147.24,
+    "changePct": 0.01
    },
    "relVol": 1.7,
    "avgVolume": 251937,
@@ -2904,7 +2924,11 @@ window.DASHBOARD_DATA = {
     362.56,
     363.04
    ],
-   "ext": null,
+   "ext": {
+    "label": "after-hours",
+    "price": 361.7,
+    "changePct": -0.37
+   },
    "relVol": 1.0,
    "avgVolume": 691049,
    "symbol": "GD",
@@ -3044,7 +3068,11 @@ window.DASHBOARD_DATA = {
     557.68,
     558.59
    ],
-   "ext": null,
+   "ext": {
+    "label": "after-hours",
+    "price": 558.59,
+    "changePct": 0.0
+   },
    "relVol": 0.8,
    "avgVolume": 477979,
    "symbol": "NOC",
@@ -3263,8 +3291,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 2.32,
-    "changePct": 0.0
+    "price": 2.33,
+    "changePct": 0.44
    },
    "relVol": 1.8,
    "avgVolume": 7798158,
@@ -3344,8 +3372,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 11.0,
-    "changePct": 0.36
+    "price": 11.05,
+    "changePct": 0.82
    },
    "relVol": 1.4,
    "avgVolume": 8791679,
@@ -3425,8 +3453,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 54.27,
-    "changePct": 0.0
+    "price": 54.48,
+    "changePct": 0.39
    },
    "relVol": 1.1,
    "avgVolume": 14631527,
@@ -3505,8 +3533,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 6.72,
-    "changePct": -0.15
+    "price": 6.74,
+    "changePct": 0.15
    },
    "relVol": 0.9,
    "avgVolume": 11924556,
@@ -3665,8 +3693,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 3.33,
-    "changePct": -0.31
+    "price": 3.34,
+    "changePct": 0.0
    },
    "relVol": 0.9,
    "avgVolume": 22634114,
@@ -3746,8 +3774,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 100.35,
-    "changePct": 0.09
+    "price": 100.26,
+    "changePct": 0.0
    },
    "relVol": 1.4,
    "avgVolume": 999455,
@@ -3825,7 +3853,11 @@ window.DASHBOARD_DATA = {
     61.59,
     61.55
    ],
-   "ext": null,
+   "ext": {
+    "label": "after-hours",
+    "price": 61.55,
+    "changePct": 0.0
+   },
    "relVol": 1.2,
    "avgVolume": 397152,
    "symbol": "ATRO",
@@ -4064,7 +4096,11 @@ window.DASHBOARD_DATA = {
     30.68,
     30.7
    ],
-   "ext": null,
+   "ext": {
+    "label": "after-hours",
+    "price": 30.6,
+    "changePct": -0.33
+   },
    "relVol": 1.2,
    "avgVolume": 3235305,
    "symbol": "KTOS",
@@ -4606,8 +4642,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 170.98,
-    "changePct": 0.0
+    "price": 170.85,
+    "changePct": -0.08
    },
    "relVol": 1.5,
    "avgVolume": 4898012,
