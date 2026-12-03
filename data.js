@@ -1,5 +1,5 @@
 window.DASHBOARD_DATA = {
- "generatedAt": "2026-12-03T21:22:35.383215+00:00",
+ "generatedAt": "2026-12-03T21:28:18.033551+00:00",
  "threshold": 3.0,
  "verticalOrder": [
   "Prime Contractors",
@@ -633,7 +633,11 @@ window.DASHBOARD_DATA = {
     81.19,
     81.21
    ],
-   "ext": null,
+   "ext": {
+    "label": "after-hours",
+    "price": 81.21,
+    "changePct": 0.0
+   },
    "relVol": 1.1,
    "avgVolume": 174084,
    "symbol": "VVX",
@@ -1356,8 +1360,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 7.35,
-    "changePct": 0.14
+    "price": 7.34,
+    "changePct": 0.0
    },
    "relVol": 1.1,
    "avgVolume": 8737736,
@@ -1518,8 +1522,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 32.17,
-    "changePct": 0.06
+    "price": 32.41,
+    "changePct": 0.81
    },
    "relVol": 1.5,
    "avgVolume": 2535195,
@@ -1680,8 +1684,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 60.41,
-    "changePct": 0.47
+    "price": 60.36,
+    "changePct": 0.38
    },
    "relVol": 1.0,
    "avgVolume": 11370919,
@@ -1842,8 +1846,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 4.48,
-    "changePct": 0.66
+    "price": 4.47,
+    "changePct": 0.56
    },
    "relVol": 1.0,
    "avgVolume": 28338202,
@@ -2516,8 +2520,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 2.56,
-    "changePct": 0.01
+    "price": 2.59,
+    "changePct": 1.17
    },
    "relVol": 0.9,
    "avgVolume": 8784812,
@@ -2591,8 +2595,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 11.31,
-    "changePct": 0.62
+    "price": 11.3,
+    "changePct": 0.53
    },
    "relVol": 0.7,
    "avgVolume": 7696685,
@@ -2741,8 +2745,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 3.55,
-    "changePct": 0.0
+    "price": 3.57,
+    "changePct": 0.52
    },
    "relVol": 1.0,
    "avgVolume": 20384745,
@@ -2889,7 +2893,11 @@ window.DASHBOARD_DATA = {
     481.94,
     481.85
    ],
-   "ext": null,
+   "ext": {
+    "label": "after-hours",
+    "price": 481.85,
+    "changePct": 0.0
+   },
    "relVol": 0.9,
    "avgVolume": 260202,
    "symbol": "CW",
@@ -2962,8 +2970,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 339.0,
-    "changePct": -0.16
+    "price": 338.08,
+    "changePct": -0.43
    },
    "relVol": 2.5,
    "avgVolume": 1840911,
@@ -3112,8 +3120,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 182.26,
-    "changePct": 0.27
+    "price": 182.36,
+    "changePct": 0.32
    },
    "relVol": 0.9,
    "avgVolume": 16154553,
@@ -3724,7 +3732,11 @@ window.DASHBOARD_DATA = {
     81.19,
     81.21
    ],
-   "ext": null,
+   "ext": {
+    "label": "after-hours",
+    "price": 81.21,
+    "changePct": 0.0
+   },
    "relVol": 1.1,
    "avgVolume": 174084,
    "symbol": "VVX",
@@ -4447,8 +4459,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 7.35,
-    "changePct": 0.14
+    "price": 7.34,
+    "changePct": 0.0
    },
    "relVol": 1.1,
    "avgVolume": 8737736,
@@ -4609,8 +4621,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 32.17,
-    "changePct": 0.06
+    "price": 32.41,
+    "changePct": 0.81
    },
    "relVol": 1.5,
    "avgVolume": 2535195,
@@ -4771,8 +4783,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 60.41,
-    "changePct": 0.47
+    "price": 60.36,
+    "changePct": 0.38
    },
    "relVol": 1.0,
    "avgVolume": 11370919,
@@ -4933,8 +4945,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 4.48,
-    "changePct": 0.66
+    "price": 4.47,
+    "changePct": 0.56
    },
    "relVol": 1.0,
    "avgVolume": 28338202,
