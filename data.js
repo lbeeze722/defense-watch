@@ -1,5 +1,5 @@
 window.DASHBOARD_DATA = {
- "generatedAt": "2026-12-04T21:28:39.501629+00:00",
+ "generatedAt": "2026-12-04T21:34:11.566053+00:00",
  "threshold": 3.0,
  "verticalOrder": [
   "Prime Contractors",
@@ -331,8 +331,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 1.37,
-    "changePct": 0.0
+    "price": 1.36,
+    "changePct": -0.36
    },
    "relVol": 1.3,
    "avgVolume": 532351,
@@ -887,8 +887,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 56.04,
-    "changePct": 0.2
+    "price": 56.08,
+    "changePct": 0.27
    },
    "relVol": 1.0,
    "avgVolume": 11634103,
@@ -1051,8 +1051,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 2.32,
-    "changePct": -1.59
+    "price": 2.33,
+    "changePct": -1.27
    },
    "relVol": 0.5,
    "avgVolume": 9548046,
@@ -1297,8 +1297,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 3.74,
-    "changePct": 0.04
+    "price": 3.75,
+    "changePct": 0.24
    },
    "relVol": 0.8,
    "avgVolume": 21391651,
@@ -1625,8 +1625,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 6.83,
-    "changePct": -0.44
+    "price": 6.84,
+    "changePct": -0.29
    },
    "relVol": 1.1,
    "avgVolume": 9355315,
@@ -1789,8 +1789,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 177.96,
-    "changePct": 0.02
+    "price": 178.2,
+    "changePct": 0.16
    },
    "relVol": 0.9,
    "avgVolume": 15901315,
@@ -2181,8 +2181,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 169.48,
-    "changePct": -0.01
+    "price": 169.4,
+    "changePct": -0.05
    },
    "relVol": 1.1,
    "avgVolume": 5488691,
@@ -2865,8 +2865,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 4.32,
-    "changePct": -0.46
+    "price": 4.33,
+    "changePct": -0.23
    },
    "relVol": 0.8,
    "avgVolume": 31511807,
@@ -3096,7 +3096,7 @@ window.DASHBOARD_DATA = {
     "price": 228.64,
     "changePct": 0.0
    },
-   "relVol": 0.9,
+   "relVol": 1.0,
    "avgVolume": 1474218,
    "symbol": "HWM",
    "name": "Howmet Aerospace",
@@ -3105,7 +3105,7 @@ window.DASHBOARD_DATA = {
    "price": 228.64,
    "prevClose": 227.93,
    "changePct": 0.31,
-   "volume": 1321688,
+   "volume": 1425281,
    "dayHigh": 231.51,
    "dayLow": 227.87,
    "fiftyTwoWeekHigh": 310.0,
@@ -3481,8 +3481,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 1.37,
-    "changePct": 0.0
+    "price": 1.36,
+    "changePct": -0.36
    },
    "relVol": 1.3,
    "avgVolume": 532351,
@@ -4037,8 +4037,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 56.04,
-    "changePct": 0.2
+    "price": 56.08,
+    "changePct": 0.27
    },
    "relVol": 1.0,
    "avgVolume": 11634103,
@@ -4201,8 +4201,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 2.32,
-    "changePct": -1.59
+    "price": 2.33,
+    "changePct": -1.27
    },
    "relVol": 0.5,
    "avgVolume": 9548046,
@@ -4447,8 +4447,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 3.74,
-    "changePct": 0.04
+    "price": 3.75,
+    "changePct": 0.24
    },
    "relVol": 0.8,
    "avgVolume": 21391651,
@@ -4775,8 +4775,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 6.83,
-    "changePct": -0.44
+    "price": 6.84,
+    "changePct": -0.29
    },
    "relVol": 1.1,
    "avgVolume": 9355315,
@@ -4939,8 +4939,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 177.96,
-    "changePct": 0.02
+    "price": 178.2,
+    "changePct": 0.16
    },
    "relVol": 0.9,
    "avgVolume": 15901315,
