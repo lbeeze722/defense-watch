@@ -1,5 +1,5 @@
 window.DASHBOARD_DATA = {
- "generatedAt": "2026-12-04T21:17:20.090532+00:00",
+ "generatedAt": "2026-12-04T21:22:51.745469+00:00",
  "threshold": 3.0,
  "verticalOrder": [
   "Prime Contractors",
@@ -247,7 +247,11 @@ window.DASHBOARD_DATA = {
     102.49,
     102.49
    ],
-   "ext": null,
+   "ext": {
+    "label": "after-hours",
+    "price": 99.36,
+    "changePct": -3.05
+   },
    "relVol": 2.7,
    "avgVolume": 1601188,
    "symbol": "BAH",
@@ -407,7 +411,11 @@ window.DASHBOARD_DATA = {
     169.58,
     169.67
    ],
-   "ext": null,
+   "ext": {
+    "label": "after-hours",
+    "price": 169.67,
+    "changePct": 0.0
+   },
    "relVol": 2.0,
    "avgVolume": 660275,
    "symbol": "SAIC",
@@ -487,8 +495,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 11.77,
-    "changePct": 1.73
+    "price": 11.67,
+    "changePct": 0.87
    },
    "relVol": 1.0,
    "avgVolume": 3991552,
@@ -569,8 +577,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 10.45,
-    "changePct": -0.22
+    "price": 10.44,
+    "changePct": -0.29
    },
    "relVol": 0.9,
    "avgVolume": 7486123,
@@ -795,7 +803,11 @@ window.DASHBOARD_DATA = {
     37.8,
     37.8
    ],
-   "ext": null,
+   "ext": {
+    "label": "after-hours",
+    "price": 37.8,
+    "changePct": 0.0
+   },
    "relVol": 1.6,
    "avgVolume": 1047510,
    "symbol": "KBR",
@@ -875,8 +887,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 56.01,
-    "changePct": 0.14
+    "price": 56.02,
+    "changePct": 0.16
    },
    "relVol": 1.0,
    "avgVolume": 11634103,
@@ -1119,7 +1131,11 @@ window.DASHBOARD_DATA = {
     586.72,
     586.8
    ],
-   "ext": null,
+   "ext": {
+    "label": "after-hours",
+    "price": 586.8,
+    "changePct": 0.0
+   },
    "relVol": 1.2,
    "avgVolume": 496394,
    "symbol": "NOC",
@@ -1199,8 +1215,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 3.38,
-    "changePct": 0.01
+    "price": 3.39,
+    "changePct": 0.3
    },
    "relVol": 0.8,
    "avgVolume": 22083464,
@@ -1281,8 +1297,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 3.75,
-    "changePct": 0.27
+    "price": 3.74,
+    "changePct": 0.0
    },
    "relVol": 0.8,
    "avgVolume": 21391651,
@@ -1361,7 +1377,11 @@ window.DASHBOARD_DATA = {
     141.2,
     141.27
    ],
-   "ext": null,
+   "ext": {
+    "label": "after-hours",
+    "price": 141.27,
+    "changePct": 0.0
+   },
    "relVol": 0.9,
    "avgVolume": 439387,
    "symbol": "OSK",
@@ -1602,7 +1622,7 @@ window.DASHBOARD_DATA = {
    "ext": {
     "label": "after-hours",
     "price": 6.85,
-    "changePct": -0.19
+    "changePct": -0.18
    },
    "relVol": 1.1,
    "avgVolume": 9355315,
@@ -1681,7 +1701,11 @@ window.DASHBOARD_DATA = {
     627.28,
     627.11
    ],
-   "ext": null,
+   "ext": {
+    "label": "after-hours",
+    "price": 626.0,
+    "changePct": -0.18
+   },
    "relVol": 0.9,
    "avgVolume": 867384,
    "symbol": "LMT",
@@ -1761,8 +1785,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 177.51,
-    "changePct": -0.23
+    "price": 177.65,
+    "changePct": -0.15
    },
    "relVol": 0.9,
    "avgVolume": 15901315,
@@ -2153,8 +2177,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 169.83,
-    "changePct": 0.2
+    "price": 169.36,
+    "changePct": -0.08
    },
    "relVol": 1.1,
    "avgVolume": 5488691,
@@ -2759,7 +2783,11 @@ window.DASHBOARD_DATA = {
     1216.86,
     1216.82
    ],
-   "ext": null,
+   "ext": {
+    "label": "after-hours",
+    "price": 1216.82,
+    "changePct": 0.0
+   },
    "relVol": 1.2,
    "avgVolume": 161667,
    "symbol": "TDG",
@@ -2833,8 +2861,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 4.32,
-    "changePct": -0.41
+    "price": 4.33,
+    "changePct": -0.24
    },
    "relVol": 0.8,
    "avgVolume": 31511807,
@@ -3057,28 +3085,28 @@ window.DASHBOARD_DATA = {
     228.9,
     228.0,
     228.38,
-    228.38
+    228.64
    ],
    "ext": {
     "label": "after-hours",
-    "price": 228.71,
-    "changePct": 0.14
+    "price": 228.64,
+    "changePct": 0.0
    },
-   "relVol": 1.0,
+   "relVol": 0.9,
    "avgVolume": 1474218,
    "symbol": "HWM",
    "name": "Howmet Aerospace",
    "vertical": "Engines & Suppliers",
    "description": "Engineered metal components \u2014 jet engine airfoils, fasteners, and titanium structures for commercial and defense aircraft.",
-   "price": 228.38,
+   "price": 228.64,
    "prevClose": 227.93,
-   "changePct": 0.2,
-   "volume": 1425281,
+   "changePct": 0.31,
+   "volume": 1321688,
    "dayHigh": 231.51,
    "dayLow": 227.87,
    "fiftyTwoWeekHigh": 310.0,
    "fiftyTwoWeekLow": 183.52,
-   "marketTime": 1796418000,
+   "marketTime": 1796418156,
    "news": [
     {
      "title": "Howmet Aerospace (HWM) Stock Looks Fairly Valued As Cash Flow Holds Up - Yahoo Finance",
@@ -3365,7 +3393,11 @@ window.DASHBOARD_DATA = {
     102.49,
     102.49
    ],
-   "ext": null,
+   "ext": {
+    "label": "after-hours",
+    "price": 99.36,
+    "changePct": -3.05
+   },
    "relVol": 2.7,
    "avgVolume": 1601188,
    "symbol": "BAH",
@@ -3525,7 +3557,11 @@ window.DASHBOARD_DATA = {
     169.58,
     169.67
    ],
-   "ext": null,
+   "ext": {
+    "label": "after-hours",
+    "price": 169.67,
+    "changePct": 0.0
+   },
    "relVol": 2.0,
    "avgVolume": 660275,
    "symbol": "SAIC",
@@ -3605,8 +3641,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 11.77,
-    "changePct": 1.73
+    "price": 11.67,
+    "changePct": 0.87
    },
    "relVol": 1.0,
    "avgVolume": 3991552,
@@ -3687,8 +3723,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 10.45,
-    "changePct": -0.22
+    "price": 10.44,
+    "changePct": -0.29
    },
    "relVol": 0.9,
    "avgVolume": 7486123,
@@ -3913,7 +3949,11 @@ window.DASHBOARD_DATA = {
     37.8,
     37.8
    ],
-   "ext": null,
+   "ext": {
+    "label": "after-hours",
+    "price": 37.8,
+    "changePct": 0.0
+   },
    "relVol": 1.6,
    "avgVolume": 1047510,
    "symbol": "KBR",
@@ -3993,8 +4033,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 56.01,
-    "changePct": 0.14
+    "price": 56.02,
+    "changePct": 0.16
    },
    "relVol": 1.0,
    "avgVolume": 11634103,
@@ -4237,7 +4277,11 @@ window.DASHBOARD_DATA = {
     586.72,
     586.8
    ],
-   "ext": null,
+   "ext": {
+    "label": "after-hours",
+    "price": 586.8,
+    "changePct": 0.0
+   },
    "relVol": 1.2,
    "avgVolume": 496394,
    "symbol": "NOC",
@@ -4317,8 +4361,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 3.38,
-    "changePct": 0.01
+    "price": 3.39,
+    "changePct": 0.3
    },
    "relVol": 0.8,
    "avgVolume": 22083464,
@@ -4399,8 +4443,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 3.75,
-    "changePct": 0.27
+    "price": 3.74,
+    "changePct": 0.0
    },
    "relVol": 0.8,
    "avgVolume": 21391651,
@@ -4479,7 +4523,11 @@ window.DASHBOARD_DATA = {
     141.2,
     141.27
    ],
-   "ext": null,
+   "ext": {
+    "label": "after-hours",
+    "price": 141.27,
+    "changePct": 0.0
+   },
    "relVol": 0.9,
    "avgVolume": 439387,
    "symbol": "OSK",
@@ -4720,7 +4768,7 @@ window.DASHBOARD_DATA = {
    "ext": {
     "label": "after-hours",
     "price": 6.85,
-    "changePct": -0.19
+    "changePct": -0.18
    },
    "relVol": 1.1,
    "avgVolume": 9355315,
@@ -4799,7 +4847,11 @@ window.DASHBOARD_DATA = {
     627.28,
     627.11
    ],
-   "ext": null,
+   "ext": {
+    "label": "after-hours",
+    "price": 626.0,
+    "changePct": -0.18
+   },
    "relVol": 0.9,
    "avgVolume": 867384,
    "symbol": "LMT",
@@ -4879,8 +4931,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 177.51,
-    "changePct": -0.23
+    "price": 177.65,
+    "changePct": -0.15
    },
    "relVol": 0.9,
    "avgVolume": 15901315,
