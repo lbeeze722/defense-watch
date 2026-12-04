@@ -1,5 +1,5 @@
 window.DASHBOARD_DATA = {
- "generatedAt": "2026-12-04T21:22:51.745469+00:00",
+ "generatedAt": "2026-12-04T21:28:39.501629+00:00",
  "threshold": 3.0,
  "verticalOrder": [
   "Prime Contractors",
@@ -331,8 +331,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 1.36,
-    "changePct": -0.36
+    "price": 1.37,
+    "changePct": 0.0
    },
    "relVol": 1.3,
    "avgVolume": 532351,
@@ -495,8 +495,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 11.67,
-    "changePct": 0.87
+    "price": 11.59,
+    "changePct": 0.13
    },
    "relVol": 1.0,
    "avgVolume": 3991552,
@@ -577,8 +577,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 10.44,
-    "changePct": -0.29
+    "price": 10.47,
+    "changePct": 0.0
    },
    "relVol": 0.9,
    "avgVolume": 7486123,
@@ -837,6 +837,12 @@ window.DASHBOARD_DATA = {
      "source": "Yahoo Finance"
     },
     {
+     "title": "KBR's $500 million spin-off financing stays in escrow until conditions are met. - Stock Titan",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQTRIVVJmUlJSdHJ0SmV0Q0d5MjJ1VTJXUWVVUmU2ZVdyRFV6d2FTRFZCSVMwd1pVUldqbVJValNESjRRczY2WWN1RnNKbi1yNExIMWhTRXFaMjU0dmlFTXlRcEd1RGhra3B6Um1lX2lrYzQ5Qi0zRVVQUTNJU0FObjlVaDNGb2U4QW1saGNzNlYzRkNlWW40QVNvYmNjZVpmR2xn?oc=5",
+     "pubDate": "Fri, 04 Dec 2026 21:15:00 GMT",
+     "source": "Stock Titan"
+    },
+    {
      "title": "Kbr Stock Price Forecast. Should You Buy KBR? - StockInvest.us",
      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5oRjlTNklLUkFBOG8tTEtybzgwMllLOE5aYnpSQ2pmbklmQ21jMkpUZFdJWV9BclVMN2FmN2VyajZ0Q2xXd0ZZ?oc=5",
      "pubDate": "Fri, 27 Nov 2026 22:46:05 GMT",
@@ -847,12 +853,6 @@ window.DASHBOARD_DATA = {
      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQ1RzZmJydERLV2R3T1kxc2UzM1J3ejJDM2duNkt0UUtjZFA2bmFfOTF5SWhYaVFyYnRUZENrOG81NTdsMTQyemtwRXFwaU4wNGdZNksyTE9FS21JSUdTTF9vNXVjMkFtS2hCTDBnU3k4RlJTdUN5cTF6aktyeHAxem5DTnQ3ZEdTazJYenJyM2FmcHJjY2ZZcXhzYnJVT0VnVDJhY1B6ZEpLbXJvcGJ1bVh4bGM2dXRmVWNoeXA4TlN1NmhhcGJ3LUNISWxZZw?oc=5",
      "pubDate": "Wed, 11 Nov 2026 08:00:00 GMT",
      "source": "Benzinga"
-    },
-    {
-     "title": "KBR Reports Second Quarter Fiscal 2026 Results - KBR",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOc295dzZNZ0xQNnJIRks5ZVVRcTFMVlBtQXB1aEhGNkFqdFVHLV9rVFlPOW5pWGM1X3hMRzc4cFRhRmdUSl9WNDBlWHNBWFZhLXZpZjFWUEhtZkZiVGxHV3kxbGpoOVlOSkRXNG5pUWxtTWt2SnZrSFhWZldEblAtclRTcFF3QjFnbDBGbGpLT2pOWWJaQko2MHU0MFpuZw?oc=5",
-     "pubDate": "Thu, 30 Jul 2026 07:00:00 GMT",
-     "source": "KBR"
     }
    ]
   },
@@ -887,8 +887,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 56.02,
-    "changePct": 0.16
+    "price": 56.04,
+    "changePct": 0.2
    },
    "relVol": 1.0,
    "avgVolume": 11634103,
@@ -919,9 +919,9 @@ window.DASHBOARD_DATA = {
      "source": "Trefis"
     },
     {
-     "title": "Prediction: Here's Where I Think Rocket Lab Stock Will Trade When 2030 Ends - Nasdaq",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPalgxMEJZVVVZWG1DTXdHdHFlZlFra0JQOTNhUHZrMkZxVjJScTRwNU5yRlkyd3RfX3h5dW5yUmx5MGpvdDZuaU5ueTJNMkVCRkV3T0JvZTNyVjAycGNxZVZzNGxDNHNXNG9rTVdKVTAweUYybi1kSS1lbnZIdzg0eklhaGJJYjJKdjQ5WUVRc2pQanBSQnBnUGZoZ1J1R1JCdmFHcGNjeVo?oc=5",
-     "pubDate": "Fri, 04 Dec 2026 15:43:00 GMT",
+     "title": "Rocket Lab Stock Is Down 66%. Is It Cheap Enough to Buy Yet? - Nasdaq",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWS1xLVVzTnZNUmZBaEJ4bUY3QmxocFJGa0xzRDVuejNkTHV6VzB0bEFRZDJyRS03OXIyWkh0RHlFOGMxalNHUXhVR1JLSTF6cDNIQjNOUERYczluM3NRNkxfcjUySTBzZEJ6NjQtYkFvQ0hCSnRPREkxY1ZqMGdIVEdUcC1rRWs?oc=5",
+     "pubDate": "Fri, 04 Dec 2026 13:05:00 GMT",
      "source": "Nasdaq"
     },
     {
@@ -1013,10 +1013,10 @@ window.DASHBOARD_DATA = {
      "source": "Stock Titan"
     },
     {
-     "title": "Why Shares of Parsons Are Plunging Today - The Motley Fool",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNnpnSk1XYjdtX2xCeGNrczRHclR5bjYwaFF2LUctZEVVekl4X2ZkblNBanFLakx5a2dIb2tOT19DRS1EMEQ0YXVtV1ZYR3NRRHpMREk4YmQ4bnRFMnl2QWRYNFVpMzE1bjZfLXJCMVpfNGpBaU5kTVZDUmt1TU53TURvSGFRVXVfVmlJ?oc=5",
-     "pubDate": "Wed, 29 Jul 2026 07:00:00 GMT",
-     "source": "The Motley Fool"
+     "title": "Parsons (PSN) Stock Trades Below Fair Value on Cash Flow - Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYTN4UVZSeGpYcTBSWHlzdUdWc016WDV5OEJfN0pieVV0YjNqRUgyYlVFMFluUTlLX3dkOWtsZ2ZwNi01VkUteXd0VllpSGRGZmZDN081T2tvb2R6UzRMNkxoM0sxUWowdjVsZjVVVHdUeVRDRDdhaXJwSVlIZWFoMHhyT01wT0VYS3RHRngyVGVhc25ySXFHTTdXdw?oc=5",
+     "pubDate": "Wed, 02 Dec 2026 07:13:00 GMT",
+     "source": "Yahoo Finance"
     }
    ]
   },
@@ -1052,7 +1052,7 @@ window.DASHBOARD_DATA = {
    "ext": {
     "label": "after-hours",
     "price": 2.32,
-    "changePct": -1.69
+    "changePct": -1.59
    },
    "relVol": 0.5,
    "avgVolume": 9548046,
@@ -1216,7 +1216,7 @@ window.DASHBOARD_DATA = {
    "ext": {
     "label": "after-hours",
     "price": 3.39,
-    "changePct": 0.3
+    "changePct": 0.29
    },
    "relVol": 0.8,
    "avgVolume": 22083464,
@@ -1298,7 +1298,7 @@ window.DASHBOARD_DATA = {
    "ext": {
     "label": "after-hours",
     "price": 3.74,
-    "changePct": 0.0
+    "changePct": 0.04
    },
    "relVol": 0.8,
    "avgVolume": 21391651,
@@ -1459,7 +1459,11 @@ window.DASHBOARD_DATA = {
     131.05,
     131.03
    ],
-   "ext": null,
+   "ext": {
+    "label": "after-hours",
+    "price": 131.03,
+    "changePct": 0.0
+   },
    "relVol": 1.2,
    "avgVolume": 1109607,
    "symbol": "BWXT",
@@ -1583,10 +1587,10 @@ window.DASHBOARD_DATA = {
      "source": "MarketWatch"
     },
     {
-     "title": "Axon vs. Kratos: Which Aerospace & Defense Stock Has More Upside? - Nasdaq",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWDN4bGo3MzNhUFQyd0RjSTdlbDlNV0E5U3hqUXlpWEgwYzN6R0pTSllyV3EwalByZ3lYM3dxNWc5dXZtazhrMnYwdGdJQ0VWb2RXOE5uTVNBR3JEQ05mWHdNZTVHZ0dqVUZZLXN1Sm92ZWhWUmFKM0ZmSVBZS0pKQ0tKWHdSb1RabUJoSEN1NDR5anRuRzY4?oc=5",
-     "pubDate": "Mon, 30 Nov 2026 15:40:00 GMT",
-     "source": "Nasdaq"
+     "title": "Stock Market Sell-Off: 1 Unstoppable S&P 500 Stock Down 60% to Buy Before the End of 2026 - The Globe and Mail",
+     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNaFZIbFBaVVNLQlFSZVE0NzNFYk1Rbmc3MG8yenBzYU1qUHl6dkdLaXY2Q3lmeERjLWZDdFpmek1Ba19qcHBXOVloUTAzTUlseW9HUkotZWJBbFl6bHEzb1hYaFBvb1dsVTFSQzUwZFRHSXotNW9XY2xXOC1INWZselZoQ001TDBnSW9NVkhacDJMS1lPZ2xyM3FXRlB6OURvWmMtU1pXUlV2YUxuX2o2V2h5X05zbDVmRVNLMTA2TTRlTldLakdiNndEY1JabmIxZ09wbHRudkNuMjAyNGRQTVNqcy1UWXVCamNQQTAycHc1dUtWUUdwOGEyQ1hjQl9GdnE4?oc=5",
+     "pubDate": "Fri, 04 Dec 2026 06:44:13 GMT",
+     "source": "The Globe and Mail"
     }
    ]
   },
@@ -1621,8 +1625,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 6.85,
-    "changePct": -0.18
+    "price": 6.83,
+    "changePct": -0.44
    },
    "relVol": 1.1,
    "avgVolume": 9355315,
@@ -1735,16 +1739,16 @@ window.DASHBOARD_DATA = {
      "source": "TradingView"
     },
     {
-     "title": "How Is Lockheed Martin's Stock Performance Compared to Other Aerospace & Defense Stocks? - Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVnRlQ1NSYjFWYmdQQ3VrMmdRWHlfQTYzLVhCd2ROdGQwTDcweGkwWHBPd2Q5NXB5dkswbkxMa3ZSUXpEWEdQdmtIZEIzU0M3OUdDaW1DbXhBSml2a0M4aVhsMkxfN1RsR1ZtM25RS3lfZ01SUjJJWWpXZU5kdmtJanFGRlFRZW9IeENySDdyNzF0THkxbkRma0UtWURVa01uSkE3Y0FoV1dfczdR?oc=5",
-     "pubDate": "Wed, 02 Dec 2026 11:26:45 GMT",
-     "source": "Yahoo Finance"
-    },
-    {
      "title": "Lockheed Martin Stock Rises 4.1% in a Month: Buy Now or Wait for a Dip? - Zacks Investment Research",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNem5JTExCbTBpMnhQdjV0ZERWNzhzSEFpaXpuV1YtUGhpVW5OVmp5OEx3SVVkeTB0V080VTFCSnoxZ3diVUR1Y2VyOGFxQXJZZWFTVEF4SkpUcTZJMTZsX293c282LXhWay1tRHBYazhaY05LVmF6YTY1WXVkekEwYXpNb1ozN2I0bWc5QnF2M2hMZkt4c3lIUGFPTkZLNHYtNzUtUW5oODVCU0hQ?oc=5",
      "pubDate": "Fri, 04 Dec 2026 15:19:40 GMT",
      "source": "Zacks Investment Research"
+    },
+    {
+     "title": "How Is Lockheed Martin's Stock Performance Compared to Other Aerospace & Defense Stocks? - Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVnRlQ1NSYjFWYmdQQ3VrMmdRWHlfQTYzLVhCd2ROdGQwTDcweGkwWHBPd2Q5NXB5dkswbkxMa3ZSUXpEWEdQdmtIZEIzU0M3OUdDaW1DbXhBSml2a0M4aVhsMkxfN1RsR1ZtM25RS3lfZ01SUjJJWWpXZU5kdmtJanFGRlFRZW9IeENySDdyNzF0THkxbkRma0UtWURVa01uSkE3Y0FoV1dfczdR?oc=5",
+     "pubDate": "Wed, 02 Dec 2026 11:26:45 GMT",
+     "source": "Yahoo Finance"
     },
     {
      "title": "Is Lockheed Martin Stock\u2019s 6% Cash Yield Solid? - Trefis",
@@ -1785,8 +1789,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 177.65,
-    "changePct": -0.15
+    "price": 177.96,
+    "changePct": 0.02
    },
    "relVol": 0.9,
    "avgVolume": 15901315,
@@ -2177,8 +2181,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 169.36,
-    "changePct": -0.08
+    "price": 169.48,
+    "changePct": -0.01
    },
    "relVol": 1.1,
    "avgVolume": 5488691,
@@ -2481,8 +2485,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 30.78,
-    "changePct": -0.36
+    "price": 30.82,
+    "changePct": -0.24
    },
    "relVol": 0.8,
    "avgVolume": 2856461,
@@ -2861,8 +2865,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 4.33,
-    "changePct": -0.24
+    "price": 4.32,
+    "changePct": -0.46
    },
    "relVol": 0.8,
    "avgVolume": 31511807,
@@ -3317,8 +3321,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 83.29,
-    "changePct": 0.0
+    "price": 83.4,
+    "changePct": 0.13
    },
    "relVol": 0.7,
    "avgVolume": 1936881,
@@ -3477,8 +3481,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 1.36,
-    "changePct": -0.36
+    "price": 1.37,
+    "changePct": 0.0
    },
    "relVol": 1.3,
    "avgVolume": 532351,
@@ -3641,8 +3645,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 11.67,
-    "changePct": 0.87
+    "price": 11.59,
+    "changePct": 0.13
    },
    "relVol": 1.0,
    "avgVolume": 3991552,
@@ -3723,8 +3727,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 10.44,
-    "changePct": -0.29
+    "price": 10.47,
+    "changePct": 0.0
    },
    "relVol": 0.9,
    "avgVolume": 7486123,
@@ -3983,6 +3987,12 @@ window.DASHBOARD_DATA = {
      "source": "Yahoo Finance"
     },
     {
+     "title": "KBR's $500 million spin-off financing stays in escrow until conditions are met. - Stock Titan",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQTRIVVJmUlJSdHJ0SmV0Q0d5MjJ1VTJXUWVVUmU2ZVdyRFV6d2FTRFZCSVMwd1pVUldqbVJValNESjRRczY2WWN1RnNKbi1yNExIMWhTRXFaMjU0dmlFTXlRcEd1RGhra3B6Um1lX2lrYzQ5Qi0zRVVQUTNJU0FObjlVaDNGb2U4QW1saGNzNlYzRkNlWW40QVNvYmNjZVpmR2xn?oc=5",
+     "pubDate": "Fri, 04 Dec 2026 21:15:00 GMT",
+     "source": "Stock Titan"
+    },
+    {
      "title": "Kbr Stock Price Forecast. Should You Buy KBR? - StockInvest.us",
      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5oRjlTNklLUkFBOG8tTEtybzgwMllLOE5aYnpSQ2pmbklmQ21jMkpUZFdJWV9BclVMN2FmN2VyajZ0Q2xXd0ZZ?oc=5",
      "pubDate": "Fri, 27 Nov 2026 22:46:05 GMT",
@@ -3993,12 +4003,6 @@ window.DASHBOARD_DATA = {
      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQ1RzZmJydERLV2R3T1kxc2UzM1J3ejJDM2duNkt0UUtjZFA2bmFfOTF5SWhYaVFyYnRUZENrOG81NTdsMTQyemtwRXFwaU4wNGdZNksyTE9FS21JSUdTTF9vNXVjMkFtS2hCTDBnU3k4RlJTdUN5cTF6aktyeHAxem5DTnQ3ZEdTazJYenJyM2FmcHJjY2ZZcXhzYnJVT0VnVDJhY1B6ZEpLbXJvcGJ1bVh4bGM2dXRmVWNoeXA4TlN1NmhhcGJ3LUNISWxZZw?oc=5",
      "pubDate": "Wed, 11 Nov 2026 08:00:00 GMT",
      "source": "Benzinga"
-    },
-    {
-     "title": "KBR Reports Second Quarter Fiscal 2026 Results - KBR",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOc295dzZNZ0xQNnJIRks5ZVVRcTFMVlBtQXB1aEhGNkFqdFVHLV9rVFlPOW5pWGM1X3hMRzc4cFRhRmdUSl9WNDBlWHNBWFZhLXZpZjFWUEhtZkZiVGxHV3kxbGpoOVlOSkRXNG5pUWxtTWt2SnZrSFhWZldEblAtclRTcFF3QjFnbDBGbGpLT2pOWWJaQko2MHU0MFpuZw?oc=5",
-     "pubDate": "Thu, 30 Jul 2026 07:00:00 GMT",
-     "source": "KBR"
     }
    ]
   },
@@ -4033,8 +4037,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 56.02,
-    "changePct": 0.16
+    "price": 56.04,
+    "changePct": 0.2
    },
    "relVol": 1.0,
    "avgVolume": 11634103,
@@ -4065,9 +4069,9 @@ window.DASHBOARD_DATA = {
      "source": "Trefis"
     },
     {
-     "title": "Prediction: Here's Where I Think Rocket Lab Stock Will Trade When 2030 Ends - Nasdaq",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPalgxMEJZVVVZWG1DTXdHdHFlZlFra0JQOTNhUHZrMkZxVjJScTRwNU5yRlkyd3RfX3h5dW5yUmx5MGpvdDZuaU5ueTJNMkVCRkV3T0JvZTNyVjAycGNxZVZzNGxDNHNXNG9rTVdKVTAweUYybi1kSS1lbnZIdzg0eklhaGJJYjJKdjQ5WUVRc2pQanBSQnBnUGZoZ1J1R1JCdmFHcGNjeVo?oc=5",
-     "pubDate": "Fri, 04 Dec 2026 15:43:00 GMT",
+     "title": "Rocket Lab Stock Is Down 66%. Is It Cheap Enough to Buy Yet? - Nasdaq",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWS1xLVVzTnZNUmZBaEJ4bUY3QmxocFJGa0xzRDVuejNkTHV6VzB0bEFRZDJyRS03OXIyWkh0RHlFOGMxalNHUXhVR1JLSTF6cDNIQjNOUERYczluM3NRNkxfcjUySTBzZEJ6NjQtYkFvQ0hCSnRPREkxY1ZqMGdIVEdUcC1rRWs?oc=5",
+     "pubDate": "Fri, 04 Dec 2026 13:05:00 GMT",
      "source": "Nasdaq"
     },
     {
@@ -4159,10 +4163,10 @@ window.DASHBOARD_DATA = {
      "source": "Stock Titan"
     },
     {
-     "title": "Why Shares of Parsons Are Plunging Today - The Motley Fool",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNnpnSk1XYjdtX2xCeGNrczRHclR5bjYwaFF2LUctZEVVekl4X2ZkblNBanFLakx5a2dIb2tOT19DRS1EMEQ0YXVtV1ZYR3NRRHpMREk4YmQ4bnRFMnl2QWRYNFVpMzE1bjZfLXJCMVpfNGpBaU5kTVZDUmt1TU53TURvSGFRVXVfVmlJ?oc=5",
-     "pubDate": "Wed, 29 Jul 2026 07:00:00 GMT",
-     "source": "The Motley Fool"
+     "title": "Parsons (PSN) Stock Trades Below Fair Value on Cash Flow - Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYTN4UVZSeGpYcTBSWHlzdUdWc016WDV5OEJfN0pieVV0YjNqRUgyYlVFMFluUTlLX3dkOWtsZ2ZwNi01VkUteXd0VllpSGRGZmZDN081T2tvb2R6UzRMNkxoM0sxUWowdjVsZjVVVHdUeVRDRDdhaXJwSVlIZWFoMHhyT01wT0VYS3RHRngyVGVhc25ySXFHTTdXdw?oc=5",
+     "pubDate": "Wed, 02 Dec 2026 07:13:00 GMT",
+     "source": "Yahoo Finance"
     }
    ]
   },
@@ -4198,7 +4202,7 @@ window.DASHBOARD_DATA = {
    "ext": {
     "label": "after-hours",
     "price": 2.32,
-    "changePct": -1.69
+    "changePct": -1.59
    },
    "relVol": 0.5,
    "avgVolume": 9548046,
@@ -4362,7 +4366,7 @@ window.DASHBOARD_DATA = {
    "ext": {
     "label": "after-hours",
     "price": 3.39,
-    "changePct": 0.3
+    "changePct": 0.29
    },
    "relVol": 0.8,
    "avgVolume": 22083464,
@@ -4444,7 +4448,7 @@ window.DASHBOARD_DATA = {
    "ext": {
     "label": "after-hours",
     "price": 3.74,
-    "changePct": 0.0
+    "changePct": 0.04
    },
    "relVol": 0.8,
    "avgVolume": 21391651,
@@ -4605,7 +4609,11 @@ window.DASHBOARD_DATA = {
     131.05,
     131.03
    ],
-   "ext": null,
+   "ext": {
+    "label": "after-hours",
+    "price": 131.03,
+    "changePct": 0.0
+   },
    "relVol": 1.2,
    "avgVolume": 1109607,
    "symbol": "BWXT",
@@ -4729,10 +4737,10 @@ window.DASHBOARD_DATA = {
      "source": "MarketWatch"
     },
     {
-     "title": "Axon vs. Kratos: Which Aerospace & Defense Stock Has More Upside? - Nasdaq",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWDN4bGo3MzNhUFQyd0RjSTdlbDlNV0E5U3hqUXlpWEgwYzN6R0pTSllyV3EwalByZ3lYM3dxNWc5dXZtazhrMnYwdGdJQ0VWb2RXOE5uTVNBR3JEQ05mWHdNZTVHZ0dqVUZZLXN1Sm92ZWhWUmFKM0ZmSVBZS0pKQ0tKWHdSb1RabUJoSEN1NDR5anRuRzY4?oc=5",
-     "pubDate": "Mon, 30 Nov 2026 15:40:00 GMT",
-     "source": "Nasdaq"
+     "title": "Stock Market Sell-Off: 1 Unstoppable S&P 500 Stock Down 60% to Buy Before the End of 2026 - The Globe and Mail",
+     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNaFZIbFBaVVNLQlFSZVE0NzNFYk1Rbmc3MG8yenBzYU1qUHl6dkdLaXY2Q3lmeERjLWZDdFpmek1Ba19qcHBXOVloUTAzTUlseW9HUkotZWJBbFl6bHEzb1hYaFBvb1dsVTFSQzUwZFRHSXotNW9XY2xXOC1INWZselZoQ001TDBnSW9NVkhacDJMS1lPZ2xyM3FXRlB6OURvWmMtU1pXUlV2YUxuX2o2V2h5X05zbDVmRVNLMTA2TTRlTldLakdiNndEY1JabmIxZ09wbHRudkNuMjAyNGRQTVNqcy1UWXVCamNQQTAycHc1dUtWUUdwOGEyQ1hjQl9GdnE4?oc=5",
+     "pubDate": "Fri, 04 Dec 2026 06:44:13 GMT",
+     "source": "The Globe and Mail"
     }
    ]
   },
@@ -4767,8 +4775,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 6.85,
-    "changePct": -0.18
+    "price": 6.83,
+    "changePct": -0.44
    },
    "relVol": 1.1,
    "avgVolume": 9355315,
@@ -4881,16 +4889,16 @@ window.DASHBOARD_DATA = {
      "source": "TradingView"
     },
     {
-     "title": "How Is Lockheed Martin's Stock Performance Compared to Other Aerospace & Defense Stocks? - Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVnRlQ1NSYjFWYmdQQ3VrMmdRWHlfQTYzLVhCd2ROdGQwTDcweGkwWHBPd2Q5NXB5dkswbkxMa3ZSUXpEWEdQdmtIZEIzU0M3OUdDaW1DbXhBSml2a0M4aVhsMkxfN1RsR1ZtM25RS3lfZ01SUjJJWWpXZU5kdmtJanFGRlFRZW9IeENySDdyNzF0THkxbkRma0UtWURVa01uSkE3Y0FoV1dfczdR?oc=5",
-     "pubDate": "Wed, 02 Dec 2026 11:26:45 GMT",
-     "source": "Yahoo Finance"
-    },
-    {
      "title": "Lockheed Martin Stock Rises 4.1% in a Month: Buy Now or Wait for a Dip? - Zacks Investment Research",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNem5JTExCbTBpMnhQdjV0ZERWNzhzSEFpaXpuV1YtUGhpVW5OVmp5OEx3SVVkeTB0V080VTFCSnoxZ3diVUR1Y2VyOGFxQXJZZWFTVEF4SkpUcTZJMTZsX293c282LXhWay1tRHBYazhaY05LVmF6YTY1WXVkekEwYXpNb1ozN2I0bWc5QnF2M2hMZkt4c3lIUGFPTkZLNHYtNzUtUW5oODVCU0hQ?oc=5",
      "pubDate": "Fri, 04 Dec 2026 15:19:40 GMT",
      "source": "Zacks Investment Research"
+    },
+    {
+     "title": "How Is Lockheed Martin's Stock Performance Compared to Other Aerospace & Defense Stocks? - Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVnRlQ1NSYjFWYmdQQ3VrMmdRWHlfQTYzLVhCd2ROdGQwTDcweGkwWHBPd2Q5NXB5dkswbkxMa3ZSUXpEWEdQdmtIZEIzU0M3OUdDaW1DbXhBSml2a0M4aVhsMkxfN1RsR1ZtM25RS3lfZ01SUjJJWWpXZU5kdmtJanFGRlFRZW9IeENySDdyNzF0THkxbkRma0UtWURVa01uSkE3Y0FoV1dfczdR?oc=5",
+     "pubDate": "Wed, 02 Dec 2026 11:26:45 GMT",
+     "source": "Yahoo Finance"
     },
     {
      "title": "Is Lockheed Martin Stock\u2019s 6% Cash Yield Solid? - Trefis",
@@ -4931,8 +4939,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 177.65,
-    "changePct": -0.15
+    "price": 177.96,
+    "changePct": 0.02
    },
    "relVol": 0.9,
    "avgVolume": 15901315,
