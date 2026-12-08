@@ -1,5 +1,5 @@
 window.DASHBOARD_DATA = {
- "generatedAt": "2026-12-08T21:16:41.556538+00:00",
+ "generatedAt": "2026-12-08T21:22:11.596899+00:00",
  "threshold": 3.0,
  "verticalOrder": [
   "Prime Contractors",
@@ -249,8 +249,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 2.08,
-    "changePct": 0.97
+    "price": 2.07,
+    "changePct": 0.49
    },
    "relVol": 0.6,
    "avgVolume": 5618479,
@@ -331,8 +331,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 3.99,
-    "changePct": 1.01
+    "price": 4.0,
+    "changePct": 1.25
    },
    "relVol": 0.9,
    "avgVolume": 27773232,
@@ -413,8 +413,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 10.62,
-    "changePct": 0.47
+    "price": 10.61,
+    "changePct": 0.38
    },
    "relVol": 0.5,
    "avgVolume": 4436245,
@@ -425,7 +425,7 @@ window.DASHBOARD_DATA = {
    "price": 10.57,
    "prevClose": 11.57,
    "changePct": -8.64,
-   "volume": 2077835,
+   "volume": 2098088,
    "dayHigh": 10.82,
    "dayLow": 10.01,
    "fiftyTwoWeekHigh": 34.926,
@@ -578,7 +578,7 @@ window.DASHBOARD_DATA = {
    "ext": {
     "label": "after-hours",
     "price": 3.16,
-    "changePct": 0.61
+    "changePct": 0.64
    },
    "relVol": 0.9,
    "avgVolume": 19061562,
@@ -589,7 +589,7 @@ window.DASHBOARD_DATA = {
    "price": 3.14,
    "prevClose": 3.38,
    "changePct": -7.1,
-   "volume": 17287646,
+   "volume": 17431002,
    "dayHigh": 3.198,
    "dayLow": 3.02,
    "fiftyTwoWeekHigh": 9.29,
@@ -662,7 +662,7 @@ window.DASHBOARD_DATA = {
     "price": 109.2,
     "changePct": 0.0
    },
-   "relVol": 1.7,
+   "relVol": 1.8,
    "avgVolume": 3168987,
    "symbol": "BAH",
    "name": "Booz Allen",
@@ -671,7 +671,7 @@ window.DASHBOARD_DATA = {
    "price": 109.2,
    "prevClose": 102.49,
    "changePct": 6.55,
-   "volume": 5543438,
+   "volume": 5572963,
    "dayHigh": 112.59,
    "dayLow": 107.0,
    "fiftyTwoWeekHigh": 112.59,
@@ -917,8 +917,8 @@ window.DASHBOARD_DATA = {
    "price": 136.36,
    "prevClose": 141.27,
    "changePct": -3.48,
-   "volume": 498554,
-   "dayHigh": 137.945,
+   "volume": 508537,
+   "dayHigh": 137.92,
    "dayLow": 133.5,
    "fiftyTwoWeekHigh": 180.49,
    "fiftyTwoWeekLow": 116.77,
@@ -999,9 +999,9 @@ window.DASHBOARD_DATA = {
    "price": 163.92,
    "prevClose": 169.49,
    "changePct": -3.29,
-   "volume": 5192483,
+   "volume": 5246069,
    "dayHigh": 166.335,
-   "dayLow": 160.51,
+   "dayLow": 160.52,
    "fiftyTwoWeekHigh": 254.35,
    "fiftyTwoWeekLow": 155.56,
    "marketTime": 1796763602,
@@ -1123,7 +1123,7 @@ window.DASHBOARD_DATA = {
     "price": 262.01,
     "changePct": 0.0
    },
-   "relVol": 1.2,
+   "relVol": 1.3,
    "avgVolume": 680321,
    "symbol": "LHX",
    "name": "L3Harris",
@@ -1132,9 +1132,9 @@ window.DASHBOARD_DATA = {
    "price": 262.01,
    "prevClose": 270.15,
    "changePct": -3.01,
-   "volume": 848530,
+   "volume": 866290,
    "dayHigh": 263.935,
-   "dayLow": 261.08,
+   "dayLow": 261.165,
    "fiftyTwoWeekHigh": 379.23,
    "fiftyTwoWeekLow": 232.34,
    "marketTime": 1796763602,
@@ -1214,7 +1214,7 @@ window.DASHBOARD_DATA = {
    "price": 306.52,
    "prevClose": 315.12,
    "changePct": -2.73,
-   "volume": 309294,
+   "volume": 316136,
    "dayHigh": 310.651,
    "dayLow": 303.75,
    "fiftyTwoWeekHigh": 460.0,
@@ -1290,8 +1290,8 @@ window.DASHBOARD_DATA = {
    "price": 357.26,
    "prevClose": 366.52,
    "changePct": -2.53,
-   "volume": 401257,
-   "dayHigh": 357.54,
+   "volume": 409268,
+   "dayHigh": 357.52,
    "dayLow": 349.17,
    "fiftyTwoWeekHigh": 376.86,
    "fiftyTwoWeekLow": 256.11,
@@ -1357,7 +1357,7 @@ window.DASHBOARD_DATA = {
     "price": 6.72,
     "changePct": 0.45
    },
-   "relVol": 0.9,
+   "relVol": 1.0,
    "avgVolume": 8484329,
    "symbol": "RDW",
    "name": "Redwire",
@@ -1366,7 +1366,7 @@ window.DASHBOARD_DATA = {
    "price": 6.69,
    "prevClose": 6.86,
    "changePct": -2.48,
-   "volume": 7993136,
+   "volume": 8134940,
    "dayHigh": 6.73,
    "dayLow": 6.5,
    "fiftyTwoWeekHigh": 26.64,
@@ -1430,8 +1430,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 570.0,
-    "changePct": -0.67
+    "price": 573.85,
+    "changePct": 0.0
    },
    "relVol": 1.1,
    "avgVolume": 512429,
@@ -1442,7 +1442,7 @@ window.DASHBOARD_DATA = {
    "price": 573.85,
    "prevClose": 586.8,
    "changePct": -2.21,
-   "volume": 549618,
+   "volume": 570856,
    "dayHigh": 577.315,
    "dayLow": 570.47,
    "fiftyTwoWeekHigh": 774.0,
@@ -1506,8 +1506,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 57.13,
-    "changePct": -0.02
+    "price": 57.42,
+    "changePct": 0.49
    },
    "relVol": 1.1,
    "avgVolume": 10208291,
@@ -1594,7 +1594,7 @@ window.DASHBOARD_DATA = {
    "price": 81.82,
    "prevClose": 83.29,
    "changePct": -1.76,
-   "volume": 1293940,
+   "volume": 1318877,
    "dayHigh": 81.95,
    "dayLow": 80.405,
    "fiftyTwoWeekHigh": 101.57,
@@ -1684,8 +1684,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 31.35,
-    "changePct": 2.89
+    "price": 31.23,
+    "changePct": 2.49
    },
    "relVol": 1.3,
    "avgVolume": 2376260,
@@ -1747,7 +1747,7 @@ window.DASHBOARD_DATA = {
    "price": 81.79,
    "prevClose": 80.71,
    "changePct": 1.34,
-   "volume": 157724,
+   "volume": 159980,
    "dayHigh": 81.905,
    "dayLow": 79.12,
    "fiftyTwoWeekHigh": 93.98,
@@ -1798,7 +1798,7 @@ window.DASHBOARD_DATA = {
    "price": 203.59,
    "prevClose": 206.26,
    "changePct": -1.29,
-   "volume": 2297143,
+   "volume": 2378600,
    "dayHigh": 204.21,
    "dayLow": 201.34,
    "fiftyTwoWeekHigh": 226.88,
@@ -1865,7 +1865,7 @@ window.DASHBOARD_DATA = {
     "price": 142.33,
     "changePct": 0.0
    },
-   "relVol": 1.5,
+   "relVol": 1.9,
    "avgVolume": 870078,
    "symbol": "LDOS",
    "name": "Leidos",
@@ -1874,7 +1874,7 @@ window.DASHBOARD_DATA = {
    "price": 142.33,
    "prevClose": 140.67,
    "changePct": 1.18,
-   "volume": 1269254,
+   "volume": 1692575,
    "dayHigh": 143.525,
    "dayLow": 137.415,
    "fiftyTwoWeekHigh": 205.0,
@@ -2014,8 +2014,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 1198.25,
-    "changePct": -0.8
+    "price": 1122.11,
+    "changePct": -7.1
    },
    "relVol": 1.6,
    "avgVolume": 156778,
@@ -2026,8 +2026,8 @@ window.DASHBOARD_DATA = {
    "price": 1207.92,
    "prevClose": 1216.82,
    "changePct": -0.73,
-   "volume": 245041,
-   "dayHigh": 1210.0,
+   "volume": 248987,
+   "dayHigh": 1209.45,
    "dayLow": 1177.725,
    "fiftyTwoWeekHigh": 1463.03,
    "fiftyTwoWeekLow": 1071.25,
@@ -2098,7 +2098,7 @@ window.DASHBOARD_DATA = {
    "price": 1.38,
    "prevClose": 1.37,
    "changePct": 0.73,
-   "volume": 423875,
+   "volume": 424450,
    "dayHigh": 1.41,
    "dayLow": 1.3,
    "fiftyTwoWeekHigh": 5.43,
@@ -2160,7 +2160,11 @@ window.DASHBOARD_DATA = {
     622.87,
     623.01
    ],
-   "ext": null,
+   "ext": {
+    "label": "after-hours",
+    "price": 623.01,
+    "changePct": 0.0
+   },
    "relVol": 0.9,
    "avgVolume": 720954,
    "symbol": "LMT",
@@ -2170,9 +2174,9 @@ window.DASHBOARD_DATA = {
    "price": 623.01,
    "prevClose": 627.11,
    "changePct": -0.65,
-   "volume": 659992,
+   "volume": 672368,
    "dayHigh": 624.05,
-   "dayLow": 613.29,
+   "dayLow": 613.3,
    "fiftyTwoWeekHigh": 692.0,
    "fiftyTwoWeekLow": 455.88,
    "marketTime": 1796763602,
@@ -2232,8 +2236,12 @@ window.DASHBOARD_DATA = {
     334.71,
     334.71
    ],
-   "ext": null,
-   "relVol": 1.1,
+   "ext": {
+    "label": "after-hours",
+    "price": 332.8,
+    "changePct": -0.57
+   },
+   "relVol": 1.4,
    "avgVolume": 2597013,
    "symbol": "GE",
    "name": "GE Aerospace",
@@ -2242,7 +2250,7 @@ window.DASHBOARD_DATA = {
    "price": 334.71,
    "prevClose": 336.82,
    "changePct": -0.63,
-   "volume": 2891867,
+   "volume": 3512743,
    "dayHigh": 334.92,
    "dayLow": 324.41,
    "fiftyTwoWeekHigh": 388.84,
@@ -2318,7 +2326,7 @@ window.DASHBOARD_DATA = {
    "price": 58.96,
    "prevClose": 58.59,
    "changePct": 0.63,
-   "volume": 866794,
+   "volume": 883729,
    "dayHigh": 59.82,
    "dayLow": 57.143,
    "fiftyTwoWeekHigh": 74.63,
@@ -2382,8 +2390,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 116.03,
-    "changePct": 10.89
+    "price": 114.71,
+    "changePct": 9.62
    },
    "relVol": 1.9,
    "avgVolume": 906405,
@@ -2459,7 +2467,7 @@ window.DASHBOARD_DATA = {
    "ext": {
     "label": "after-hours",
     "price": 3.73,
-    "changePct": 0.18
+    "changePct": 0.22
    },
    "relVol": 1.2,
    "avgVolume": 19265532,
@@ -2470,7 +2478,7 @@ window.DASHBOARD_DATA = {
    "price": 3.72,
    "prevClose": 3.74,
    "changePct": -0.53,
-   "volume": 22319622,
+   "volume": 23073135,
    "dayHigh": 3.73,
    "dayLow": 3.46,
    "fiftyTwoWeekHigh": 16.585,
@@ -2546,8 +2554,8 @@ window.DASHBOARD_DATA = {
    "price": 37.97,
    "prevClose": 37.8,
    "changePct": 0.45,
-   "volume": 1437173,
-   "dayHigh": 39.06,
+   "volume": 1453126,
+   "dayHigh": 39.05,
    "dayLow": 37.665,
    "fiftyTwoWeekHigh": 45.37,
    "fiftyTwoWeekLow": 29.94,
@@ -2684,7 +2692,11 @@ window.DASHBOARD_DATA = {
     35.59,
     35.58
    ],
-   "ext": null,
+   "ext": {
+    "label": "after-hours",
+    "price": 35.58,
+    "changePct": 0.0
+   },
    "relVol": 3.1,
    "avgVolume": 547500,
    "symbol": "DRS",
@@ -2729,6 +2741,82 @@ window.DASHBOARD_DATA = {
   },
   {
    "spark": [
+    476.36,
+    479.87,
+    477.84,
+    477.55,
+    479.29,
+    483.4,
+    484.57,
+    484.33,
+    484.16,
+    481.94,
+    474.56,
+    472.61,
+    473.18,
+    469.54,
+    471.36,
+    465.33,
+    462.33,
+    463.63,
+    462.26,
+    462.39,
+    462.38,
+    463.93,
+    466.93,
+    469.8,
+    470.32,
+    470.11
+   ],
+   "ext": {
+    "label": "after-hours",
+    "price": 470.11,
+    "changePct": 0.0
+   },
+   "relVol": 1.4,
+   "avgVolume": 231035,
+   "symbol": "CW",
+   "name": "Curtiss-Wright",
+   "vertical": "Engines & Suppliers",
+   "description": "Flow control for naval nuclear propulsion, embedded defense computing, and actuation systems.",
+   "price": 470.11,
+   "prevClose": 471.38,
+   "changePct": -0.27,
+   "volume": 331187,
+   "dayHigh": 471.06,
+   "dayLow": 458.89,
+   "fiftyTwoWeekHigh": 808.16,
+   "fiftyTwoWeekLow": 432.7,
+   "marketTime": 1796763701,
+   "news": [
+    {
+     "title": "Curtiss-Wright (NYSE:CW) - Stock Analysis - Simply Wall St",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YSTdDQ1REY2hPMkl0dU1McE9sRXZSTC1xSURqTmVlcXpSWnZJVk9rRjdtaVRBT29tek9GTEROcTRaclQ0cHB4Zk8yRWFfMVdFTUlsbkdNSFZ4NFBRZUdhMG0ya29sS1hnVnpUVF9nS2NNLVU1cVM4?oc=5",
+     "pubDate": "Sun, 06 Dec 2026 08:00:00 GMT",
+     "source": "Simply Wall St"
+    },
+    {
+     "title": "Why Curtiss-Wright (CW) Stock Is Falling Today - Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ1VyXzlkYXZReGF2aEZDaVpiM0hTVXFLRWFjemJqUDgyRXc1VG9IeXdjcDNXNGpiWEZOVTN0MkhUeC1nbjNkdWRTVHJZelVMZks5OFBOTmJOZHNTTzhKVWhXOWkyZnFKMDh6Sl9JMWRkUTk1OHFoNDZ2bzJIbWIxTmkyZDItdXR6aU1RMDU3eUQ2NEYtMVJN?oc=5",
+     "pubDate": "Wed, 07 Oct 2026 07:00:00 GMT",
+     "source": "Yahoo Finance"
+    },
+    {
+     "title": "Curtiss-Wright: The Hunt For The Next Compounder (NYSE:CW) - Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOd0diVklNRnNEbDdFUHBISDZGZzRTQ3c3QmVwUzV2OWN2cnR6YUhXMGJtRllQUFVkQW1ZanVvaTZycEh2eXpNN3hVOGhxRWdQWENWbHlKbkM4aHJtOXltaUg2V2pBOXlSaW5wT3ZERG9DQ0VwalpBOG0tMjB6cC1ONTJ3N2xaOVlOOFY4X0FWNUxBQQ?oc=5",
+     "pubDate": "Thu, 03 Dec 2026 19:47:24 GMT",
+     "source": "Seeking Alpha"
+    },
+    {
+     "title": "Stifel Nicolaus Issues Pessimistic Forecast for Curtiss-Wright (NYSE:CW) Stock Price - MarketBeat",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQclBJOVA0Y3NZVVgxMUIwdlBndG9zTm1sMjdHMGZHT1JIMWcwTVcyQWtHblVlT3UwbDJvZm9aalQtVDhVdzd0bG5xRm9qWlgwbG1CbC1lVXluUjN2Z3ZBVjIxZWdRQWxzc1ZmYXVJdXI0NFctdEtkMlpwS3drbnd5dHhrU3NQakk1aUc0QmRZeUh0Y3FLREJqbUx3YmxpVFEzQTY2clJNSmQ3a3UtVVQ2bWt2R0NXZi1uMXpHR3BkVFhoZ0t1Q3hQMVJyNUJIUkJFdU81ZGFWQ2RVX2ww?oc=5",
+     "pubDate": "Tue, 08 Dec 2026 17:47:19 GMT",
+     "source": "MarketBeat"
+    }
+   ]
+  },
+  {
+   "spark": [
     125.42,
     126.52,
     126.11,
@@ -2756,7 +2844,11 @@ window.DASHBOARD_DATA = {
     131.27,
     131.35
    ],
-   "ext": null,
+   "ext": {
+    "label": "after-hours",
+    "price": 131.35,
+    "changePct": 0.0
+   },
    "relVol": 1.2,
    "avgVolume": 1297771,
    "symbol": "BWXT",
@@ -2766,7 +2858,7 @@ window.DASHBOARD_DATA = {
    "price": 131.35,
    "prevClose": 131.03,
    "changePct": 0.24,
-   "volume": 1576193,
+   "volume": 1595193,
    "dayHigh": 131.41,
    "dayLow": 128.72,
    "fiftyTwoWeekHigh": 241.82,
@@ -2796,81 +2888,6 @@ window.DASHBOARD_DATA = {
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaGFKQW85QzI5czFzX2tBc3MtbWFQeGFpbEFwc3kxMEFNR1NuZ1VkOEVaLU51Q19FZ1hVX2VvVGZrNVNqTjR2d08wYzhFdDlCeUptOFZjdVI2a0tuWXkwQXhac1NsRVNXRTdBa1U2czV0ci1pRUxvanhKNkliUnNuV0QyenZmOU9SeFZkbTczYWtENkRGNTAtb0VkTnRJQQ?oc=5",
      "pubDate": "Fri, 04 Dec 2026 02:14:00 GMT",
      "source": "Yahoo Finance"
-    }
-   ]
-  },
-  {
-   "spark": [
-    476.36,
-    479.87,
-    477.84,
-    477.55,
-    479.29,
-    483.4,
-    484.57,
-    484.33,
-    484.16,
-    481.94,
-    474.56,
-    472.61,
-    473.18,
-    469.54,
-    471.36,
-    465.33,
-    462.33,
-    463.63,
-    462.26,
-    462.39,
-    462.38,
-    463.93,
-    466.93,
-    469.8,
-    470.11
-   ],
-   "ext": {
-    "label": "after-hours",
-    "price": 470.11,
-    "changePct": -0.04
-   },
-   "relVol": 0.9,
-   "avgVolume": 231035,
-   "symbol": "CW",
-   "name": "Curtiss-Wright",
-   "vertical": "Engines & Suppliers",
-   "description": "Flow control for naval nuclear propulsion, embedded defense computing, and actuation systems.",
-   "price": 470.32,
-   "prevClose": 471.38,
-   "changePct": -0.22,
-   "volume": 196688,
-   "dayHigh": 471.06,
-   "dayLow": 458.89,
-   "fiftyTwoWeekHigh": 808.16,
-   "fiftyTwoWeekLow": 432.7,
-   "marketTime": 1796763599,
-   "news": [
-    {
-     "title": "Curtiss-Wright (NYSE:CW) - Stock Analysis - Simply Wall St",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YSTdDQ1REY2hPMkl0dU1McE9sRXZSTC1xSURqTmVlcXpSWnZJVk9rRjdtaVRBT29tek9GTEROcTRaclQ0cHB4Zk8yRWFfMVdFTUlsbkdNSFZ4NFBRZUdhMG0ya29sS1hnVnpUVF9nS2NNLVU1cVM4?oc=5",
-     "pubDate": "Sun, 06 Dec 2026 08:00:00 GMT",
-     "source": "Simply Wall St"
-    },
-    {
-     "title": "Why Curtiss-Wright (CW) Stock Is Falling Today - Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ1VyXzlkYXZReGF2aEZDaVpiM0hTVXFLRWFjemJqUDgyRXc1VG9IeXdjcDNXNGpiWEZOVTN0MkhUeC1nbjNkdWRTVHJZelVMZks5OFBOTmJOZHNTTzhKVWhXOWkyZnFKMDh6Sl9JMWRkUTk1OHFoNDZ2bzJIbWIxTmkyZDItdXR6aU1RMDU3eUQ2NEYtMVJN?oc=5",
-     "pubDate": "Wed, 07 Oct 2026 07:00:00 GMT",
-     "source": "Yahoo Finance"
-    },
-    {
-     "title": "Curtiss-Wright: The Hunt For The Next Compounder (NYSE:CW) - Seeking Alpha",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOd0diVklNRnNEbDdFUHBISDZGZzRTQ3c3QmVwUzV2OWN2cnR6YUhXMGJtRllQUFVkQW1ZanVvaTZycEh2eXpNN3hVOGhxRWdQWENWbHlKbkM4aHJtOXltaUg2V2pBOXlSaW5wT3ZERG9DQ0VwalpBOG0tMjB6cC1ONTJ3N2xaOVlOOFY4X0FWNUxBQQ?oc=5",
-     "pubDate": "Thu, 03 Dec 2026 19:47:24 GMT",
-     "source": "Seeking Alpha"
-    },
-    {
-     "title": "Stifel Nicolaus Issues Pessimistic Forecast for Curtiss-Wright (NYSE:CW) Stock Price - MarketBeat",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQclBJOVA0Y3NZVVgxMUIwdlBndG9zTm1sMjdHMGZHT1JIMWcwTVcyQWtHblVlT3UwbDJvZm9aalQtVDhVdzd0bG5xRm9qWlgwbG1CbC1lVXluUjN2Z3ZBVjIxZWdRQWxzc1ZmYXVJdXI0NFctdEtkMlpwS3drbnd5dHhrU3NQakk1aUc0QmRZeUh0Y3FLREJqbUx3YmxpVFEzQTY2clJNSmQ3a3UtVVQ2bWt2R0NXZi1uMXpHR3BkVFhoZ0t1Q3hQMVJyNUJIUkJFdU81ZGFWQ2RVX2ww?oc=5",
-     "pubDate": "Tue, 08 Dec 2026 17:47:19 GMT",
-     "source": "MarketBeat"
     }
    ]
   },
@@ -2977,24 +2994,28 @@ window.DASHBOARD_DATA = {
     226.24,
     228.16,
     228.94,
-    228.78
+    229.01
    ],
-   "ext": null,
-   "relVol": 0.8,
+   "ext": {
+    "label": "after-hours",
+    "price": 229.01,
+    "changePct": 0.0
+   },
+   "relVol": 1.1,
    "avgVolume": 1299036,
    "symbol": "HWM",
    "name": "Howmet Aerospace",
    "vertical": "Engines & Suppliers",
    "description": "Engineered metal components \u2014 jet engine airfoils, fasteners, and titanium structures for commercial and defense aircraft.",
-   "price": 228.78,
+   "price": 229.01,
    "prevClose": 228.64,
-   "changePct": 0.06,
-   "volume": 1021361,
+   "changePct": 0.16,
+   "volume": 1470062,
    "dayHigh": 229.26,
    "dayLow": 224.4,
    "fiftyTwoWeekHigh": 310.0,
    "fiftyTwoWeekLow": 183.52,
-   "marketTime": 1796763600,
+   "marketTime": 1796763709,
    "news": [
     {
      "title": "Howmet Aerospace Inc. (HWM) Stock Price, News, Quote & History - Yahoo! Finance Canada",
@@ -3065,7 +3086,7 @@ window.DASHBOARD_DATA = {
    "price": 376.93,
    "prevClose": 377.11,
    "changePct": -0.05,
-   "volume": 743217,
+   "volume": 775641,
    "dayHigh": 378.465,
    "dayLow": 370.38,
    "fiftyTwoWeekHigh": 400.0,
@@ -3207,8 +3228,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 2.08,
-    "changePct": 0.97
+    "price": 2.07,
+    "changePct": 0.49
    },
    "relVol": 0.6,
    "avgVolume": 5618479,
@@ -3289,8 +3310,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 3.99,
-    "changePct": 1.01
+    "price": 4.0,
+    "changePct": 1.25
    },
    "relVol": 0.9,
    "avgVolume": 27773232,
@@ -3371,8 +3392,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 10.62,
-    "changePct": 0.47
+    "price": 10.61,
+    "changePct": 0.38
    },
    "relVol": 0.5,
    "avgVolume": 4436245,
@@ -3383,7 +3404,7 @@ window.DASHBOARD_DATA = {
    "price": 10.57,
    "prevClose": 11.57,
    "changePct": -8.64,
-   "volume": 2077835,
+   "volume": 2098088,
    "dayHigh": 10.82,
    "dayLow": 10.01,
    "fiftyTwoWeekHigh": 34.926,
@@ -3536,7 +3557,7 @@ window.DASHBOARD_DATA = {
    "ext": {
     "label": "after-hours",
     "price": 3.16,
-    "changePct": 0.61
+    "changePct": 0.64
    },
    "relVol": 0.9,
    "avgVolume": 19061562,
@@ -3547,7 +3568,7 @@ window.DASHBOARD_DATA = {
    "price": 3.14,
    "prevClose": 3.38,
    "changePct": -7.1,
-   "volume": 17287646,
+   "volume": 17431002,
    "dayHigh": 3.198,
    "dayLow": 3.02,
    "fiftyTwoWeekHigh": 9.29,
@@ -3620,7 +3641,7 @@ window.DASHBOARD_DATA = {
     "price": 109.2,
     "changePct": 0.0
    },
-   "relVol": 1.7,
+   "relVol": 1.8,
    "avgVolume": 3168987,
    "symbol": "BAH",
    "name": "Booz Allen",
@@ -3629,7 +3650,7 @@ window.DASHBOARD_DATA = {
    "price": 109.2,
    "prevClose": 102.49,
    "changePct": 6.55,
-   "volume": 5543438,
+   "volume": 5572963,
    "dayHigh": 112.59,
    "dayLow": 107.0,
    "fiftyTwoWeekHigh": 112.59,
@@ -3875,8 +3896,8 @@ window.DASHBOARD_DATA = {
    "price": 136.36,
    "prevClose": 141.27,
    "changePct": -3.48,
-   "volume": 498554,
-   "dayHigh": 137.945,
+   "volume": 508537,
+   "dayHigh": 137.92,
    "dayLow": 133.5,
    "fiftyTwoWeekHigh": 180.49,
    "fiftyTwoWeekLow": 116.77,
@@ -3957,9 +3978,9 @@ window.DASHBOARD_DATA = {
    "price": 163.92,
    "prevClose": 169.49,
    "changePct": -3.29,
-   "volume": 5192483,
+   "volume": 5246069,
    "dayHigh": 166.335,
-   "dayLow": 160.51,
+   "dayLow": 160.52,
    "fiftyTwoWeekHigh": 254.35,
    "fiftyTwoWeekLow": 155.56,
    "marketTime": 1796763602,
@@ -4081,7 +4102,7 @@ window.DASHBOARD_DATA = {
     "price": 262.01,
     "changePct": 0.0
    },
-   "relVol": 1.2,
+   "relVol": 1.3,
    "avgVolume": 680321,
    "symbol": "LHX",
    "name": "L3Harris",
@@ -4090,9 +4111,9 @@ window.DASHBOARD_DATA = {
    "price": 262.01,
    "prevClose": 270.15,
    "changePct": -3.01,
-   "volume": 848530,
+   "volume": 866290,
    "dayHigh": 263.935,
-   "dayLow": 261.08,
+   "dayLow": 261.165,
    "fiftyTwoWeekHigh": 379.23,
    "fiftyTwoWeekLow": 232.34,
    "marketTime": 1796763602,
