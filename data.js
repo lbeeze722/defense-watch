@@ -1,5 +1,5 @@
 window.DASHBOARD_DATA = {
- "generatedAt": "2026-12-08T21:22:11.596899+00:00",
+ "generatedAt": "2026-12-08T21:28:06.056229+00:00",
  "threshold": 3.0,
  "verticalOrder": [
   "Prime Contractors",
@@ -249,8 +249,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 2.07,
-    "changePct": 0.49
+    "price": 2.09,
+    "changePct": 1.46
    },
    "relVol": 0.6,
    "avgVolume": 5618479,
@@ -577,8 +577,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 3.16,
-    "changePct": 0.64
+    "price": 3.15,
+    "changePct": 0.32
    },
    "relVol": 0.9,
    "avgVolume": 19061562,
@@ -741,8 +741,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 9.99,
-    "changePct": 0.0
+    "price": 10.0,
+    "changePct": 0.1
    },
    "relVol": 1.2,
    "avgVolume": 5564221,
@@ -823,8 +823,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 184.0,
-    "changePct": -0.23
+    "price": 183.91,
+    "changePct": -0.28
    },
    "relVol": 1.4,
    "avgVolume": 12010103,
@@ -987,8 +987,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 163.71,
-    "changePct": -0.13
+    "price": 163.55,
+    "changePct": -0.23
    },
    "relVol": 1.1,
    "avgVolume": 4893607,
@@ -1019,16 +1019,16 @@ window.DASHBOARD_DATA = {
      "source": "The Motley Fool"
     },
     {
-     "title": "What Is Boeing (BA) Telling Investors About Its 737 Lawsuit Risk? - Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaHpDd1Q4UlQyWUtvSUVzWkVRbWhkV2pCSFVVS3ZOeHNHeGJEMXpDU0hvczc0WElZVHV0bFRVaFVhZmRPYzlEMnRYTjU1RDV3NWpHVG9FRVVRMV9vdFJLczBJdFBvUTYzSkgxYy1QejctcDBlQUpuOWZFUWJxbzRodjF2NU5iSzN2TU5fY3ZxQkZUZkhucXNFRkZSWlo?oc=5",
-     "pubDate": "Tue, 08 Dec 2026 00:18:00 GMT",
-     "source": "Yahoo Finance"
-    },
-    {
      "title": "Can Boeing Stock Jump 40% From $169? - Trefis",
      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU3plM29zYjktSXBvMExiUU80NUdsTl9oWjlTd194amtsR1hpNURlcWFBNXlTRVBxTzlYbzB6bUlkai1iQXFfNlhqMC1tMnA3LUZMb2czbVlXeVlIcWMwdEtwVlZBZGxEV3N5QnFfanVROE55NFpRRUNRM3Y4VGg2LURzZUFUc2FnVmViclNHZHhTM0hlX004?oc=5",
      "pubDate": "Mon, 07 Dec 2026 06:03:56 GMT",
      "source": "Trefis"
+    },
+    {
+     "title": "What Is Boeing (BA) Telling Investors About Its 737 Lawsuit Risk? - Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaHpDd1Q4UlQyWUtvSUVzWkVRbWhkV2pCSFVVS3ZOeHNHeGJEMXpDU0hvczc0WElZVHV0bFRVaFVhZmRPYzlEMnRYTjU1RDV3NWpHVG9FRVVRMV9vdFJLczBJdFBvUTYzSkgxYy1QejctcDBlQUpuOWZFUWJxbzRodjF2NU5iSzN2TU5fY3ZxQkZUZkhucXNFRkZSWlo?oc=5",
+     "pubDate": "Tue, 08 Dec 2026 00:18:00 GMT",
+     "source": "Yahoo Finance"
     },
     {
      "title": "Boeing Stock (NYSE:BA) Slips With November Delivery Numbers - TipRanks",
@@ -1087,7 +1087,14 @@ window.DASHBOARD_DATA = {
    "fiftyTwoWeekHigh": 736.83,
    "fiftyTwoWeekLow": 434.7,
    "marketTime": 1796763602,
-   "news": []
+   "news": [
+    {
+     "title": "CACI Intl downgraded by Goldman with a new price target - Quantisnow",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUi1hamJmLXR0VHJfZXJORzVPREp4YWdlM28yQ1k3alRoVFdiQUREcnVndUlmZ2dfSTlPaTN6ZTFXajhVdy14b0dvVTNvQXoydkVHM0J6SEFPX1ctYkZnWEpKNVJpbnhLUWluTmhOaVlKUXBDMFE0YjZZeDQ3VU9aVmFKY2dZYzMxY1pqSnI4bUpGNVdlOHZsa014OHZDczg?oc=5",
+     "pubDate": "Thu, 12 Dec 2024 08:00:00 GMT",
+     "source": "Quantisnow"
+    }
+   ]
   },
   {
    "spark": [
@@ -1278,8 +1285,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 352.06,
-    "changePct": -1.46
+    "price": 357.26,
+    "changePct": 0.0
    },
    "relVol": 1.1,
    "avgVolume": 380459,
@@ -1354,8 +1361,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 6.72,
-    "changePct": 0.45
+    "price": 6.7,
+    "changePct": 0.2
    },
    "relVol": 1.0,
    "avgVolume": 8484329,
@@ -1506,8 +1513,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 57.42,
-    "changePct": 0.49
+    "price": 57.29,
+    "changePct": 0.26
    },
    "relVol": 1.1,
    "avgVolume": 10208291,
@@ -1684,8 +1691,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 31.23,
-    "changePct": 2.49
+    "price": 31.15,
+    "changePct": 2.23
    },
    "relVol": 1.3,
    "avgVolume": 2376260,
@@ -1786,8 +1793,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 203.7,
-    "changePct": 0.05
+    "price": 203.59,
+    "changePct": 0.0
    },
    "relVol": 1.0,
    "avgVolume": 2279084,
@@ -2014,8 +2021,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 1122.11,
-    "changePct": -7.1
+    "price": 1207.92,
+    "changePct": 0.0
    },
    "relVol": 1.6,
    "avgVolume": 156778,
@@ -2088,7 +2095,11 @@ window.DASHBOARD_DATA = {
     1.38,
     1.38
    ],
-   "ext": null,
+   "ext": {
+    "label": "after-hours",
+    "price": 1.38,
+    "changePct": 0.0
+   },
    "relVol": 0.7,
    "avgVolume": 583575,
    "symbol": "KULR",
@@ -2238,8 +2249,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 332.8,
-    "changePct": -0.57
+    "price": 334.71,
+    "changePct": 0.0
    },
    "relVol": 1.4,
    "avgVolume": 2597013,
@@ -2390,8 +2401,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 114.71,
-    "changePct": 9.62
+    "price": 115.5,
+    "changePct": 10.38
    },
    "relVol": 1.9,
    "avgVolume": 906405,
@@ -2466,8 +2477,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 3.73,
-    "changePct": 0.22
+    "price": 3.71,
+    "changePct": -0.27
    },
    "relVol": 1.2,
    "avgVolume": 19265532,
@@ -3228,8 +3239,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 2.07,
-    "changePct": 0.49
+    "price": 2.09,
+    "changePct": 1.46
    },
    "relVol": 0.6,
    "avgVolume": 5618479,
@@ -3556,8 +3567,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 3.16,
-    "changePct": 0.64
+    "price": 3.15,
+    "changePct": 0.32
    },
    "relVol": 0.9,
    "avgVolume": 19061562,
@@ -3720,8 +3731,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 9.99,
-    "changePct": 0.0
+    "price": 10.0,
+    "changePct": 0.1
    },
    "relVol": 1.2,
    "avgVolume": 5564221,
@@ -3802,8 +3813,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 184.0,
-    "changePct": -0.23
+    "price": 183.91,
+    "changePct": -0.28
    },
    "relVol": 1.4,
    "avgVolume": 12010103,
@@ -3966,8 +3977,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 163.71,
-    "changePct": -0.13
+    "price": 163.55,
+    "changePct": -0.23
    },
    "relVol": 1.1,
    "avgVolume": 4893607,
@@ -3998,16 +4009,16 @@ window.DASHBOARD_DATA = {
      "source": "The Motley Fool"
     },
     {
-     "title": "What Is Boeing (BA) Telling Investors About Its 737 Lawsuit Risk? - Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaHpDd1Q4UlQyWUtvSUVzWkVRbWhkV2pCSFVVS3ZOeHNHeGJEMXpDU0hvczc0WElZVHV0bFRVaFVhZmRPYzlEMnRYTjU1RDV3NWpHVG9FRVVRMV9vdFJLczBJdFBvUTYzSkgxYy1QejctcDBlQUpuOWZFUWJxbzRodjF2NU5iSzN2TU5fY3ZxQkZUZkhucXNFRkZSWlo?oc=5",
-     "pubDate": "Tue, 08 Dec 2026 00:18:00 GMT",
-     "source": "Yahoo Finance"
-    },
-    {
      "title": "Can Boeing Stock Jump 40% From $169? - Trefis",
      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU3plM29zYjktSXBvMExiUU80NUdsTl9oWjlTd194amtsR1hpNURlcWFBNXlTRVBxTzlYbzB6bUlkai1iQXFfNlhqMC1tMnA3LUZMb2czbVlXeVlIcWMwdEtwVlZBZGxEV3N5QnFfanVROE55NFpRRUNRM3Y4VGg2LURzZUFUc2FnVmViclNHZHhTM0hlX004?oc=5",
      "pubDate": "Mon, 07 Dec 2026 06:03:56 GMT",
      "source": "Trefis"
+    },
+    {
+     "title": "What Is Boeing (BA) Telling Investors About Its 737 Lawsuit Risk? - Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaHpDd1Q4UlQyWUtvSUVzWkVRbWhkV2pCSFVVS3ZOeHNHeGJEMXpDU0hvczc0WElZVHV0bFRVaFVhZmRPYzlEMnRYTjU1RDV3NWpHVG9FRVVRMV9vdFJLczBJdFBvUTYzSkgxYy1QejctcDBlQUpuOWZFUWJxbzRodjF2NU5iSzN2TU5fY3ZxQkZUZkhucXNFRkZSWlo?oc=5",
+     "pubDate": "Tue, 08 Dec 2026 00:18:00 GMT",
+     "source": "Yahoo Finance"
     },
     {
      "title": "Boeing Stock (NYSE:BA) Slips With November Delivery Numbers - TipRanks",
@@ -4066,7 +4077,14 @@ window.DASHBOARD_DATA = {
    "fiftyTwoWeekHigh": 736.83,
    "fiftyTwoWeekLow": 434.7,
    "marketTime": 1796763602,
-   "news": []
+   "news": [
+    {
+     "title": "CACI Intl downgraded by Goldman with a new price target - Quantisnow",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUi1hamJmLXR0VHJfZXJORzVPREp4YWdlM28yQ1k3alRoVFdiQUREcnVndUlmZ2dfSTlPaTN6ZTFXajhVdy14b0dvVTNvQXoydkVHM0J6SEFPX1ctYkZnWEpKNVJpbnhLUWluTmhOaVlKUXBDMFE0YjZZeDQ3VU9aVmFKY2dZYzMxY1pqSnI4bUpGNVdlOHZsa014OHZDczg?oc=5",
+     "pubDate": "Thu, 12 Dec 2024 08:00:00 GMT",
+     "source": "Quantisnow"
+    }
+   ]
   },
   {
    "spark": [
@@ -4319,6 +4337,12 @@ window.DASHBOARD_DATA = {
    "source": "citybiz"
   },
   {
+   "title": "Thales CEO says European defence sector consolidation is almost impossible - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVkVsTHZlUHN1SEwyeVNjSy13amdqVG1OTS1Oa2xqMkZXMEhycFY5cG5kcnpWeTNVSVZncnlZcmtnc1c0Q1p0RDJESXZqcURHVFROVnJBanJYTk1ob21tUjF3dGRDbS1ncWtpRl9KT19WS0xqb2dDUk9BWEkteXNTaV9HaWhqZmZYUk5uMUJPVnNabF8wbndjRVN0NU9BOENvd2x1OHNPSGoyb0lodTNqaEhFYVRKUWR2MVVZc05xWXhEWmItX21lekMtSXBwclNObW1v?oc=5",
+   "pubDate": "Tue, 08 Dec 2026 11:15:46 GMT",
+   "source": "Reuters"
+  },
+  {
    "title": "Pratt & Whitney Lands $2.5-Billion Jet Engine Contract - Advanced Manufacturing",
    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPLXBLT3FhbjRha0VzNGctNFBVQnpsWHp3S3Q1VEx4X19sekh1NzdTYjhxY0VDaGhBeHRVLUxyMm1pTFhZZjlaRWpvbXdxYVZvMlBLcTJCaElqWmpqR3NocC1tSmtVcUZZb1lqSkMxUnNFMm9BRGhpbGJyekgyc1VncTBXRENxemdBWHM2UHVybzVjN0swZHhtVXI0S19LcUpqVl93QnRfN3gtcE5vMXVWZlAtdDh1U0ZWWklhd3NGTHFCTXVrLWdrakk4ckF1RzdUVDlBWjRiTk1pQjVTOWdUMElpV054dkZsOFBpWGlkdnVfcVNNMXZQSXJfd3o?oc=5",
    "pubDate": "Tue, 08 Dec 2026 14:20:00 GMT",
@@ -4329,12 +4353,6 @@ window.DASHBOARD_DATA = {
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeVJwYjhCWGxUcGFheFdkUEJOVmZrNXVpZkcwcU1ucHNuUkwwRlZRSVdBWE54UFI3eFVFZ2k1Um5hblVXSER3STRPcUFiT1h4bFJLelUybnBSM0RHRGNKWG9FcHZjVzh5aXhjLXZwZzhRdTlDTlVLUEdCUzNQT0RPTjVFa3pVcFBwc2NHaDdLNU9GOTQxeE00VEZzSHFkS1o4UlMxdXlJUUhnXzA2TXBSckJiV011MVIycEVHZS1uUQ?oc=5",
    "pubDate": "Tue, 08 Dec 2026 18:18:36 GMT",
    "source": "Breaking Defense"
-  },
-  {
-   "title": "Thales CEO says European defence sector consolidation is almost impossible - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVkVsTHZlUHN1SEwyeVNjSy13amdqVG1OTS1Oa2xqMkZXMEhycFY5cG5kcnpWeTNVSVZncnlZcmtnc1c0Q1p0RDJESXZqcURHVFROVnJBanJYTk1ob21tUjF3dGRDbS1ncWtpRl9KT19WS0xqb2dDUk9BWEkteXNTaV9HaWhqZmZYUk5uMUJPVnNabF8wbndjRVN0NU9BOENvd2x1OHNPSGoyb0lodTNqaEhFYVRKUWR2MVVZc05xWXhEWmItX21lekMtSXBwclNObW1v?oc=5",
-   "pubDate": "Tue, 08 Dec 2026 11:15:46 GMT",
-   "source": "Reuters"
   },
   {
    "title": "Aerospace technology company Dynamo moves to Buda | San Marcos - Buda - Kyle - Community Impact Newspaper",
@@ -4413,6 +4431,12 @@ window.DASHBOARD_DATA = {
    "source": "Reuters"
   },
   {
+   "title": "The Air Force Is Buying a LOCUST Laser Weapon (Again) - Laser Wars | Jared Keller",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPY0VaVnZtRVVrcExmOUFTUExmZlJVZHVUcGdLaEhUUWdhQ2c1bHFGdDZqaGF3aWN5ZnZ6VkViQmxFckxnUnB1eDNLeS1ueDRTUjFKVkYtcEx4OWU5Z0VDWm0yeTlMQVZCMk9PLU1YZkQyTzNDaUJIaFAyemthOFcxbHpldw?oc=5",
+   "pubDate": "Tue, 08 Dec 2026 13:32:27 GMT",
+   "source": "Laser Wars | Jared Keller"
+  },
+  {
    "title": "Air Force, DIU usher MMA competition along with 7 new awards - DefenseScoop",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdk94UjBjc0JRYlYxU0wtTFFYZmY0dm54RDhtc3RfQmlrMlNQUk9yRlFVVG1ubVdnREZKSlZTWS1fdmUyaFU0Unk5VEZLOXJmNlJqeXZqZ09QTG13ZXRNOEk2alM3VC1nRFVkdVJkMTRKRFFGU3pFNnRPRldITm9qbVAzaWlIUQ?oc=5",
    "pubDate": "Tue, 08 Dec 2026 11:54:34 GMT",
@@ -4423,12 +4447,6 @@ window.DASHBOARD_DATA = {
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNX3daU29seWxEZDNUUnpMdVd2WmkzZkl0RTRBRGxlNE9pQWg4eG5GcW91LUF0cVRaU0RTWmxnbG1iSGd6cFl1dlI3MVBoRVZNcE40TE0xcV9aRmg4VmdXUlVhcVM2b3dSZldhV19Balp4OF80WXVFeXA2OXFMSHdoV0tSR19Fei14MWhuOThB?oc=5",
    "pubDate": "Mon, 07 Dec 2026 22:26:47 GMT",
    "source": "U.S. Department of War (.gov)"
-  },
-  {
-   "title": "The Air Force Is Buying a LOCUST Laser Weapon (Again) - Laser Wars | Jared Keller",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPY0VaVnZtRVVrcExmOUFTUExmZlJVZHVUcGdLaEhUUWdhQ2c1bHFGdDZqaGF3aWN5ZnZ6VkViQmxFckxnUnB1eDNLeS1ueDRTUjFKVkYtcEx4OWU5Z0VDWm0yeTlMQVZCMk9PLU1YZkQyTzNDaUJIaFAyemthOFcxbHpldw?oc=5",
-   "pubDate": "Tue, 08 Dec 2026 13:32:27 GMT",
-   "source": "Laser Wars | Jared Keller"
   },
   {
    "title": "Scale AI awarded Army Research Laboratory AI Support Task - OrangeSlices AI",
