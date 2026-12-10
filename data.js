@@ -1,5 +1,5 @@
 window.DASHBOARD_DATA = {
- "generatedAt": "2026-12-10T19:39:55.076529+00:00",
+ "generatedAt": "2026-12-10T19:45:09.258412+00:00",
  "threshold": 3.0,
  "verticalOrder": [
   "Prime Contractors",
