@@ -1,5 +1,5 @@
 window.DASHBOARD_DATA = {
- "generatedAt": "2026-12-18T21:10:36.487992+00:00",
+ "generatedAt": "2026-12-18T21:16:08.393954+00:00",
  "threshold": 3.0,
  "verticalOrder": [
   "Prime Contractors",
@@ -191,7 +191,7 @@ window.DASHBOARD_DATA = {
    "date": "2026-12-18",
    "advancers": 40,
    "decliners": 0,
-   "avgChangePct": 7.98,
+   "avgChangePct": 7.92,
    "topMovers": [
     {
      "symbol": "RCAT",
@@ -207,11 +207,11 @@ window.DASHBOARD_DATA = {
     },
     {
      "symbol": "UMAC",
-     "changePct": 20.05
+     "changePct": 19.9
     },
     {
      "symbol": "RDW",
-     "changePct": 18.78
+     "changePct": 19.14
     }
    ],
    "summary": "It's a post-SpaceX-IPO rotation, not a broad defense selloff. SpaceX debuted June 12 (priced $135, trading near $161 for a ~$1.75T cap \u2014 short of the $2T some hoped), and traders are taking profits across pure-play space names while rotating into established defense. That split is today's whole story: small space/drone names (LUNR, RDW, RCAT, KULR) are down hard, while aerospace and defense primes (GE, RTX, LHX, HWM) are bid. Geopolitics is a secondary, stabilizing factor \u2014 a US-Iran memorandum of understanding is set to be signed June 19."
@@ -249,10 +249,10 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 2.5,
-    "changePct": -0.44
+    "price": 2.46,
+    "changePct": -1.99
    },
-   "relVol": 1.8,
+   "relVol": 2.0,
    "avgVolume": 5987302,
    "symbol": "RCAT",
    "name": "Red Cat Holdings",
@@ -261,7 +261,7 @@ window.DASHBOARD_DATA = {
    "price": 2.51,
    "prevClose": 1.82,
    "changePct": 37.53,
-   "volume": 10918716,
+   "volume": 11834454,
    "dayHigh": 2.53,
    "dayLow": 2.16,
    "fiftyTwoWeekHigh": 18.78,
@@ -331,10 +331,10 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 10.73,
-    "changePct": -0.83
+    "price": 10.78,
+    "changePct": -0.37
    },
-   "relVol": 1.7,
+   "relVol": 1.8,
    "avgVolume": 7324491,
    "symbol": "LUNR",
    "name": "Intuitive Machines",
@@ -343,7 +343,7 @@ window.DASHBOARD_DATA = {
    "price": 10.82,
    "prevClose": 8.62,
    "changePct": 25.52,
-   "volume": 12473648,
+   "volume": 13060244,
    "dayHigh": 10.85,
    "dayLow": 9.07,
    "fiftyTwoWeekHigh": 46.75,
@@ -413,10 +413,10 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 4.69,
-    "changePct": 0.17
+    "price": 4.7,
+    "changePct": 0.36
    },
-   "relVol": 1.6,
+   "relVol": 1.7,
    "avgVolume": 32538141,
    "symbol": "ONDS",
    "name": "Ondas Holdings",
@@ -425,7 +425,7 @@ window.DASHBOARD_DATA = {
    "price": 4.68,
    "prevClose": 3.73,
    "changePct": 25.47,
-   "volume": 52244047,
+   "volume": 55597374,
    "dayHigh": 4.72,
    "dayLow": 4.21,
    "fiftyTwoWeekHigh": 15.28,
@@ -490,28 +490,29 @@ window.DASHBOARD_DATA = {
     11.21,
     11.5,
     11.6,
-    11.59
+    11.59,
+    11.57
    ],
    "ext": {
     "label": "after-hours",
     "price": 11.56,
-    "changePct": -0.22
+    "changePct": -0.09
    },
-   "relVol": 1.3,
+   "relVol": 1.7,
    "avgVolume": 1720546,
    "symbol": "UMAC",
    "name": "Unusual Machines",
    "vertical": "Drones & Counter-UAS",
    "description": "NDAA-compliant drone components and FPV drones; positioned in the US drone supply-chain onshoring push.",
-   "price": 11.59,
+   "price": 11.57,
    "prevClose": 9.65,
-   "changePct": 20.05,
-   "volume": 2260275,
+   "changePct": 19.9,
+   "volume": 2854041,
    "dayHigh": 11.66,
    "dayLow": 10.4,
    "fiftyTwoWeekHigh": 34.926,
    "fiftyTwoWeekLow": 7.94,
-   "marketTime": 1797627599,
+   "marketTime": 1797627600,
    "news": [
     {
      "title": "Unusual Machines (UMAC) Stock Looks Expensive Given Its Cash Flow Outlook - Yahoo Finance",
@@ -571,28 +572,29 @@ window.DASHBOARD_DATA = {
     6.23,
     6.32,
     6.51,
-    6.64
+    6.64,
+    6.66
    ],
    "ext": {
     "label": "after-hours",
-    "price": 6.58,
+    "price": 6.6,
     "changePct": -0.9
    },
-   "relVol": 1.2,
+   "relVol": 1.7,
    "avgVolume": 10842749,
    "symbol": "RDW",
    "name": "Redwire",
    "vertical": "Space",
    "description": "Space infrastructure \u2014 solar arrays, sensors, in-space manufacturing; expanding into defense space and drones (Edge Autonomy).",
-   "price": 6.64,
+   "price": 6.66,
    "prevClose": 5.59,
-   "changePct": 18.78,
-   "volume": 13343958,
-   "dayHigh": 6.65,
+   "changePct": 19.14,
+   "volume": 18075497,
+   "dayHigh": 6.66,
    "dayLow": 5.93,
    "fiftyTwoWeekHigh": 26.64,
    "fiftyTwoWeekLow": 5.395,
-   "marketTime": 1797627599,
+   "marketTime": 1797627603,
    "news": [
     {
      "title": "Cramer's lightning round: 'Redwire does not look good' - CNBC",
@@ -628,87 +630,6 @@ window.DASHBOARD_DATA = {
   },
   {
    "spark": [
-    1.18,
-    1.16,
-    1.17,
-    1.19,
-    1.19,
-    1.24,
-    1.25,
-    1.25,
-    1.25,
-    1.24,
-    1.19,
-    1.18,
-    1.21,
-    1.22,
-    1.22,
-    1.31,
-    1.36,
-    1.37,
-    1.42,
-    1.42,
-    1.39,
-    1.39,
-    1.38,
-    1.35,
-    1.38
-   ],
-   "ext": {
-    "label": "after-hours",
-    "price": 1.41,
-    "changePct": 2.15
-   },
-   "relVol": 1.2,
-   "avgVolume": 712696,
-   "symbol": "KULR",
-   "name": "KULR Technology",
-   "vertical": "Defense Tech & Software",
-   "description": "Thermal management and battery-safety tech for space, defense, and energy storage; also holds bitcoin treasury.",
-   "price": 1.38,
-   "prevClose": 1.21,
-   "changePct": 14.05,
-   "volume": 888352,
-   "dayHigh": 1.44,
-   "dayLow": 1.31,
-   "fiftyTwoWeekHigh": 5.43,
-   "fiftyTwoWeekLow": 1.14,
-   "marketTime": 1797627592,
-   "news": [
-    {
-     "title": "KULR Technology Group, Inc. (KULR) stock price, news, quote and history - Yahoo Finance UK",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUZWNNYXhCZFgyQy10QmRvSnRjYWZjRXpLSmRqY29yOXRueFRwTVRzZHN6ZHJtN3ZLVHJwNklTbHZ3dm9PWjgxTHkyclJZRFhKRVE?oc=5",
-     "pubDate": "Wed, 16 Dec 2026 00:35:53 GMT",
-     "source": "Yahoo Finance UK"
-    },
-    {
-     "title": "KULR Technology Group (KULR) Stock Chart - StockTitan",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1abTFZZHRHYzZUNFFsWjY1VTd2UWdLYVVmYUlPY3A5dWVFYXFleW15aC1VaU4wcjZKQlVFcHFFajlWVUkwbUxtYjFubEFUc2Mz?oc=5",
-     "pubDate": "Fri, 18 Dec 2026 12:54:04 GMT",
-     "source": "StockTitan"
-    },
-    {
-     "title": "KULR Technology Group, Inc. Announces Court Date and Shareholder Procedures for Section 205 Action - Nasdaq",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZkVFdTRmX3BRNlpJM2gxemhTWlhDdEEwVW5EbmlSelotOXM2MTU3NUZqM2FBY01pSWkyWWg1eUU1NUIzb1UzNGQ3Rk9YWkRqSmE4MnNkbUdZOVcxMkQ3cVZOb0hrN1VEcmUxOVJfSFc4VFRIaHNwc3E3Y2x2cTBVaU1wZzJyRkJVcDg3cWtkd0lWZ0JnQXlkdUstRHNNUlpMUXlCSHlJMWVjV0MxcVgzbGtZam9JRnNz?oc=5",
-     "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT",
-     "source": "Nasdaq"
-    },
-    {
-     "title": "Why Is KULR Technology Group Stock Gaining Tuesday? - Benzinga",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc0hhU1Q3YlNRX0Q1NzhUd2cwTUlPbDMydDNUYVE0anZSUHpkSXhFNlNqbDVGeFpDaU9WNmRNX2dMRUtOR3VlZ28wX2RiM2hVWGMzcjNFRF9CcTI3N3Z5X3lJTlc3QVdpbDZ6b2EtMlIwOUFacWk4VTU3WUc2NVBZWEJsS2hlcnIxbGVSQ0txZGl4LUZxSlk1T0ZoQVJDaUxOS1FPNzdlYmhqV3M?oc=5",
-     "pubDate": "Tue, 10 Nov 2026 08:00:00 GMT",
-     "source": "Benzinga"
-    },
-    {
-     "title": "Update On KULR Technology Group: Still An Attractive Takeover Candidate (NYSE:KULR) - Seeking Alpha",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYVMxNlh2X1VRdG16Y2ptQ2paTW95bklKSW1oR0VaQXJnRVdZVi03WlRJZXFkaXlCRUI2SERKdVh5QzA2elAzNnpFMklaSndRUEhEQ0NpeE9XZkVaOTJ5OGNfT2o5X3pCaWJTeDFpNGo5WFZqdVFhV2w4WjdKZGZIRHVlZTRacU50dTVOa1laQW1qenlSQzdrSWdVbWNSV2kzQXNKRWxpdERCT0FENzN4WA?oc=5",
-     "pubDate": "Fri, 26 Jun 2026 07:00:00 GMT",
-     "source": "Seeking Alpha"
-    }
-   ]
-  },
-  {
-   "spark": [
     3.05,
     2.95,
     2.98,
@@ -733,28 +654,29 @@ window.DASHBOARD_DATA = {
     2.88,
     2.91,
     2.93,
-    2.98
+    2.98,
+    2.97
    ],
    "ext": {
     "label": "after-hours",
-    "price": 2.97,
+    "price": 2.96,
     "changePct": -0.34
    },
-   "relVol": 1.3,
+   "relVol": 1.4,
    "avgVolume": 24099150,
    "symbol": "ACHR",
    "name": "Archer Aviation",
    "vertical": "eVTOL & Air Mobility",
    "description": "Midnight electric air taxi in FAA certification; defense arm partnering with Anduril on hybrid VTOL aircraft.",
-   "price": 2.98,
+   "price": 2.97,
    "prevClose": 2.62,
-   "changePct": 13.74,
-   "volume": 31086534,
+   "changePct": 13.36,
+   "volume": 34282955,
    "dayHigh": 2.98,
    "dayLow": 2.695,
    "fiftyTwoWeekHigh": 9.29,
    "fiftyTwoWeekLow": 2.57,
-   "marketTime": 1797627599,
+   "marketTime": 1797627603,
    "news": [
     {
      "title": "Archer Aviation Milestones Are Stacking, but the Stock Keeps Sliding. Buy, Sell, or Hold? - 24/7 Wall St.",
@@ -814,14 +736,15 @@ window.DASHBOARD_DATA = {
     3.55,
     3.62,
     3.72,
+    3.78,
     3.78
    ],
    "ext": {
     "label": "after-hours",
-    "price": 3.76,
-    "changePct": -0.53
+    "price": 3.77,
+    "changePct": -0.26
    },
-   "relVol": 1.5,
+   "relVol": 2.0,
    "avgVolume": 19815593,
    "symbol": "JOBY",
    "name": "Joby Aviation",
@@ -830,12 +753,12 @@ window.DASHBOARD_DATA = {
    "price": 3.78,
    "prevClose": 3.35,
    "changePct": 12.84,
-   "volume": 29430751,
+   "volume": 39322454,
    "dayHigh": 3.795,
-   "dayLow": 3.3,
+   "dayLow": 3.29,
    "fiftyTwoWeekHigh": 16.585,
    "fiftyTwoWeekLow": 3.2,
-   "marketTime": 1797627599,
+   "marketTime": 1797627603,
    "news": [
     {
      "title": "How Much Would An FAA Delay Cost Joby Stock? - Yahoo Finance",
@@ -903,7 +826,7 @@ window.DASHBOARD_DATA = {
     "price": 440.0,
     "changePct": -0.18
    },
-   "relVol": 3.4,
+   "relVol": 3.7,
    "avgVolume": 872481,
    "symbol": "AXON",
    "name": "Axon Enterprise",
@@ -912,7 +835,7 @@ window.DASHBOARD_DATA = {
    "price": 440.81,
    "prevClose": 391.28,
    "changePct": 12.66,
-   "volume": 2934305,
+   "volume": 3253638,
    "dayHigh": 442.45,
    "dayLow": 420.375,
    "fiftyTwoWeekHigh": 665.07,
@@ -982,10 +905,10 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 204.83,
-    "changePct": 0.28
+    "price": 204.62,
+    "changePct": 0.18
    },
-   "relVol": 2.7,
+   "relVol": 3.2,
    "avgVolume": 12886870,
    "symbol": "PLTR",
    "name": "Palantir",
@@ -994,7 +917,7 @@ window.DASHBOARD_DATA = {
    "price": 204.26,
    "prevClose": 182.96,
    "changePct": 11.64,
-   "volume": 34774809,
+   "volume": 41148061,
    "dayHigh": 206.32,
    "dayLow": 194.15,
    "fiftyTwoWeekHigh": 212.94,
@@ -1035,6 +958,88 @@ window.DASHBOARD_DATA = {
   },
   {
    "spark": [
+    1.18,
+    1.16,
+    1.17,
+    1.19,
+    1.19,
+    1.24,
+    1.25,
+    1.25,
+    1.25,
+    1.24,
+    1.19,
+    1.18,
+    1.21,
+    1.22,
+    1.22,
+    1.31,
+    1.36,
+    1.37,
+    1.42,
+    1.42,
+    1.39,
+    1.39,
+    1.38,
+    1.35,
+    1.38,
+    1.35
+   ],
+   "ext": {
+    "label": "after-hours",
+    "price": 1.41,
+    "changePct": 4.42
+   },
+   "relVol": 3.9,
+   "avgVolume": 712696,
+   "symbol": "KULR",
+   "name": "KULR Technology",
+   "vertical": "Defense Tech & Software",
+   "description": "Thermal management and battery-safety tech for space, defense, and energy storage; also holds bitcoin treasury.",
+   "price": 1.35,
+   "prevClose": 1.21,
+   "changePct": 11.57,
+   "volume": 2793833,
+   "dayHigh": 1.44,
+   "dayLow": 1.3,
+   "fiftyTwoWeekHigh": 5.43,
+   "fiftyTwoWeekLow": 1.14,
+   "marketTime": 1797627600,
+   "news": [
+    {
+     "title": "KULR Technology Group, Inc. (KULR) stock price, news, quote and history - Yahoo Finance UK",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUZWNNYXhCZFgyQy10QmRvSnRjYWZjRXpLSmRqY29yOXRueFRwTVRzZHN6ZHJtN3ZLVHJwNklTbHZ3dm9PWjgxTHkyclJZRFhKRVE?oc=5",
+     "pubDate": "Wed, 16 Dec 2026 00:35:53 GMT",
+     "source": "Yahoo Finance UK"
+    },
+    {
+     "title": "KULR Technology Group (KULR) Stock Chart - StockTitan",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1abTFZZHRHYzZUNFFsWjY1VTd2UWdLYVVmYUlPY3A5dWVFYXFleW15aC1VaU4wcjZKQlVFcHFFajlWVUkwbUxtYjFubEFUc2Mz?oc=5",
+     "pubDate": "Fri, 18 Dec 2026 12:54:04 GMT",
+     "source": "StockTitan"
+    },
+    {
+     "title": "KULR Technology Group, Inc. Announces Court Date and Shareholder Procedures for Section 205 Action - Nasdaq",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZkVFdTRmX3BRNlpJM2gxemhTWlhDdEEwVW5EbmlSelotOXM2MTU3NUZqM2FBY01pSWkyWWg1eUU1NUIzb1UzNGQ3Rk9YWkRqSmE4MnNkbUdZOVcxMkQ3cVZOb0hrN1VEcmUxOVJfSFc4VFRIaHNwc3E3Y2x2cTBVaU1wZzJyRkJVcDg3cWtkd0lWZ0JnQXlkdUstRHNNUlpMUXlCSHlJMWVjV0MxcVgzbGtZam9JRnNz?oc=5",
+     "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT",
+     "source": "Nasdaq"
+    },
+    {
+     "title": "Why Is KULR Technology Group Stock Gaining Tuesday? - Benzinga",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc0hhU1Q3YlNRX0Q1NzhUd2cwTUlPbDMydDNUYVE0anZSUHpkSXhFNlNqbDVGeFpDaU9WNmRNX2dMRUtOR3VlZ28wX2RiM2hVWGMzcjNFRF9CcTI3N3Z5X3lJTlc3QVdpbDZ6b2EtMlIwOUFacWk4VTU3WUc2NVBZWEJsS2hlcnIxbGVSQ0txZGl4LUZxSlk1T0ZoQVJDaUxOS1FPNzdlYmhqV3M?oc=5",
+     "pubDate": "Tue, 10 Nov 2026 08:00:00 GMT",
+     "source": "Benzinga"
+    },
+    {
+     "title": "Update On KULR Technology Group: Still An Attractive Takeover Candidate (NYSE:KULR) - Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYVMxNlh2X1VRdG16Y2ptQ2paTW95bklKSW1oR0VaQXJnRVdZVi03WlRJZXFkaXlCRUI2SERKdVh5QzA2elAzNnpFMklaSndRUEhEQ0NpeE9XZkVaOTJ5OGNfT2o5X3pCaWJTeDFpNGo5WFZqdVFhV2w4WjdKZGZIRHVlZTRacU50dTVOa1laQW1qenlSQzdrSWdVbWNSV2kzQXNKRWxpdERCT0FENzN4WA?oc=5",
+     "pubDate": "Fri, 26 Jun 2026 07:00:00 GMT",
+     "source": "Seeking Alpha"
+    }
+   ]
+  },
+  {
+   "spark": [
     56.2,
     56.13,
     57.34,
@@ -1064,10 +1069,10 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 59.67,
-    "changePct": -0.43
+    "price": 59.65,
+    "changePct": -0.47
    },
-   "relVol": 1.0,
+   "relVol": 1.1,
    "avgVolume": 22619713,
    "symbol": "RKLB",
    "name": "Rocket Lab",
@@ -1076,7 +1081,7 @@ window.DASHBOARD_DATA = {
    "price": 59.93,
    "prevClose": 53.79,
    "changePct": 11.41,
-   "volume": 23196674,
+   "volume": 24468962,
    "dayHigh": 60.18,
    "dayLow": 55.19,
    "fiftyTwoWeekHigh": 151.0,
@@ -1146,10 +1151,10 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 136.04,
-    "changePct": -0.94
+    "price": 136.01,
+    "changePct": -0.96
    },
-   "relVol": 1.7,
+   "relVol": 1.8,
    "avgVolume": 1399778,
    "symbol": "AVAV",
    "name": "AeroVironment",
@@ -1158,7 +1163,7 @@ window.DASHBOARD_DATA = {
    "price": 137.33,
    "prevClose": 123.46,
    "changePct": 11.23,
-   "volume": 2359451,
+   "volume": 2474990,
    "dayHigh": 137.52,
    "dayLow": 130.56,
    "fiftyTwoWeekHigh": 408.25,
@@ -1228,10 +1233,10 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 33.28,
-    "changePct": -0.63
+    "price": 33.56,
+    "changePct": 0.21
    },
-   "relVol": 2.0,
+   "relVol": 2.5,
    "avgVolume": 2726417,
    "symbol": "KTOS",
    "name": "Kratos Defense",
@@ -1240,7 +1245,7 @@ window.DASHBOARD_DATA = {
    "price": 33.49,
    "prevClose": 31.53,
    "changePct": 6.22,
-   "volume": 5442957,
+   "volume": 6751921,
    "dayHigh": 33.54,
    "dayLow": 32.15,
    "fiftyTwoWeekHigh": 134.0,
@@ -1305,28 +1310,29 @@ window.DASHBOARD_DATA = {
     75.42,
     75.5,
     76.16,
-    76.31
+    76.31,
+    76.35
    ],
    "ext": {
     "label": "after-hours",
     "price": 76.35,
-    "changePct": 0.05
+    "changePct": 0.0
    },
-   "relVol": 1.3,
+   "relVol": 4.6,
    "avgVolume": 296141,
    "symbol": "VVX",
    "name": "V2X",
    "vertical": "Gov Services & IT",
    "description": "Global military base operations, logistics, and aircraft maintenance across combatant commands.",
-   "price": 76.31,
+   "price": 76.35,
    "prevClose": 71.93,
-   "changePct": 6.09,
-   "volume": 385182,
+   "changePct": 6.14,
+   "volume": 1350526,
    "dayHigh": 76.96,
    "dayLow": 70.86,
    "fiftyTwoWeekHigh": 93.98,
    "fiftyTwoWeekLow": 52.21,
-   "marketTime": 1797627598,
+   "marketTime": 1797627603,
    "news": [
     {
      "title": "V2X (VVX) Stock Looks In Line With Its Earnings Story - Yahoo Finance",
@@ -1386,28 +1392,29 @@ window.DASHBOARD_DATA = {
     338.53,
     338.33,
     338.29,
-    339.46
+    339.43,
+    339.44
    ],
    "ext": {
     "label": "after-hours",
     "price": 337.12,
-    "changePct": -0.69
+    "changePct": -0.68
    },
-   "relVol": 0.6,
+   "relVol": 1.2,
    "avgVolume": 4820697,
    "symbol": "GE",
    "name": "GE Aerospace",
    "vertical": "Engines & Suppliers",
    "description": "World's largest jet engine maker \u2014 military (F110, T700) and commercial (LEAP, GE9X) propulsion and services.",
-   "price": 339.46,
+   "price": 339.44,
    "prevClose": 320.2,
    "changePct": 6.01,
-   "volume": 3051159,
-   "dayHigh": 339.74,
+   "volume": 6024018,
+   "dayHigh": 339.89,
    "dayLow": 330.995,
    "fiftyTwoWeekHigh": 388.84,
    "fiftyTwoWeekLow": 268.91,
-   "marketTime": 1797627599,
+   "marketTime": 1797627603,
    "news": [
     {
      "title": "The Dates That Matter Most For GE Aerospace Stock - Trefis",
@@ -1475,7 +1482,7 @@ window.DASHBOARD_DATA = {
     "price": 38.0,
     "changePct": 0.0
    },
-   "relVol": 1.4,
+   "relVol": 2.1,
    "avgVolume": 1208175,
    "symbol": "DRS",
    "name": "Leonardo DRS",
@@ -1484,7 +1491,7 @@ window.DASHBOARD_DATA = {
    "price": 38.0,
    "prevClose": 35.88,
    "changePct": 5.91,
-   "volume": 1668099,
+   "volume": 2570593,
    "dayHigh": 38.14,
    "dayLow": 36.575,
    "fiftyTwoWeekHigh": 50.59,
@@ -1549,28 +1556,29 @@ window.DASHBOARD_DATA = {
     135.37,
     135.43,
     135.62,
-    136.0
+    136.06,
+    136.01
    ],
    "ext": {
     "label": "after-hours",
     "price": 135.0,
     "changePct": -0.74
    },
-   "relVol": 1.5,
+   "relVol": 2.7,
    "avgVolume": 836789,
    "symbol": "BWXT",
    "name": "BWX Technologies",
    "vertical": "Shipbuilding & Naval",
    "description": "Sole maker of nuclear reactors for US Navy carriers and submarines; also nuclear fuel and government nuclear services.",
-   "price": 136.0,
+   "price": 136.01,
    "prevClose": 128.6,
-   "changePct": 5.75,
-   "volume": 1229433,
+   "changePct": 5.76,
+   "volume": 2271363,
    "dayHigh": 136.355,
    "dayLow": 131.695,
    "fiftyTwoWeekHigh": 241.82,
    "fiftyTwoWeekLow": 108.17,
-   "marketTime": 1797627599,
+   "marketTime": 1797627603,
    "news": [
     {
      "title": "BWX Technologies vs. Rocket Lab: Which Defense Stock Is a Revenue Winner? - Nasdaq",
@@ -1630,28 +1638,29 @@ window.DASHBOARD_DATA = {
     304.42,
     304.93,
     308.18,
-    308.68
+    308.68,
+    308.5
    ],
    "ext": {
     "label": "after-hours",
     "price": 308.5,
-    "changePct": -0.06
+    "changePct": 0.0
    },
-   "relVol": 1.2,
+   "relVol": 3.0,
    "avgVolume": 249635,
    "symbol": "HII",
    "name": "Huntington Ingalls",
    "vertical": "Shipbuilding & Naval",
    "description": "America's largest military shipbuilder \u2014 nuclear aircraft carriers and submarines (Newport News) plus surface combatants (Ingalls).",
-   "price": 308.68,
+   "price": 308.5,
    "prevClose": 293.11,
-   "changePct": 5.31,
-   "volume": 293611,
+   "changePct": 5.25,
+   "volume": 755508,
    "dayHigh": 309.525,
-   "dayLow": 295.71,
+   "dayLow": 295.24,
    "fiftyTwoWeekHigh": 460.0,
    "fiftyTwoWeekLow": 255.36,
-   "marketTime": 1797627599,
+   "marketTime": 1797627603,
    "news": [
     {
      "title": "Huntington Ingalls Industries Tokenized Stock (Ondo) USD (HIION-USD) cryptocurrency profile and facts - Yahoo Finance UK",
@@ -1719,7 +1728,7 @@ window.DASHBOARD_DATA = {
     "price": 195.62,
     "changePct": 0.0
    },
-   "relVol": 1.4,
+   "relVol": 1.5,
    "avgVolume": 428270,
    "symbol": "VSEC",
    "name": "VSE Corp",
@@ -1728,7 +1737,7 @@ window.DASHBOARD_DATA = {
    "price": 195.62,
    "prevClose": 186.6,
    "changePct": 4.83,
-   "volume": 617145,
+   "volume": 641421,
    "dayHigh": 197.27,
    "dayLow": 188.6,
    "fiftyTwoWeekHigh": 247.85,
@@ -1793,28 +1802,29 @@ window.DASHBOARD_DATA = {
     717.2,
     717.93,
     715.91,
-    720.91
+    721.37,
+    720.67
    ],
    "ext": {
     "label": "after-hours",
     "price": 720.67,
-    "changePct": -0.03
+    "changePct": 0.0
    },
-   "relVol": 1.0,
+   "relVol": 1.6,
    "avgVolume": 210157,
    "symbol": "CACI",
    "name": "CACI Intl",
    "vertical": "Gov Services & IT",
    "description": "Intelligence services, signals/EW technology, and federal network modernization.",
-   "price": 720.91,
+   "price": 720.67,
    "prevClose": 690.33,
-   "changePct": 4.43,
-   "volume": 216664,
+   "changePct": 4.39,
+   "volume": 339308,
    "dayHigh": 724.18,
-   "dayLow": 703.12,
+   "dayLow": 697.21,
    "fiftyTwoWeekHigh": 741.53,
    "fiftyTwoWeekLow": 434.7,
-   "marketTime": 1797627599,
+   "marketTime": 1797627603,
    "news": [
     {
      "title": "Microsoft, Eli Lilly among top 50 in BofA\u2019s Steady Compounders screen - Seeking Alpha",
@@ -1850,24 +1860,25 @@ window.DASHBOARD_DATA = {
     107.66,
     107.22,
     106.76,
-    107.12
+    107.07,
+    107.1
    ],
    "ext": null,
-   "relVol": 1.3,
+   "relVol": 3.0,
    "avgVolume": 1663546,
    "symbol": "BAH",
    "name": "Booz Allen",
    "vertical": "Gov Services & IT",
    "description": "Consulting and AI/cyber services deeply embedded in defense and intelligence agencies.",
-   "price": 107.12,
+   "price": 107.1,
    "prevClose": 102.67,
-   "changePct": 4.33,
-   "volume": 2199177,
-   "dayHigh": 108.27,
+   "changePct": 4.31,
+   "volume": 5001920,
+   "dayHigh": 108.28,
    "dayLow": 102.21,
    "fiftyTwoWeekHigh": 112.59,
    "fiftyTwoWeekLow": 59.5,
-   "marketTime": 1797627598,
+   "marketTime": 1797627603,
    "news": [
     {
      "title": "Booz Allen Hamilton climbs 5%; recovers from five-day losing streak (BAH) - Seeking Alpha",
@@ -1927,7 +1938,7 @@ window.DASHBOARD_DATA = {
     139.68,
     138.87,
     139.1,
-    139.02
+    139.03
    ],
    "ext": {
     "label": "after-hours",
@@ -1943,12 +1954,12 @@ window.DASHBOARD_DATA = {
    "price": 139.02,
    "prevClose": 133.41,
    "changePct": 4.21,
-   "volume": 932277,
+   "volume": 934019,
    "dayHigh": 140.18,
    "dayLow": 134.75,
    "fiftyTwoWeekHigh": 205.0,
    "fiftyTwoWeekLow": 98.86,
-   "marketTime": 1797627598,
+   "marketTime": 1797627599,
    "news": [
     {
      "title": "Leidos Holdings (LDOS) Supports Missile Tests, Is The Stock Still Cheap? - Yahoo Finance",
@@ -1979,87 +1990,6 @@ window.DASHBOARD_DATA = {
      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSVVabkxrUDZ5a0lxWjdMVlBrSDlGVGg2eG5ZdjMxMnlhLTA3LWVYUDhia0JjRDhUV2N2WklKTnlLb1ZkY1VWZVRmLXZJQXU5UzRlMUJ1bVd6elo5Y3N0TExiMFBudHl6RVBVbkFjcktSUXUyWjE0R2dFYzZuOWwtR29jUQ?oc=5",
      "pubDate": "Tue, 15 Dec 2026 08:00:00 GMT",
      "source": "Simply Wall St"
-    }
-   ]
-  },
-  {
-   "spark": [
-    607.55,
-    605.43,
-    609.8,
-    609.49,
-    610.28,
-    603.19,
-    598.59,
-    596.14,
-    592.24,
-    588.04,
-    572.33,
-    571.33,
-    576.01,
-    575.3,
-    578.3,
-    581.76,
-    581.1,
-    581.41,
-    584.82,
-    582.85,
-    599.16,
-    598.8,
-    599.82,
-    599.62,
-    601.41
-   ],
-   "ext": {
-    "label": "after-hours",
-    "price": 601.16,
-    "changePct": -0.04
-   },
-   "relVol": 1.1,
-   "avgVolume": 730306,
-   "symbol": "LMT",
-   "name": "Lockheed Martin",
-   "vertical": "Prime Contractors",
-   "description": "Largest US defense prime \u2014 F-35 fighter, missiles & fire control (PAC-3, HIMARS), Sikorsky helicopters, and space systems.",
-   "price": 601.41,
-   "prevClose": 578.3,
-   "changePct": 4.0,
-   "volume": 800417,
-   "dayHigh": 601.56,
-   "dayLow": 585.06,
-   "fiftyTwoWeekHigh": 692.0,
-   "fiftyTwoWeekLow": 464.88,
-   "marketTime": 1797627599,
-   "news": [
-    {
-     "title": "Why Lockheed Martin Stock Dropped Today - The Motley Fool",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObE9lUWtDajVVODFrOWlFRFNYalZwd3J2Q2lnaFdnZ1p1UWpXSFNyUmVZTURmd256QkQ2VEpYeEdIcDViMHdJR2oxTGVFNmJrOEYyOTM2LVdGaU5ET0FvOVlRclVGTkVReDNvMFhnNk10cEhEekVsYlVuU3c5VTZGWl9HN1NvUWhpVmc?oc=5",
-     "pubDate": "Wed, 16 Dec 2026 19:01:47 GMT",
-     "source": "The Motley Fool"
-    },
-    {
-     "title": "Why Lockheed Martin Stock Dropped Today - Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQS3Zlb3NObmthUkgtV3dOakJZTmFRWDdLVWJFdG5tT1MtNndXWkk3TUFyc29RQlMwZXZmalRIS0tIZnJLLU04eWZiSjJMWGFra2ExdzBOaVpndkFKTDBRQnU0Mnkza3dzdTRSMVZLZXdiZ2J1R2VVaWVmbmVUaEpCZ1BpVjNNTEd6YzVaMDhxT0J5VmZZbUZVdV92OXdMLWM?oc=5",
-     "pubDate": "Wed, 16 Dec 2026 19:21:47 GMT",
-     "source": "Yahoo Finance"
-    },
-    {
-     "title": "Japan Is Spending Way More on Defense. What That Means for Lockheed Stock. - Barron's",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSmlodC1odVAzMnRoRVVfanQ2djRZS2F0cGZoWDVzS0ZmUExORlZuZUlnb0pUQ2xaX2w2MnBFWG9pSVdEVkw0Z2drN1NsQjhpTzZqbTBUR0d3SDNOTEp5T3Bzcl9KQUJreVFLZXdXS0hwemFXYjc3b2hWWDRWNVV6TnFqZ3ZfUHQ5emVvRHM0NA?oc=5",
-     "pubDate": "Fri, 18 Dec 2026 15:05:00 GMT",
-     "source": "Barron's"
-    },
-    {
-     "title": "What Could Lift Lockheed Martin Stock? - Trefis",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWndGaVllZDhsbVhBSkhLYS05OGp1eUpSOUx1VGFualFjUDRNeThNeHUzNVc2cTBoX2kwZ3hkUU5mSExMdklaQ0x0R2tHUXhKZ3FaMzV5ajlJQmhIMG5fREtPX29QSmlBZkJwQVVkUW9ZMWVsU2l1ZEs4eW01S3NYNWRkdFN6b0xRN3lOY05uS3dkVHYyQ0NJS3Flcjd3Zw?oc=5",
-     "pubDate": "Mon, 14 Dec 2026 11:03:03 GMT",
-     "source": "Trefis"
-    },
-    {
-     "title": "Lockheed Martin Stock: A $24 Billion Saudi F-35 Deal Could Be Coming - 24/7 Wall St.",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZ2tnc19ZQm1CeW1kRnpQbGhIZHJiLTZpU0JQRmt1aUp5N2x6bUw2M0Q3bjhOUkk4djllVW8zMl9sUjNRMU9HWTlqRGRlNnZSWjl0R2lMZFU5WVBGMU5EQWdNbVNZM2pETFMxemZ6UURjSm4yd1RocGl3WnZCS29VSndmY0Z1X2JNSXIxV0oyTzc5VUNhOGRUTmJlYkQ2Z1doSnF0TjZHdDFiWFFzX3gw?oc=5",
-     "pubDate": "Tue, 15 Dec 2026 18:02:00 GMT",
-     "source": "24/7 Wall St."
     }
    ]
   },
@@ -2097,7 +2027,7 @@ window.DASHBOARD_DATA = {
     "price": 152.44,
     "changePct": 0.0
    },
-   "relVol": 2.8,
+   "relVol": 3.4,
    "avgVolume": 366196,
    "symbol": "SAIC",
    "name": "SAIC",
@@ -2106,7 +2036,7 @@ window.DASHBOARD_DATA = {
    "price": 152.44,
    "prevClose": 146.61,
    "changePct": 3.98,
-   "volume": 1011695,
+   "volume": 1262841,
    "dayHigh": 153.119,
    "dayLow": 145.91,
    "fiftyTwoWeekHigh": 176.57,
@@ -2147,6 +2077,88 @@ window.DASHBOARD_DATA = {
   },
   {
    "spark": [
+    607.55,
+    605.43,
+    609.8,
+    609.49,
+    610.28,
+    603.19,
+    598.59,
+    596.14,
+    592.24,
+    588.04,
+    572.33,
+    571.33,
+    576.01,
+    575.3,
+    578.3,
+    581.76,
+    581.1,
+    581.41,
+    584.82,
+    582.85,
+    599.16,
+    598.8,
+    599.82,
+    599.62,
+    601.41,
+    601.16
+   ],
+   "ext": {
+    "label": "after-hours",
+    "price": 601.16,
+    "changePct": 0.0
+   },
+   "relVol": 2.9,
+   "avgVolume": 730306,
+   "symbol": "LMT",
+   "name": "Lockheed Martin",
+   "vertical": "Prime Contractors",
+   "description": "Largest US defense prime \u2014 F-35 fighter, missiles & fire control (PAC-3, HIMARS), Sikorsky helicopters, and space systems.",
+   "price": 601.16,
+   "prevClose": 578.3,
+   "changePct": 3.95,
+   "volume": 2092891,
+   "dayHigh": 601.56,
+   "dayLow": 583.55,
+   "fiftyTwoWeekHigh": 692.0,
+   "fiftyTwoWeekLow": 464.88,
+   "marketTime": 1797627602,
+   "news": [
+    {
+     "title": "Why Lockheed Martin Stock Dropped Today - The Motley Fool",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObE9lUWtDajVVODFrOWlFRFNYalZwd3J2Q2lnaFdnZ1p1UWpXSFNyUmVZTURmd256QkQ2VEpYeEdIcDViMHdJR2oxTGVFNmJrOEYyOTM2LVdGaU5ET0FvOVlRclVGTkVReDNvMFhnNk10cEhEekVsYlVuU3c5VTZGWl9HN1NvUWhpVmc?oc=5",
+     "pubDate": "Wed, 16 Dec 2026 19:01:47 GMT",
+     "source": "The Motley Fool"
+    },
+    {
+     "title": "Why Lockheed Martin Stock Dropped Today - Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQS3Zlb3NObmthUkgtV3dOakJZTmFRWDdLVWJFdG5tT1MtNndXWkk3TUFyc29RQlMwZXZmalRIS0tIZnJLLU04eWZiSjJMWGFra2ExdzBOaVpndkFKTDBRQnU0Mnkza3dzdTRSMVZLZXdiZ2J1R2VVaWVmbmVUaEpCZ1BpVjNNTEd6YzVaMDhxT0J5VmZZbUZVdV92OXdMLWM?oc=5",
+     "pubDate": "Wed, 16 Dec 2026 19:21:47 GMT",
+     "source": "Yahoo Finance"
+    },
+    {
+     "title": "Japan Is Spending Way More on Defense. What That Means for Lockheed Stock. - Barron's",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSmlodC1odVAzMnRoRVVfanQ2djRZS2F0cGZoWDVzS0ZmUExORlZuZUlnb0pUQ2xaX2w2MnBFWG9pSVdEVkw0Z2drN1NsQjhpTzZqbTBUR0d3SDNOTEp5T3Bzcl9KQUJreVFLZXdXS0hwemFXYjc3b2hWWDRWNVV6TnFqZ3ZfUHQ5emVvRHM0NA?oc=5",
+     "pubDate": "Fri, 18 Dec 2026 15:05:00 GMT",
+     "source": "Barron's"
+    },
+    {
+     "title": "What Could Lift Lockheed Martin Stock? - Trefis",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWndGaVllZDhsbVhBSkhLYS05OGp1eUpSOUx1VGFualFjUDRNeThNeHUzNVc2cTBoX2kwZ3hkUU5mSExMdklaQ0x0R2tHUXhKZ3FaMzV5ajlJQmhIMG5fREtPX29QSmlBZkJwQVVkUW9ZMWVsU2l1ZEs4eW01S3NYNWRkdFN6b0xRN3lOY05uS3dkVHYyQ0NJS3Flcjd3Zw?oc=5",
+     "pubDate": "Mon, 14 Dec 2026 11:03:03 GMT",
+     "source": "Trefis"
+    },
+    {
+     "title": "Lockheed Martin Stock: A $24 Billion Saudi F-35 Deal Could Be Coming - 24/7 Wall St.",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZ2tnc19ZQm1CeW1kRnpQbGhIZHJiLTZpU0JQRmt1aUp5N2x6bUw2M0Q3bjhOUkk4djllVW8zMl9sUjNRMU9HWTlqRGRlNnZSWjl0R2lMZFU5WVBGMU5EQWdNbVNZM2pETFMxemZ6UURjSm4yd1RocGl3WnZCS29VSndmY0Z1X2JNSXIxV0oyTzc5VUNhOGRUTmJlYkQ2Z1doSnF0TjZHdDFiWFFzX3gw?oc=5",
+     "pubDate": "Tue, 15 Dec 2026 18:02:00 GMT",
+     "source": "24/7 Wall St."
+    }
+   ]
+  },
+  {
+   "spark": [
     152.87,
     152.8,
     153.76,
@@ -2176,10 +2188,10 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 156.4,
-    "changePct": 0.04
+    "price": 156.0,
+    "changePct": -0.22
    },
-   "relVol": 0.7,
+   "relVol": 1.1,
    "avgVolume": 10973381,
    "symbol": "BA",
    "name": "Boeing",
@@ -2188,12 +2200,12 @@ window.DASHBOARD_DATA = {
    "price": 156.34,
    "prevClose": 150.52,
    "changePct": 3.87,
-   "volume": 7846121,
-   "dayHigh": 156.835,
-   "dayLow": 151.705,
+   "volume": 11606811,
+   "dayHigh": 156.84,
+   "dayLow": 151.66,
    "fiftyTwoWeekHigh": 254.35,
    "fiftyTwoWeekLow": 147.97,
-   "marketTime": 1797627601,
+   "marketTime": 1797627602,
    "news": [
     {
      "title": "Boeing to Cut More Than 800 Jobs in Washington. Its Shares Are Tumbling Further. - Yahoo Finance",
@@ -2253,28 +2265,29 @@ window.DASHBOARD_DATA = {
     346.78,
     345.91,
     347.9,
-    348.75
+    348.78,
+    348.62
    ],
    "ext": {
     "label": "after-hours",
     "price": 348.62,
-    "changePct": -0.04
+    "changePct": 0.0
    },
-   "relVol": 0.6,
+   "relVol": 0.8,
    "avgVolume": 904707,
    "symbol": "HEI",
    "name": "HEICO",
    "vertical": "Engines & Suppliers",
    "description": "FAA-approved replacement parts and niche defense/space electronics; serial acquirer in aerospace aftermarket.",
-   "price": 348.75,
+   "price": 348.62,
    "prevClose": 336.55,
-   "changePct": 3.63,
-   "volume": 499848,
+   "changePct": 3.59,
+   "volume": 760642,
    "dayHigh": 349.635,
-   "dayLow": 343.145,
+   "dayLow": 343.0,
    "fiftyTwoWeekHigh": 376.86,
    "fiftyTwoWeekLow": 256.11,
-   "marketTime": 1797627599,
+   "marketTime": 1797627603,
    "news": [
     {
      "title": "What Did Heico\u2019s Quarter Change For Its Stock? - Trefis",
@@ -2334,28 +2347,29 @@ window.DASHBOARD_DATA = {
     493.05,
     491.8,
     493.45,
-    492.88
+    493.2,
+    492.89
    ],
    "ext": {
     "label": "after-hours",
     "price": 492.89,
     "changePct": 0.0
    },
-   "relVol": 0.9,
+   "relVol": 2.2,
    "avgVolume": 239772,
    "symbol": "CW",
    "name": "Curtiss-Wright",
    "vertical": "Engines & Suppliers",
    "description": "Flow control for naval nuclear propulsion, embedded defense computing, and actuation systems.",
-   "price": 492.88,
+   "price": 492.89,
    "prevClose": 477.32,
    "changePct": 3.26,
-   "volume": 225512,
+   "volume": 535672,
    "dayHigh": 494.58,
-   "dayLow": 485.625,
+   "dayLow": 483.68,
    "fiftyTwoWeekHigh": 808.16,
    "fiftyTwoWeekLow": 432.7,
-   "marketTime": 1797627599,
+   "marketTime": 1797627603,
    "news": [
     {
      "title": "Is Curtiss-Wright Stock Ready To Rebound? - Yahoo Finance",
@@ -2418,8 +2432,12 @@ window.DASHBOARD_DATA = {
     848.0,
     847.52
    ],
-   "ext": null,
-   "relVol": 1.0,
+   "ext": {
+    "label": "after-hours",
+    "price": 847.52,
+    "changePct": 0.0
+   },
+   "relVol": 1.1,
    "avgVolume": 97418,
    "symbol": "ESLT",
    "name": "Elbit Systems",
@@ -2428,7 +2446,7 @@ window.DASHBOARD_DATA = {
    "price": 847.52,
    "prevClose": 820.81,
    "changePct": 3.25,
-   "volume": 98142,
+   "volume": 102715,
    "dayHigh": 848.5,
    "dayLow": 804.99,
    "fiftyTwoWeekHigh": 1016.06,
@@ -2493,28 +2511,29 @@ window.DASHBOARD_DATA = {
     558.77,
     559.8,
     559.67,
-    561.03
+    560.99,
+    560.67
    ],
    "ext": {
     "label": "after-hours",
     "price": 560.67,
-    "changePct": -0.06
+    "changePct": 0.0
    },
-   "relVol": 0.6,
+   "relVol": 1.6,
    "avgVolume": 795864,
    "symbol": "NOC",
    "name": "Northrop Grumman",
    "vertical": "Prime Contractors",
    "description": "Prime behind the B-21 stealth bomber, Sentinel ICBM, military space systems, and advanced sensors.",
-   "price": 561.03,
+   "price": 560.67,
    "prevClose": 544.36,
-   "changePct": 3.06,
-   "volume": 516280,
-   "dayHigh": 562.26,
-   "dayLow": 546.975,
+   "changePct": 3.0,
+   "volume": 1300434,
+   "dayHigh": 562.3,
+   "dayLow": 546.09,
    "fiftyTwoWeekHigh": 774.0,
    "fiftyTwoWeekLow": 470.06,
-   "marketTime": 1797627593,
+   "marketTime": 1797627603,
    "news": [
     {
      "title": "Northrop Grumman Corporation (NOC) Stock Forecasts - Yahoo Finance",
@@ -2574,25 +2593,25 @@ window.DASHBOARD_DATA = {
     262.33,
     262.96,
     262.99,
-    264.11,
-    263.9
+    264.08,
+    264.01
    ],
    "ext": null,
-   "relVol": 1.0,
+   "relVol": 1.5,
    "avgVolume": 909464,
    "symbol": "LHX",
    "name": "L3Harris",
    "vertical": "Prime Contractors",
    "description": "Tactical radios, ISR and space sensors, electronic warfare, and Aerojet Rocketdyne solid rocket motors.",
-   "price": 263.9,
+   "price": 264.01,
    "prevClose": 256.42,
-   "changePct": 2.92,
-   "volume": 920601,
+   "changePct": 2.96,
+   "volume": 1398247,
    "dayHigh": 264.675,
-   "dayLow": 258.39,
+   "dayLow": 258.0,
    "fiftyTwoWeekHigh": 379.23,
    "fiftyTwoWeekLow": 232.34,
-   "marketTime": 1797627600,
+   "marketTime": 1797627603,
    "news": [
     {
      "title": "Grace Meng reports Alphabet purchases, L3Harris stock sale - Investing.com",
@@ -2652,14 +2671,15 @@ window.DASHBOARD_DATA = {
     79.03,
     78.93,
     78.88,
-    78.65
+    78.67,
+    78.66
    ],
    "ext": {
     "label": "after-hours",
     "price": 78.66,
-    "changePct": 0.01
+    "changePct": 0.0
    },
-   "relVol": 0.8,
+   "relVol": 1.5,
    "avgVolume": 1542646,
    "symbol": "TXT",
    "name": "Textron",
@@ -2667,13 +2687,13 @@ window.DASHBOARD_DATA = {
    "description": "Bell helicopters (V-280 FLRAA winner), Cessna/Beechcraft aircraft, and Textron Systems unmanned/land platforms.",
    "price": 78.66,
    "prevClose": 76.49,
-   "changePct": 2.83,
-   "volume": 1220254,
+   "changePct": 2.84,
+   "volume": 2308176,
    "dayHigh": 79.225,
    "dayLow": 77.79,
    "fiftyTwoWeekHigh": 101.57,
    "fiftyTwoWeekLow": 71.87,
-   "marketTime": 1797627599,
+   "marketTime": 1797627602,
    "news": [
     {
      "title": "Textron Inc. (TXT) stock price, news, quote and history - Yahoo Finance UK",
@@ -2735,7 +2755,7 @@ window.DASHBOARD_DATA = {
     "price": 73.89,
     "changePct": 0.11
    },
-   "relVol": 1.1,
+   "relVol": 1.2,
    "avgVolume": 482551,
    "symbol": "ATRO",
    "name": "Astronics",
@@ -2744,7 +2764,7 @@ window.DASHBOARD_DATA = {
    "price": 73.81,
    "prevClose": 71.79,
    "changePct": 2.81,
-   "volume": 548061,
+   "volume": 590823,
    "dayHigh": 74.76,
    "dayLow": 73.18,
    "fiftyTwoWeekHigh": 94.46,
@@ -2779,6 +2799,82 @@ window.DASHBOARD_DATA = {
   },
   {
    "spark": [
+    1277.44,
+    1271.79,
+    1279.93,
+    1264.71,
+    1256.77,
+    1259.03,
+    1245.91,
+    1247.16,
+    1248.17,
+    1249.27,
+    1221.34,
+    1232.7,
+    1240.78,
+    1238.63,
+    1235.67,
+    1252.18,
+    1248.29,
+    1246.91,
+    1247.74,
+    1252.36,
+    1268.23,
+    1264.33,
+    1265.02,
+    1269.94,
+    1267.97,
+    1268.5
+   ],
+   "ext": {
+    "label": "after-hours",
+    "price": 1268.5,
+    "changePct": 0.0
+   },
+   "relVol": 2.0,
+   "avgVolume": 287225,
+   "symbol": "TDG",
+   "name": "TransDigm",
+   "vertical": "Engines & Suppliers",
+   "description": "Roll-up of proprietary aerospace components with strong pricing power; large aftermarket and defense exposure.",
+   "price": 1268.5,
+   "prevClose": 1236.03,
+   "changePct": 2.63,
+   "volume": 588204,
+   "dayHigh": 1272.64,
+   "dayLow": 1251.185,
+   "fiftyTwoWeekHigh": 1463.03,
+   "fiftyTwoWeekLow": 1071.25,
+   "marketTime": 1797627602,
+   "news": [
+    {
+     "title": "TransDigm (TDG) Stock Looks About Right After Its 142% Run - Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQY0o1a05oUHprV2hLVzVDWTRLeEJVVVJMQ3FvazR2THBqUHEwSExsdUJEUFc1MXpmQ0hNN0VScVRyS29GYXU2U05jUUpkNFRIR3lPZUhaX05nWkdaUmVBSVNCVWd2dTlNUHZlSngtTVZPdEZXeEJ2WVdlSmMxVjdDZFcwRXpxR2xwX1pYbTZTZUx3RTV5Vk5mSlV3?oc=5",
+     "pubDate": "Thu, 17 Dec 2026 19:17:24 GMT",
+     "source": "Yahoo Finance"
+    },
+    {
+     "title": "Is TransDigm Stock Increasing Your Market Risk? - Trefis",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxON0dkLURnbF9BUldEeXRqM25YbzZOa2ktczRQVVVvSmp5aGRPX0FUZ3h4YS1DTTBzTktRUDhockNQUlZDQk5VOU9mS2FDS2U5Tm5nN2UzSGE1V2ZmVVFUaGVuRlVLcGxCSjFVTXluMUJGd0txZ3JnRWFnV0lINW53Y1kxM3Jtdi1GM2F2ekxueDYyVm9zNjhrNG9KTW5YZnhZOEE2VDdhRmYxZw?oc=5",
+     "pubDate": "Tue, 15 Dec 2026 12:50:46 GMT",
+     "source": "Trefis"
+    },
+    {
+     "title": "Innovative Aerosystems: Following The TransDigm Playbook - Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbEZmZGtnRjVZLTZlZ1VsWlY2UFpaM0dadmdXUDV0NDBQQ29RZFhydTlwd1NYMjlxeEtsUzZLSDhYQjJYSlVZQW9XZHFaMlpHdzR4eTVRWHZSTnN5Zkk1ZUFFSnY1OXF6UTZZbXBxX2hwU2RweVhybzhRWnUtYksydXZJcUZsbTJpbFB5V2dFNVo0blhWTmc2OEpwdFY?oc=5",
+     "pubDate": "Fri, 18 Dec 2026 13:49:51 GMT",
+     "source": "Seeking Alpha"
+    },
+    {
+     "title": "TransDigm Group Inc. stock rises Thursday, still underperforms market - MarketWatch",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdkZXLW9nMWZKbFdabnZ3X3VsSkFmWEhHeS1vY0JqOUVhcUZJSWl3UnAwc3FJemdOMTIta1kzMkxfRFhzeGlzejJkRU5WeUNhczFwTlI5VGVmM2ctMko5YjRUaXNnb2NGN1RNb3FPaURWU0FpQVM3QnI2MjFYejBLMGlIbHhhN1gtOVZlOEpwMXUtSkRNX3pvMVo3aEJuN05PckNDTkJkQmxvN0xkb0FRcWF2eWNUd2ctb3FiSGxWV3pfSFR5WFE?oc=5",
+     "pubDate": "Thu, 17 Dec 2026 21:45:00 GMT",
+     "source": "MarketWatch"
+    }
+   ]
+  },
+  {
+   "spark": [
     206.41,
     205.12,
     205.74,
@@ -2803,29 +2899,29 @@ window.DASHBOARD_DATA = {
     201.8,
     201.18,
     200.87,
-    201.69,
-    201.79
+    201.81,
+    201.7
    ],
    "ext": {
     "label": "after-hours",
-    "price": 201.99,
-    "changePct": 0.1
+    "price": 201.0,
+    "changePct": -0.35
    },
-   "relVol": 1.0,
+   "relVol": 1.9,
    "avgVolume": 3317847,
    "symbol": "RTX",
    "name": "RTX Corp",
    "vertical": "Prime Contractors",
    "description": "Defense and aerospace giant \u2014 Raytheon missiles & air defense (Patriot, AMRAAM), Pratt & Whitney engines, Collins Aerospace avionics.",
-   "price": 201.79,
+   "price": 201.7,
    "prevClose": 196.61,
-   "changePct": 2.63,
-   "volume": 3326621,
+   "changePct": 2.59,
+   "volume": 6192320,
    "dayHigh": 202.735,
    "dayLow": 197.21,
    "fiftyTwoWeekHigh": 226.88,
    "fiftyTwoWeekLow": 170.78,
-   "marketTime": 1797627600,
+   "marketTime": 1797627603,
    "news": [
     {
      "title": "RTX Corp. stock underperforms Wednesday when compared to competitors - MarketWatch",
@@ -2879,6 +2975,7 @@ window.DASHBOARD_DATA = {
     135.0,
     133.95,
     134.35,
+    133.52,
     133.51
    ],
    "ext": {
@@ -2886,7 +2983,7 @@ window.DASHBOARD_DATA = {
     "price": 133.51,
     "changePct": 0.0
    },
-   "relVol": 1.0,
+   "relVol": 2.0,
    "avgVolume": 449336,
    "symbol": "OSK",
    "name": "Oshkosh",
@@ -2895,12 +2992,12 @@ window.DASHBOARD_DATA = {
    "price": 133.51,
    "prevClose": 130.16,
    "changePct": 2.57,
-   "volume": 441999,
-   "dayHigh": 134.985,
-   "dayLow": 131.985,
+   "volume": 899817,
+   "dayHigh": 135.09,
+   "dayLow": 131.65,
    "fiftyTwoWeekHigh": 180.49,
    "fiftyTwoWeekLow": 116.77,
-   "marketTime": 1797627598,
+   "marketTime": 1797627603,
    "news": [
     {
      "title": "Oshkosh: 'Buy' This Bargain Before The Earnings Recovery (NYSE:OSK) - Seeking Alpha",
@@ -2957,8 +3054,12 @@ window.DASHBOARD_DATA = {
     87.34,
     87.33
    ],
-   "ext": null,
-   "relVol": 5.6,
+   "ext": {
+    "label": "after-hours",
+    "price": 87.33,
+    "changePct": 0.0
+   },
+   "relVol": 5.9,
    "avgVolume": 332702,
    "symbol": "MRCY",
    "name": "Mercury Systems",
@@ -2967,7 +3068,7 @@ window.DASHBOARD_DATA = {
    "price": 87.33,
    "prevClose": 85.14,
    "changePct": 2.57,
-   "volume": 1868521,
+   "volume": 1960123,
    "dayHigh": 89.09,
    "dayLow": 85.12,
    "fiftyTwoWeekHigh": 128.45,
@@ -3008,76 +3109,77 @@ window.DASHBOARD_DATA = {
   },
   {
    "spark": [
-    1277.44,
-    1271.79,
-    1279.93,
-    1264.71,
-    1256.77,
-    1259.03,
-    1245.91,
-    1247.16,
-    1248.17,
-    1249.27,
-    1221.34,
-    1232.7,
-    1240.78,
-    1238.63,
-    1235.67,
-    1252.18,
-    1248.29,
-    1246.91,
-    1247.74,
-    1252.36,
-    1268.23,
-    1264.33,
-    1265.02,
-    1269.94,
-    1267.5
+    375.57,
+    372.17,
+    374.91,
+    374.41,
+    372.89,
+    369.46,
+    366.62,
+    366.95,
+    365.64,
+    363.77,
+    355.26,
+    356.51,
+    360.07,
+    359.42,
+    359.0,
+    358.73,
+    359.45,
+    358.5,
+    360.89,
+    359.28,
+    366.55,
+    366.33,
+    366.78,
+    366.97,
+    367.5,
+    367.42
    ],
    "ext": {
     "label": "after-hours",
-    "price": 1268.5,
-    "changePct": 0.08
+    "price": 367.42,
+    "changePct": 0.0
    },
-   "relVol": 0.9,
-   "avgVolume": 287225,
-   "symbol": "TDG",
-   "name": "TransDigm",
-   "vertical": "Engines & Suppliers",
-   "description": "Roll-up of proprietary aerospace components with strong pricing power; large aftermarket and defense exposure.",
-   "price": 1267.5,
-   "prevClose": 1236.03,
-   "changePct": 2.55,
-   "volume": 262565,
-   "dayHigh": 1272.64,
-   "dayLow": 1251.185,
-   "fiftyTwoWeekHigh": 1463.03,
-   "fiftyTwoWeekLow": 1071.25,
-   "marketTime": 1797627599,
+   "relVol": 2.1,
+   "avgVolume": 924438,
+   "symbol": "GD",
+   "name": "General Dynamics",
+   "vertical": "Prime Contractors",
+   "description": "Abrams tanks and combat vehicles, nuclear submarines (Electric Boat), Gulfstream business jets, and defense IT (GDIT).",
+   "price": 367.42,
+   "prevClose": 358.98,
+   "changePct": 2.35,
+   "volume": 1907227,
+   "dayHigh": 367.88,
+   "dayLow": 359.43,
+   "fiftyTwoWeekHigh": 400.0,
+   "fiftyTwoWeekLow": 306.77,
+   "marketTime": 1797627603,
    "news": [
     {
-     "title": "TransDigm (TDG) Stock Looks About Right After Its 142% Run - Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQY0o1a05oUHprV2hLVzVDWTRLeEJVVVJMQ3FvazR2THBqUHEwSExsdUJEUFc1MXpmQ0hNN0VScVRyS29GYXU2U05jUUpkNFRIR3lPZUhaX05nWkdaUmVBSVNCVWd2dTlNUHZlSngtTVZPdEZXeEJ2WVdlSmMxVjdDZFcwRXpxR2xwX1pYbTZTZUx3RTV5Vk5mSlV3?oc=5",
-     "pubDate": "Thu, 17 Dec 2026 19:17:24 GMT",
+     "title": "General Dynamics (GD) Stock Looks Cheap Despite Its 95% Five Year Run - Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQS2pJMGJPRVVLdlNuNldmWWhTWm1SVzhZOW1LeTU0Qy0wS1BkQ0ExYUt3ZllrZmp1b1FDajN1QXRoalZvdEdNYnlWNkNTcmFKaE1pNzJSdUY5dlJPY1RwdHJOZEU3Q1o5RFFuZnhJSVM2Y0pucUpPM19TZ1ZSLXR4eklveUhEbGV0QklBaEkwMXBTOWM1ckVTZzlBb1E?oc=5",
+     "pubDate": "Thu, 17 Dec 2026 12:09:28 GMT",
      "source": "Yahoo Finance"
     },
     {
-     "title": "Is TransDigm Stock Increasing Your Market Risk? - Trefis",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxON0dkLURnbF9BUldEeXRqM25YbzZOa2ktczRQVVVvSmp5aGRPX0FUZ3h4YS1DTTBzTktRUDhockNQUlZDQk5VOU9mS2FDS2U5Tm5nN2UzSGE1V2ZmVVFUaGVuRlVLcGxCSjFVTXluMUJGd0txZ3JnRWFnV0lINW53Y1kxM3Jtdi1GM2F2ekxueDYyVm9zNjhrNG9KTW5YZnhZOEE2VDdhRmYxZw?oc=5",
-     "pubDate": "Tue, 15 Dec 2026 12:50:46 GMT",
-     "source": "Trefis"
+     "title": "General Dynamics Stock Falls After Rare Double Downgrade to Sell at Morgan Stanley - Barron's",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSndTV3pMS2JqLVBxVkl1RkVxLXR1YzZmMEhHN0lOLXBpSkIybjhBaWVxeE1iRi1ITC1qOVFacGdhN0hzN0o5NGJKaFI2NlFBeWc4NzNpOEhRUkRJU0xOZ0R2RDZxOWxJcTlnRGczRmhES2t5WEhUa2tVZTVtM2ZmSmdRenNacVZOOERVVkRLNml6MWY5UkVN?oc=5",
+     "pubDate": "Wed, 16 Dec 2026 16:10:00 GMT",
+     "source": "Barron's"
     },
     {
-     "title": "Innovative Aerosystems: Following The TransDigm Playbook - Seeking Alpha",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbEZmZGtnRjVZLTZlZ1VsWlY2UFpaM0dadmdXUDV0NDBQQ29RZFhydTlwd1NYMjlxeEtsUzZLSDhYQjJYSlVZQW9XZHFaMlpHdzR4eTVRWHZSTnN5Zkk1ZUFFSnY1OXF6UTZZbXBxX2hwU2RweVhybzhRWnUtYksydXZJcUZsbTJpbFB5V2dFNVo0blhWTmc2OEpwdFY?oc=5",
-     "pubDate": "Fri, 18 Dec 2026 13:49:51 GMT",
-     "source": "Seeking Alpha"
+     "title": "General Dynamics Stock Sees Double Downgrade, Morgan Stanley Shifts Defense Views - Investor's Business Daily",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbWk3eFpSWXB1ckFqcGNPSXFiSDFVM3BOTnNsM183MXN5MkFCU1pzUHlSZ0R1VGNablJvMk9naHlpXzRRVkFRYklBNVB5WUFQNm5JV1dJVEoweUNCc3JsMGFJdGQ0dnpqR3NSellmTkhmNVBjRlZsODE0Mm43R2JoZ2RJZHFwQ1dJb2NUVElLMjhLVHBtSzBjRm5aZm1HNTdJV0NWNGFidkdyQy1ZdGdiOVp4WTNUSVB0NG9qSkxURy1NV20zcVZORTNva0o?oc=5",
+     "pubDate": "Wed, 16 Dec 2026 21:47:00 GMT",
+     "source": "Investor's Business Daily"
     },
     {
-     "title": "TransDigm Group Inc. stock rises Thursday, still underperforms market - MarketWatch",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdkZXLW9nMWZKbFdabnZ3X3VsSkFmWEhHeS1vY0JqOUVhcUZJSWl3UnAwc3FJemdOMTIta1kzMkxfRFhzeGlzejJkRU5WeUNhczFwTlI5VGVmM2ctMko5YjRUaXNnb2NGN1RNb3FPaURWU0FpQVM3QnI2MjFYejBLMGlIbHhhN1gtOVZlOEpwMXUtSkRNX3pvMVo3aEJuN05PckNDTkJkQmxvN0xkb0FRcWF2eWNUd2ctb3FiSGxWV3pfSFR5WFE?oc=5",
-     "pubDate": "Thu, 17 Dec 2026 21:45:00 GMT",
-     "source": "MarketWatch"
+     "title": "General Dynamics stock rating cut to Underweight by Morgan Stanley on growth outlook - Investing.com",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPc3BnU0FJNm9QNkFEQjR5dTM0M0VkSWotM200SWhHd29yWEQ1aXBCd0dCV1lidXJTQ01kR25GME1sWlgxNmJnb09HZnpVY1NMYzJicW9FVVhHRFcydjdhWktvYlRKdVRKamEyS1VEdXV0cHItQ0pWOEktZTc2QTVWZnF2VmFpY3RDTjYxZGNhMC1PZ3VpMjF3bFFPQ2ZzM3kyaTZjb3dQVVhUZ3gwUG1PQ25tZFplTWFsaTQyQ3dacFhGb2FHeG43aVpyZTVzdGVLazEtbF9QYnBsampM?oc=5",
+     "pubDate": "Wed, 16 Dec 2026 10:17:15 GMT",
+     "source": "Investing.com"
     }
    ]
   },
@@ -3107,23 +3209,23 @@ window.DASHBOARD_DATA = {
     242.04,
     241.26,
     240.09,
-    240.41
+    240.38
    ],
    "ext": {
     "label": "after-hours",
     "price": 240.38,
-    "changePct": -0.01
+    "changePct": 0.0
    },
-   "relVol": 1.1,
+   "relVol": 2.5,
    "avgVolume": 1904772,
    "symbol": "HWM",
    "name": "Howmet Aerospace",
    "vertical": "Engines & Suppliers",
    "description": "Engineered metal components \u2014 jet engine airfoils, fasteners, and titanium structures for commercial and defense aircraft.",
-   "price": 240.41,
+   "price": 240.38,
    "prevClose": 234.94,
-   "changePct": 2.33,
-   "volume": 2100078,
+   "changePct": 2.32,
+   "volume": 4766442,
    "dayHigh": 243.94,
    "dayLow": 239.18,
    "fiftyTwoWeekHigh": 310.0,
@@ -3158,81 +3260,6 @@ window.DASHBOARD_DATA = {
   },
   {
    "spark": [
-    375.57,
-    372.17,
-    374.91,
-    374.41,
-    372.89,
-    369.46,
-    366.62,
-    366.95,
-    365.64,
-    363.77,
-    355.26,
-    356.51,
-    360.07,
-    359.42,
-    359.0,
-    358.73,
-    359.45,
-    358.5,
-    360.89,
-    359.28,
-    366.55,
-    366.33,
-    366.78,
-    366.97,
-    367.31
-   ],
-   "ext": {
-    "label": "after-hours",
-    "price": 367.42,
-    "changePct": 0.03
-   },
-   "relVol": 0.8,
-   "avgVolume": 924438,
-   "symbol": "GD",
-   "name": "General Dynamics",
-   "vertical": "Prime Contractors",
-   "description": "Abrams tanks and combat vehicles, nuclear submarines (Electric Boat), Gulfstream business jets, and defense IT (GDIT).",
-   "price": 367.31,
-   "prevClose": 358.98,
-   "changePct": 2.32,
-   "volume": 743170,
-   "dayHigh": 367.88,
-   "dayLow": 359.5,
-   "fiftyTwoWeekHigh": 400.0,
-   "fiftyTwoWeekLow": 306.77,
-   "marketTime": 1797627596,
-   "news": [
-    {
-     "title": "General Dynamics (GD) Stock Looks Cheap Despite Its 95% Five Year Run - Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQS2pJMGJPRVVLdlNuNldmWWhTWm1SVzhZOW1LeTU0Qy0wS1BkQ0ExYUt3ZllrZmp1b1FDajN1QXRoalZvdEdNYnlWNkNTcmFKaE1pNzJSdUY5dlJPY1RwdHJOZEU3Q1o5RFFuZnhJSVM2Y0pucUpPM19TZ1ZSLXR4eklveUhEbGV0QklBaEkwMXBTOWM1ckVTZzlBb1E?oc=5",
-     "pubDate": "Thu, 17 Dec 2026 12:09:28 GMT",
-     "source": "Yahoo Finance"
-    },
-    {
-     "title": "General Dynamics Stock Falls After Rare Double Downgrade to Sell at Morgan Stanley - Barron's",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSndTV3pMS2JqLVBxVkl1RkVxLXR1YzZmMEhHN0lOLXBpSkIybjhBaWVxeE1iRi1ITC1qOVFacGdhN0hzN0o5NGJKaFI2NlFBeWc4NzNpOEhRUkRJU0xOZ0R2RDZxOWxJcTlnRGczRmhES2t5WEhUa2tVZTVtM2ZmSmdRenNacVZOOERVVkRLNml6MWY5UkVN?oc=5",
-     "pubDate": "Wed, 16 Dec 2026 16:10:00 GMT",
-     "source": "Barron's"
-    },
-    {
-     "title": "General Dynamics Stock Sees Double Downgrade, Morgan Stanley Shifts Defense Views - Investor's Business Daily",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbWk3eFpSWXB1ckFqcGNPSXFiSDFVM3BOTnNsM183MXN5MkFCU1pzUHlSZ0R1VGNablJvMk9naHlpXzRRVkFRYklBNVB5WUFQNm5JV1dJVEoweUNCc3JsMGFJdGQ0dnpqR3NSellmTkhmNVBjRlZsODE0Mm43R2JoZ2RJZHFwQ1dJb2NUVElLMjhLVHBtSzBjRm5aZm1HNTdJV0NWNGFidkdyQy1ZdGdiOVp4WTNUSVB0NG9qSkxURy1NV20zcVZORTNva0o?oc=5",
-     "pubDate": "Wed, 16 Dec 2026 21:47:00 GMT",
-     "source": "Investor's Business Daily"
-    },
-    {
-     "title": "General Dynamics stock rating cut to Underweight by Morgan Stanley on growth outlook - Investing.com",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPc3BnU0FJNm9QNkFEQjR5dTM0M0VkSWotM200SWhHd29yWEQ1aXBCd0dCV1lidXJTQ01kR25GME1sWlgxNmJnb09HZnpVY1NMYzJicW9FVVhHRFcydjdhWktvYlRKdVRKamEyS1VEdXV0cHItQ0pWOEktZTc2QTVWZnF2VmFpY3RDTjYxZGNhMC1PZ3VpMjF3bFFPQ2ZzM3kyaTZjb3dQVVhUZ3gwUG1PQ25tZFplTWFsaTQyQ3dacFhGb2FHeG43aVpyZTVzdGVLazEtbF9QYnBsampM?oc=5",
-     "pubDate": "Wed, 16 Dec 2026 10:17:15 GMT",
-     "source": "Investing.com"
-    }
-   ]
-  },
-  {
-   "spark": [
     60.53,
     60.12,
     60.32,
@@ -3257,28 +3284,29 @@ window.DASHBOARD_DATA = {
     58.43,
     58.06,
     57.73,
-    57.46
+    57.46,
+    57.45
    ],
    "ext": {
     "label": "after-hours",
     "price": 57.45,
-    "changePct": -0.02
+    "changePct": 0.0
    },
-   "relVol": 1.3,
+   "relVol": 2.8,
    "avgVolume": 562170,
    "symbol": "PSN",
    "name": "Parsons",
    "vertical": "Gov Services & IT",
    "description": "Cyber/EW, missile defense engineering, space ground systems, and critical infrastructure for federal customers.",
-   "price": 57.46,
+   "price": 57.45,
    "prevClose": 56.64,
-   "changePct": 1.45,
-   "volume": 715976,
-   "dayHigh": 58.42,
+   "changePct": 1.43,
+   "volume": 1598566,
+   "dayHigh": 58.43,
    "dayLow": 55.92,
    "fiftyTwoWeekHigh": 74.63,
    "fiftyTwoWeekLow": 36.26,
-   "marketTime": 1797627599,
+   "marketTime": 1797627603,
    "news": [
     {
      "title": "Parsons Corporation (PSN) stock price, news, quote and history - Yahoo Finance Australia",
@@ -3332,28 +3360,29 @@ window.DASHBOARD_DATA = {
     35.69,
     35.48,
     35.42,
+    35.78,
     35.78
    ],
    "ext": {
     "label": "after-hours",
     "price": 35.78,
-    "changePct": 0.01
+    "changePct": 0.0
    },
-   "relVol": 1.4,
+   "relVol": 2.4,
    "avgVolume": 1307461,
    "symbol": "KBR",
    "name": "KBR",
    "vertical": "Gov Services & IT",
    "description": "Government engineering and logistics plus sustainable technology solutions; major military base and space support.",
-   "price": 35.77,
+   "price": 35.78,
    "prevClose": 35.3,
-   "changePct": 1.35,
-   "volume": 1798102,
+   "changePct": 1.36,
+   "volume": 3120445,
    "dayHigh": 35.885,
    "dayLow": 34.84,
    "fiftyTwoWeekHigh": 45.37,
    "fiftyTwoWeekLow": 29.94,
-   "marketTime": 1797627599,
+   "marketTime": 1797627603,
    "news": [
     {
      "title": "KBR, Inc. Board of Directors Approves Spin-Off of Trinzic - Nasdaq",
@@ -3414,10 +3443,10 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 2.5,
-    "changePct": -0.44
+    "price": 2.46,
+    "changePct": -1.99
    },
-   "relVol": 1.8,
+   "relVol": 2.0,
    "avgVolume": 5987302,
    "symbol": "RCAT",
    "name": "Red Cat Holdings",
@@ -3426,7 +3455,7 @@ window.DASHBOARD_DATA = {
    "price": 2.51,
    "prevClose": 1.82,
    "changePct": 37.53,
-   "volume": 10918716,
+   "volume": 11834454,
    "dayHigh": 2.53,
    "dayLow": 2.16,
    "fiftyTwoWeekHigh": 18.78,
@@ -3496,10 +3525,10 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 10.73,
-    "changePct": -0.83
+    "price": 10.78,
+    "changePct": -0.37
    },
-   "relVol": 1.7,
+   "relVol": 1.8,
    "avgVolume": 7324491,
    "symbol": "LUNR",
    "name": "Intuitive Machines",
@@ -3508,7 +3537,7 @@ window.DASHBOARD_DATA = {
    "price": 10.82,
    "prevClose": 8.62,
    "changePct": 25.52,
-   "volume": 12473648,
+   "volume": 13060244,
    "dayHigh": 10.85,
    "dayLow": 9.07,
    "fiftyTwoWeekHigh": 46.75,
@@ -3578,10 +3607,10 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 4.69,
-    "changePct": 0.17
+    "price": 4.7,
+    "changePct": 0.36
    },
-   "relVol": 1.6,
+   "relVol": 1.7,
    "avgVolume": 32538141,
    "symbol": "ONDS",
    "name": "Ondas Holdings",
@@ -3590,7 +3619,7 @@ window.DASHBOARD_DATA = {
    "price": 4.68,
    "prevClose": 3.73,
    "changePct": 25.47,
-   "volume": 52244047,
+   "volume": 55597374,
    "dayHigh": 4.72,
    "dayLow": 4.21,
    "fiftyTwoWeekHigh": 15.28,
@@ -3655,28 +3684,29 @@ window.DASHBOARD_DATA = {
     11.21,
     11.5,
     11.6,
-    11.59
+    11.59,
+    11.57
    ],
    "ext": {
     "label": "after-hours",
     "price": 11.56,
-    "changePct": -0.22
+    "changePct": -0.09
    },
-   "relVol": 1.3,
+   "relVol": 1.7,
    "avgVolume": 1720546,
    "symbol": "UMAC",
    "name": "Unusual Machines",
    "vertical": "Drones & Counter-UAS",
    "description": "NDAA-compliant drone components and FPV drones; positioned in the US drone supply-chain onshoring push.",
-   "price": 11.59,
+   "price": 11.57,
    "prevClose": 9.65,
-   "changePct": 20.05,
-   "volume": 2260275,
+   "changePct": 19.9,
+   "volume": 2854041,
    "dayHigh": 11.66,
    "dayLow": 10.4,
    "fiftyTwoWeekHigh": 34.926,
    "fiftyTwoWeekLow": 7.94,
-   "marketTime": 1797627599,
+   "marketTime": 1797627600,
    "news": [
     {
      "title": "Unusual Machines (UMAC) Stock Looks Expensive Given Its Cash Flow Outlook - Yahoo Finance",
@@ -3736,28 +3766,29 @@ window.DASHBOARD_DATA = {
     6.23,
     6.32,
     6.51,
-    6.64
+    6.64,
+    6.66
    ],
    "ext": {
     "label": "after-hours",
-    "price": 6.58,
+    "price": 6.6,
     "changePct": -0.9
    },
-   "relVol": 1.2,
+   "relVol": 1.7,
    "avgVolume": 10842749,
    "symbol": "RDW",
    "name": "Redwire",
    "vertical": "Space",
    "description": "Space infrastructure \u2014 solar arrays, sensors, in-space manufacturing; expanding into defense space and drones (Edge Autonomy).",
-   "price": 6.64,
+   "price": 6.66,
    "prevClose": 5.59,
-   "changePct": 18.78,
-   "volume": 13343958,
-   "dayHigh": 6.65,
+   "changePct": 19.14,
+   "volume": 18075497,
+   "dayHigh": 6.66,
    "dayLow": 5.93,
    "fiftyTwoWeekHigh": 26.64,
    "fiftyTwoWeekLow": 5.395,
-   "marketTime": 1797627599,
+   "marketTime": 1797627603,
    "news": [
     {
      "title": "Cramer's lightning round: 'Redwire does not look good' - CNBC",
@@ -3793,87 +3824,6 @@ window.DASHBOARD_DATA = {
   },
   {
    "spark": [
-    1.18,
-    1.16,
-    1.17,
-    1.19,
-    1.19,
-    1.24,
-    1.25,
-    1.25,
-    1.25,
-    1.24,
-    1.19,
-    1.18,
-    1.21,
-    1.22,
-    1.22,
-    1.31,
-    1.36,
-    1.37,
-    1.42,
-    1.42,
-    1.39,
-    1.39,
-    1.38,
-    1.35,
-    1.38
-   ],
-   "ext": {
-    "label": "after-hours",
-    "price": 1.41,
-    "changePct": 2.15
-   },
-   "relVol": 1.2,
-   "avgVolume": 712696,
-   "symbol": "KULR",
-   "name": "KULR Technology",
-   "vertical": "Defense Tech & Software",
-   "description": "Thermal management and battery-safety tech for space, defense, and energy storage; also holds bitcoin treasury.",
-   "price": 1.38,
-   "prevClose": 1.21,
-   "changePct": 14.05,
-   "volume": 888352,
-   "dayHigh": 1.44,
-   "dayLow": 1.31,
-   "fiftyTwoWeekHigh": 5.43,
-   "fiftyTwoWeekLow": 1.14,
-   "marketTime": 1797627592,
-   "news": [
-    {
-     "title": "KULR Technology Group, Inc. (KULR) stock price, news, quote and history - Yahoo Finance UK",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUZWNNYXhCZFgyQy10QmRvSnRjYWZjRXpLSmRqY29yOXRueFRwTVRzZHN6ZHJtN3ZLVHJwNklTbHZ3dm9PWjgxTHkyclJZRFhKRVE?oc=5",
-     "pubDate": "Wed, 16 Dec 2026 00:35:53 GMT",
-     "source": "Yahoo Finance UK"
-    },
-    {
-     "title": "KULR Technology Group (KULR) Stock Chart - StockTitan",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1abTFZZHRHYzZUNFFsWjY1VTd2UWdLYVVmYUlPY3A5dWVFYXFleW15aC1VaU4wcjZKQlVFcHFFajlWVUkwbUxtYjFubEFUc2Mz?oc=5",
-     "pubDate": "Fri, 18 Dec 2026 12:54:04 GMT",
-     "source": "StockTitan"
-    },
-    {
-     "title": "KULR Technology Group, Inc. Announces Court Date and Shareholder Procedures for Section 205 Action - Nasdaq",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZkVFdTRmX3BRNlpJM2gxemhTWlhDdEEwVW5EbmlSelotOXM2MTU3NUZqM2FBY01pSWkyWWg1eUU1NUIzb1UzNGQ3Rk9YWkRqSmE4MnNkbUdZOVcxMkQ3cVZOb0hrN1VEcmUxOVJfSFc4VFRIaHNwc3E3Y2x2cTBVaU1wZzJyRkJVcDg3cWtkd0lWZ0JnQXlkdUstRHNNUlpMUXlCSHlJMWVjV0MxcVgzbGtZam9JRnNz?oc=5",
-     "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT",
-     "source": "Nasdaq"
-    },
-    {
-     "title": "Why Is KULR Technology Group Stock Gaining Tuesday? - Benzinga",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc0hhU1Q3YlNRX0Q1NzhUd2cwTUlPbDMydDNUYVE0anZSUHpkSXhFNlNqbDVGeFpDaU9WNmRNX2dMRUtOR3VlZ28wX2RiM2hVWGMzcjNFRF9CcTI3N3Z5X3lJTlc3QVdpbDZ6b2EtMlIwOUFacWk4VTU3WUc2NVBZWEJsS2hlcnIxbGVSQ0txZGl4LUZxSlk1T0ZoQVJDaUxOS1FPNzdlYmhqV3M?oc=5",
-     "pubDate": "Tue, 10 Nov 2026 08:00:00 GMT",
-     "source": "Benzinga"
-    },
-    {
-     "title": "Update On KULR Technology Group: Still An Attractive Takeover Candidate (NYSE:KULR) - Seeking Alpha",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYVMxNlh2X1VRdG16Y2ptQ2paTW95bklKSW1oR0VaQXJnRVdZVi03WlRJZXFkaXlCRUI2SERKdVh5QzA2elAzNnpFMklaSndRUEhEQ0NpeE9XZkVaOTJ5OGNfT2o5X3pCaWJTeDFpNGo5WFZqdVFhV2w4WjdKZGZIRHVlZTRacU50dTVOa1laQW1qenlSQzdrSWdVbWNSV2kzQXNKRWxpdERCT0FENzN4WA?oc=5",
-     "pubDate": "Fri, 26 Jun 2026 07:00:00 GMT",
-     "source": "Seeking Alpha"
-    }
-   ]
-  },
-  {
-   "spark": [
     3.05,
     2.95,
     2.98,
@@ -3898,28 +3848,29 @@ window.DASHBOARD_DATA = {
     2.88,
     2.91,
     2.93,
-    2.98
+    2.98,
+    2.97
    ],
    "ext": {
     "label": "after-hours",
-    "price": 2.97,
+    "price": 2.96,
     "changePct": -0.34
    },
-   "relVol": 1.3,
+   "relVol": 1.4,
    "avgVolume": 24099150,
    "symbol": "ACHR",
    "name": "Archer Aviation",
    "vertical": "eVTOL & Air Mobility",
    "description": "Midnight electric air taxi in FAA certification; defense arm partnering with Anduril on hybrid VTOL aircraft.",
-   "price": 2.98,
+   "price": 2.97,
    "prevClose": 2.62,
-   "changePct": 13.74,
-   "volume": 31086534,
+   "changePct": 13.36,
+   "volume": 34282955,
    "dayHigh": 2.98,
    "dayLow": 2.695,
    "fiftyTwoWeekHigh": 9.29,
    "fiftyTwoWeekLow": 2.57,
-   "marketTime": 1797627599,
+   "marketTime": 1797627603,
    "news": [
     {
      "title": "Archer Aviation Milestones Are Stacking, but the Stock Keeps Sliding. Buy, Sell, or Hold? - 24/7 Wall St.",
@@ -3979,14 +3930,15 @@ window.DASHBOARD_DATA = {
     3.55,
     3.62,
     3.72,
+    3.78,
     3.78
    ],
    "ext": {
     "label": "after-hours",
-    "price": 3.76,
-    "changePct": -0.53
+    "price": 3.77,
+    "changePct": -0.26
    },
-   "relVol": 1.5,
+   "relVol": 2.0,
    "avgVolume": 19815593,
    "symbol": "JOBY",
    "name": "Joby Aviation",
@@ -3995,12 +3947,12 @@ window.DASHBOARD_DATA = {
    "price": 3.78,
    "prevClose": 3.35,
    "changePct": 12.84,
-   "volume": 29430751,
+   "volume": 39322454,
    "dayHigh": 3.795,
-   "dayLow": 3.3,
+   "dayLow": 3.29,
    "fiftyTwoWeekHigh": 16.585,
    "fiftyTwoWeekLow": 3.2,
-   "marketTime": 1797627599,
+   "marketTime": 1797627603,
    "news": [
     {
      "title": "How Much Would An FAA Delay Cost Joby Stock? - Yahoo Finance",
@@ -4068,7 +4020,7 @@ window.DASHBOARD_DATA = {
     "price": 440.0,
     "changePct": -0.18
    },
-   "relVol": 3.4,
+   "relVol": 3.7,
    "avgVolume": 872481,
    "symbol": "AXON",
    "name": "Axon Enterprise",
@@ -4077,7 +4029,7 @@ window.DASHBOARD_DATA = {
    "price": 440.81,
    "prevClose": 391.28,
    "changePct": 12.66,
-   "volume": 2934305,
+   "volume": 3253638,
    "dayHigh": 442.45,
    "dayLow": 420.375,
    "fiftyTwoWeekHigh": 665.07,
@@ -4147,10 +4099,10 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 204.83,
-    "changePct": 0.28
+    "price": 204.62,
+    "changePct": 0.18
    },
-   "relVol": 2.7,
+   "relVol": 3.2,
    "avgVolume": 12886870,
    "symbol": "PLTR",
    "name": "Palantir",
@@ -4159,7 +4111,7 @@ window.DASHBOARD_DATA = {
    "price": 204.26,
    "prevClose": 182.96,
    "changePct": 11.64,
-   "volume": 34774809,
+   "volume": 41148061,
    "dayHigh": 206.32,
    "dayLow": 194.15,
    "fiftyTwoWeekHigh": 212.94,
@@ -4200,6 +4152,88 @@ window.DASHBOARD_DATA = {
   },
   {
    "spark": [
+    1.18,
+    1.16,
+    1.17,
+    1.19,
+    1.19,
+    1.24,
+    1.25,
+    1.25,
+    1.25,
+    1.24,
+    1.19,
+    1.18,
+    1.21,
+    1.22,
+    1.22,
+    1.31,
+    1.36,
+    1.37,
+    1.42,
+    1.42,
+    1.39,
+    1.39,
+    1.38,
+    1.35,
+    1.38,
+    1.35
+   ],
+   "ext": {
+    "label": "after-hours",
+    "price": 1.41,
+    "changePct": 4.42
+   },
+   "relVol": 3.9,
+   "avgVolume": 712696,
+   "symbol": "KULR",
+   "name": "KULR Technology",
+   "vertical": "Defense Tech & Software",
+   "description": "Thermal management and battery-safety tech for space, defense, and energy storage; also holds bitcoin treasury.",
+   "price": 1.35,
+   "prevClose": 1.21,
+   "changePct": 11.57,
+   "volume": 2793833,
+   "dayHigh": 1.44,
+   "dayLow": 1.3,
+   "fiftyTwoWeekHigh": 5.43,
+   "fiftyTwoWeekLow": 1.14,
+   "marketTime": 1797627600,
+   "news": [
+    {
+     "title": "KULR Technology Group, Inc. (KULR) stock price, news, quote and history - Yahoo Finance UK",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUZWNNYXhCZFgyQy10QmRvSnRjYWZjRXpLSmRqY29yOXRueFRwTVRzZHN6ZHJtN3ZLVHJwNklTbHZ3dm9PWjgxTHkyclJZRFhKRVE?oc=5",
+     "pubDate": "Wed, 16 Dec 2026 00:35:53 GMT",
+     "source": "Yahoo Finance UK"
+    },
+    {
+     "title": "KULR Technology Group (KULR) Stock Chart - StockTitan",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1abTFZZHRHYzZUNFFsWjY1VTd2UWdLYVVmYUlPY3A5dWVFYXFleW15aC1VaU4wcjZKQlVFcHFFajlWVUkwbUxtYjFubEFUc2Mz?oc=5",
+     "pubDate": "Fri, 18 Dec 2026 12:54:04 GMT",
+     "source": "StockTitan"
+    },
+    {
+     "title": "KULR Technology Group, Inc. Announces Court Date and Shareholder Procedures for Section 205 Action - Nasdaq",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZkVFdTRmX3BRNlpJM2gxemhTWlhDdEEwVW5EbmlSelotOXM2MTU3NUZqM2FBY01pSWkyWWg1eUU1NUIzb1UzNGQ3Rk9YWkRqSmE4MnNkbUdZOVcxMkQ3cVZOb0hrN1VEcmUxOVJfSFc4VFRIaHNwc3E3Y2x2cTBVaU1wZzJyRkJVcDg3cWtkd0lWZ0JnQXlkdUstRHNNUlpMUXlCSHlJMWVjV0MxcVgzbGtZam9JRnNz?oc=5",
+     "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT",
+     "source": "Nasdaq"
+    },
+    {
+     "title": "Why Is KULR Technology Group Stock Gaining Tuesday? - Benzinga",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc0hhU1Q3YlNRX0Q1NzhUd2cwTUlPbDMydDNUYVE0anZSUHpkSXhFNlNqbDVGeFpDaU9WNmRNX2dMRUtOR3VlZ28wX2RiM2hVWGMzcjNFRF9CcTI3N3Z5X3lJTlc3QVdpbDZ6b2EtMlIwOUFacWk4VTU3WUc2NVBZWEJsS2hlcnIxbGVSQ0txZGl4LUZxSlk1T0ZoQVJDaUxOS1FPNzdlYmhqV3M?oc=5",
+     "pubDate": "Tue, 10 Nov 2026 08:00:00 GMT",
+     "source": "Benzinga"
+    },
+    {
+     "title": "Update On KULR Technology Group: Still An Attractive Takeover Candidate (NYSE:KULR) - Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYVMxNlh2X1VRdG16Y2ptQ2paTW95bklKSW1oR0VaQXJnRVdZVi03WlRJZXFkaXlCRUI2SERKdVh5QzA2elAzNnpFMklaSndRUEhEQ0NpeE9XZkVaOTJ5OGNfT2o5X3pCaWJTeDFpNGo5WFZqdVFhV2w4WjdKZGZIRHVlZTRacU50dTVOa1laQW1qenlSQzdrSWdVbWNSV2kzQXNKRWxpdERCT0FENzN4WA?oc=5",
+     "pubDate": "Fri, 26 Jun 2026 07:00:00 GMT",
+     "source": "Seeking Alpha"
+    }
+   ]
+  },
+  {
+   "spark": [
     56.2,
     56.13,
     57.34,
@@ -4229,10 +4263,10 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 59.67,
-    "changePct": -0.43
+    "price": 59.65,
+    "changePct": -0.47
    },
-   "relVol": 1.0,
+   "relVol": 1.1,
    "avgVolume": 22619713,
    "symbol": "RKLB",
    "name": "Rocket Lab",
@@ -4241,7 +4275,7 @@ window.DASHBOARD_DATA = {
    "price": 59.93,
    "prevClose": 53.79,
    "changePct": 11.41,
-   "volume": 23196674,
+   "volume": 24468962,
    "dayHigh": 60.18,
    "dayLow": 55.19,
    "fiftyTwoWeekHigh": 151.0,
@@ -4311,10 +4345,10 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 136.04,
-    "changePct": -0.94
+    "price": 136.01,
+    "changePct": -0.96
    },
-   "relVol": 1.7,
+   "relVol": 1.8,
    "avgVolume": 1399778,
    "symbol": "AVAV",
    "name": "AeroVironment",
@@ -4323,7 +4357,7 @@ window.DASHBOARD_DATA = {
    "price": 137.33,
    "prevClose": 123.46,
    "changePct": 11.23,
-   "volume": 2359451,
+   "volume": 2474990,
    "dayHigh": 137.52,
    "dayLow": 130.56,
    "fiftyTwoWeekHigh": 408.25,
@@ -4393,10 +4427,10 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 33.28,
-    "changePct": -0.63
+    "price": 33.56,
+    "changePct": 0.21
    },
-   "relVol": 2.0,
+   "relVol": 2.5,
    "avgVolume": 2726417,
    "symbol": "KTOS",
    "name": "Kratos Defense",
@@ -4405,7 +4439,7 @@ window.DASHBOARD_DATA = {
    "price": 33.49,
    "prevClose": 31.53,
    "changePct": 6.22,
-   "volume": 5442957,
+   "volume": 6751921,
    "dayHigh": 33.54,
    "dayLow": 32.15,
    "fiftyTwoWeekHigh": 134.0,
@@ -4470,28 +4504,29 @@ window.DASHBOARD_DATA = {
     75.42,
     75.5,
     76.16,
-    76.31
+    76.31,
+    76.35
    ],
    "ext": {
     "label": "after-hours",
     "price": 76.35,
-    "changePct": 0.05
+    "changePct": 0.0
    },
-   "relVol": 1.3,
+   "relVol": 4.6,
    "avgVolume": 296141,
    "symbol": "VVX",
    "name": "V2X",
    "vertical": "Gov Services & IT",
    "description": "Global military base operations, logistics, and aircraft maintenance across combatant commands.",
-   "price": 76.31,
+   "price": 76.35,
    "prevClose": 71.93,
-   "changePct": 6.09,
-   "volume": 385182,
+   "changePct": 6.14,
+   "volume": 1350526,
    "dayHigh": 76.96,
    "dayLow": 70.86,
    "fiftyTwoWeekHigh": 93.98,
    "fiftyTwoWeekLow": 52.21,
-   "marketTime": 1797627598,
+   "marketTime": 1797627603,
    "news": [
     {
      "title": "V2X (VVX) Stock Looks In Line With Its Earnings Story - Yahoo Finance",
@@ -4551,28 +4586,29 @@ window.DASHBOARD_DATA = {
     338.53,
     338.33,
     338.29,
-    339.46
+    339.43,
+    339.44
    ],
    "ext": {
     "label": "after-hours",
     "price": 337.12,
-    "changePct": -0.69
+    "changePct": -0.68
    },
-   "relVol": 0.6,
+   "relVol": 1.2,
    "avgVolume": 4820697,
    "symbol": "GE",
    "name": "GE Aerospace",
    "vertical": "Engines & Suppliers",
    "description": "World's largest jet engine maker \u2014 military (F110, T700) and commercial (LEAP, GE9X) propulsion and services.",
-   "price": 339.46,
+   "price": 339.44,
    "prevClose": 320.2,
    "changePct": 6.01,
-   "volume": 3051159,
-   "dayHigh": 339.74,
+   "volume": 6024018,
+   "dayHigh": 339.89,
    "dayLow": 330.995,
    "fiftyTwoWeekHigh": 388.84,
    "fiftyTwoWeekLow": 268.91,
-   "marketTime": 1797627599,
+   "marketTime": 1797627603,
    "news": [
     {
      "title": "The Dates That Matter Most For GE Aerospace Stock - Trefis",
@@ -4640,7 +4676,7 @@ window.DASHBOARD_DATA = {
     "price": 38.0,
     "changePct": 0.0
    },
-   "relVol": 1.4,
+   "relVol": 2.1,
    "avgVolume": 1208175,
    "symbol": "DRS",
    "name": "Leonardo DRS",
@@ -4649,7 +4685,7 @@ window.DASHBOARD_DATA = {
    "price": 38.0,
    "prevClose": 35.88,
    "changePct": 5.91,
-   "volume": 1668099,
+   "volume": 2570593,
    "dayHigh": 38.14,
    "dayLow": 36.575,
    "fiftyTwoWeekHigh": 50.59,
@@ -4714,28 +4750,29 @@ window.DASHBOARD_DATA = {
     135.37,
     135.43,
     135.62,
-    136.0
+    136.06,
+    136.01
    ],
    "ext": {
     "label": "after-hours",
     "price": 135.0,
     "changePct": -0.74
    },
-   "relVol": 1.5,
+   "relVol": 2.7,
    "avgVolume": 836789,
    "symbol": "BWXT",
    "name": "BWX Technologies",
    "vertical": "Shipbuilding & Naval",
    "description": "Sole maker of nuclear reactors for US Navy carriers and submarines; also nuclear fuel and government nuclear services.",
-   "price": 136.0,
+   "price": 136.01,
    "prevClose": 128.6,
-   "changePct": 5.75,
-   "volume": 1229433,
+   "changePct": 5.76,
+   "volume": 2271363,
    "dayHigh": 136.355,
    "dayLow": 131.695,
    "fiftyTwoWeekHigh": 241.82,
    "fiftyTwoWeekLow": 108.17,
-   "marketTime": 1797627599,
+   "marketTime": 1797627603,
    "news": [
     {
      "title": "BWX Technologies vs. Rocket Lab: Which Defense Stock Is a Revenue Winner? - Nasdaq",
@@ -4795,28 +4832,29 @@ window.DASHBOARD_DATA = {
     304.42,
     304.93,
     308.18,
-    308.68
+    308.68,
+    308.5
    ],
    "ext": {
     "label": "after-hours",
     "price": 308.5,
-    "changePct": -0.06
+    "changePct": 0.0
    },
-   "relVol": 1.2,
+   "relVol": 3.0,
    "avgVolume": 249635,
    "symbol": "HII",
    "name": "Huntington Ingalls",
    "vertical": "Shipbuilding & Naval",
    "description": "America's largest military shipbuilder \u2014 nuclear aircraft carriers and submarines (Newport News) plus surface combatants (Ingalls).",
-   "price": 308.68,
+   "price": 308.5,
    "prevClose": 293.11,
-   "changePct": 5.31,
-   "volume": 293611,
+   "changePct": 5.25,
+   "volume": 755508,
    "dayHigh": 309.525,
-   "dayLow": 295.71,
+   "dayLow": 295.24,
    "fiftyTwoWeekHigh": 460.0,
    "fiftyTwoWeekLow": 255.36,
-   "marketTime": 1797627599,
+   "marketTime": 1797627603,
    "news": [
     {
      "title": "Huntington Ingalls Industries Tokenized Stock (Ondo) USD (HIION-USD) cryptocurrency profile and facts - Yahoo Finance UK",
@@ -4884,7 +4922,7 @@ window.DASHBOARD_DATA = {
     "price": 195.62,
     "changePct": 0.0
    },
-   "relVol": 1.4,
+   "relVol": 1.5,
    "avgVolume": 428270,
    "symbol": "VSEC",
    "name": "VSE Corp",
@@ -4893,7 +4931,7 @@ window.DASHBOARD_DATA = {
    "price": 195.62,
    "prevClose": 186.6,
    "changePct": 4.83,
-   "volume": 617145,
+   "volume": 641421,
    "dayHigh": 197.27,
    "dayLow": 188.6,
    "fiftyTwoWeekHigh": 247.85,
@@ -4958,28 +4996,29 @@ window.DASHBOARD_DATA = {
     717.2,
     717.93,
     715.91,
-    720.91
+    721.37,
+    720.67
    ],
    "ext": {
     "label": "after-hours",
     "price": 720.67,
-    "changePct": -0.03
+    "changePct": 0.0
    },
-   "relVol": 1.0,
+   "relVol": 1.6,
    "avgVolume": 210157,
    "symbol": "CACI",
    "name": "CACI Intl",
    "vertical": "Gov Services & IT",
    "description": "Intelligence services, signals/EW technology, and federal network modernization.",
-   "price": 720.91,
+   "price": 720.67,
    "prevClose": 690.33,
-   "changePct": 4.43,
-   "volume": 216664,
+   "changePct": 4.39,
+   "volume": 339308,
    "dayHigh": 724.18,
-   "dayLow": 703.12,
+   "dayLow": 697.21,
    "fiftyTwoWeekHigh": 741.53,
    "fiftyTwoWeekLow": 434.7,
-   "marketTime": 1797627599,
+   "marketTime": 1797627603,
    "news": [
     {
      "title": "Microsoft, Eli Lilly among top 50 in BofA\u2019s Steady Compounders screen - Seeking Alpha",
@@ -5015,24 +5054,25 @@ window.DASHBOARD_DATA = {
     107.66,
     107.22,
     106.76,
-    107.12
+    107.07,
+    107.1
    ],
    "ext": null,
-   "relVol": 1.3,
+   "relVol": 3.0,
    "avgVolume": 1663546,
    "symbol": "BAH",
    "name": "Booz Allen",
    "vertical": "Gov Services & IT",
    "description": "Consulting and AI/cyber services deeply embedded in defense and intelligence agencies.",
-   "price": 107.12,
+   "price": 107.1,
    "prevClose": 102.67,
-   "changePct": 4.33,
-   "volume": 2199177,
-   "dayHigh": 108.27,
+   "changePct": 4.31,
+   "volume": 5001920,
+   "dayHigh": 108.28,
    "dayLow": 102.21,
    "fiftyTwoWeekHigh": 112.59,
    "fiftyTwoWeekLow": 59.5,
-   "marketTime": 1797627598,
+   "marketTime": 1797627603,
    "news": [
     {
      "title": "Booz Allen Hamilton climbs 5%; recovers from five-day losing streak (BAH) - Seeking Alpha",
@@ -5092,7 +5132,7 @@ window.DASHBOARD_DATA = {
     139.68,
     138.87,
     139.1,
-    139.02
+    139.03
    ],
    "ext": {
     "label": "after-hours",
@@ -5108,12 +5148,12 @@ window.DASHBOARD_DATA = {
    "price": 139.02,
    "prevClose": 133.41,
    "changePct": 4.21,
-   "volume": 932277,
+   "volume": 934019,
    "dayHigh": 140.18,
    "dayLow": 134.75,
    "fiftyTwoWeekHigh": 205.0,
    "fiftyTwoWeekLow": 98.86,
-   "marketTime": 1797627598,
+   "marketTime": 1797627599,
    "news": [
     {
      "title": "Leidos Holdings (LDOS) Supports Missile Tests, Is The Stock Still Cheap? - Yahoo Finance",
@@ -5144,87 +5184,6 @@ window.DASHBOARD_DATA = {
      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSVVabkxrUDZ5a0lxWjdMVlBrSDlGVGg2eG5ZdjMxMnlhLTA3LWVYUDhia0JjRDhUV2N2WklKTnlLb1ZkY1VWZVRmLXZJQXU5UzRlMUJ1bVd6elo5Y3N0TExiMFBudHl6RVBVbkFjcktSUXUyWjE0R2dFYzZuOWwtR29jUQ?oc=5",
      "pubDate": "Tue, 15 Dec 2026 08:00:00 GMT",
      "source": "Simply Wall St"
-    }
-   ]
-  },
-  {
-   "spark": [
-    607.55,
-    605.43,
-    609.8,
-    609.49,
-    610.28,
-    603.19,
-    598.59,
-    596.14,
-    592.24,
-    588.04,
-    572.33,
-    571.33,
-    576.01,
-    575.3,
-    578.3,
-    581.76,
-    581.1,
-    581.41,
-    584.82,
-    582.85,
-    599.16,
-    598.8,
-    599.82,
-    599.62,
-    601.41
-   ],
-   "ext": {
-    "label": "after-hours",
-    "price": 601.16,
-    "changePct": -0.04
-   },
-   "relVol": 1.1,
-   "avgVolume": 730306,
-   "symbol": "LMT",
-   "name": "Lockheed Martin",
-   "vertical": "Prime Contractors",
-   "description": "Largest US defense prime \u2014 F-35 fighter, missiles & fire control (PAC-3, HIMARS), Sikorsky helicopters, and space systems.",
-   "price": 601.41,
-   "prevClose": 578.3,
-   "changePct": 4.0,
-   "volume": 800417,
-   "dayHigh": 601.56,
-   "dayLow": 585.06,
-   "fiftyTwoWeekHigh": 692.0,
-   "fiftyTwoWeekLow": 464.88,
-   "marketTime": 1797627599,
-   "news": [
-    {
-     "title": "Why Lockheed Martin Stock Dropped Today - The Motley Fool",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObE9lUWtDajVVODFrOWlFRFNYalZwd3J2Q2lnaFdnZ1p1UWpXSFNyUmVZTURmd256QkQ2VEpYeEdIcDViMHdJR2oxTGVFNmJrOEYyOTM2LVdGaU5ET0FvOVlRclVGTkVReDNvMFhnNk10cEhEekVsYlVuU3c5VTZGWl9HN1NvUWhpVmc?oc=5",
-     "pubDate": "Wed, 16 Dec 2026 19:01:47 GMT",
-     "source": "The Motley Fool"
-    },
-    {
-     "title": "Why Lockheed Martin Stock Dropped Today - Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQS3Zlb3NObmthUkgtV3dOakJZTmFRWDdLVWJFdG5tT1MtNndXWkk3TUFyc29RQlMwZXZmalRIS0tIZnJLLU04eWZiSjJMWGFra2ExdzBOaVpndkFKTDBRQnU0Mnkza3dzdTRSMVZLZXdiZ2J1R2VVaWVmbmVUaEpCZ1BpVjNNTEd6YzVaMDhxT0J5VmZZbUZVdV92OXdMLWM?oc=5",
-     "pubDate": "Wed, 16 Dec 2026 19:21:47 GMT",
-     "source": "Yahoo Finance"
-    },
-    {
-     "title": "Japan Is Spending Way More on Defense. What That Means for Lockheed Stock. - Barron's",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSmlodC1odVAzMnRoRVVfanQ2djRZS2F0cGZoWDVzS0ZmUExORlZuZUlnb0pUQ2xaX2w2MnBFWG9pSVdEVkw0Z2drN1NsQjhpTzZqbTBUR0d3SDNOTEp5T3Bzcl9KQUJreVFLZXdXS0hwemFXYjc3b2hWWDRWNVV6TnFqZ3ZfUHQ5emVvRHM0NA?oc=5",
-     "pubDate": "Fri, 18 Dec 2026 15:05:00 GMT",
-     "source": "Barron's"
-    },
-    {
-     "title": "What Could Lift Lockheed Martin Stock? - Trefis",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWndGaVllZDhsbVhBSkhLYS05OGp1eUpSOUx1VGFualFjUDRNeThNeHUzNVc2cTBoX2kwZ3hkUU5mSExMdklaQ0x0R2tHUXhKZ3FaMzV5ajlJQmhIMG5fREtPX29QSmlBZkJwQVVkUW9ZMWVsU2l1ZEs4eW01S3NYNWRkdFN6b0xRN3lOY05uS3dkVHYyQ0NJS3Flcjd3Zw?oc=5",
-     "pubDate": "Mon, 14 Dec 2026 11:03:03 GMT",
-     "source": "Trefis"
-    },
-    {
-     "title": "Lockheed Martin Stock: A $24 Billion Saudi F-35 Deal Could Be Coming - 24/7 Wall St.",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZ2tnc19ZQm1CeW1kRnpQbGhIZHJiLTZpU0JQRmt1aUp5N2x6bUw2M0Q3bjhOUkk4djllVW8zMl9sUjNRMU9HWTlqRGRlNnZSWjl0R2lMZFU5WVBGMU5EQWdNbVNZM2pETFMxemZ6UURjSm4yd1RocGl3WnZCS29VSndmY0Z1X2JNSXIxV0oyTzc5VUNhOGRUTmJlYkQ2Z1doSnF0TjZHdDFiWFFzX3gw?oc=5",
-     "pubDate": "Tue, 15 Dec 2026 18:02:00 GMT",
-     "source": "24/7 Wall St."
     }
    ]
   },
@@ -5262,7 +5221,7 @@ window.DASHBOARD_DATA = {
     "price": 152.44,
     "changePct": 0.0
    },
-   "relVol": 2.8,
+   "relVol": 3.4,
    "avgVolume": 366196,
    "symbol": "SAIC",
    "name": "SAIC",
@@ -5271,7 +5230,7 @@ window.DASHBOARD_DATA = {
    "price": 152.44,
    "prevClose": 146.61,
    "changePct": 3.98,
-   "volume": 1011695,
+   "volume": 1262841,
    "dayHigh": 153.119,
    "dayLow": 145.91,
    "fiftyTwoWeekHigh": 176.57,
@@ -5312,6 +5271,88 @@ window.DASHBOARD_DATA = {
   },
   {
    "spark": [
+    607.55,
+    605.43,
+    609.8,
+    609.49,
+    610.28,
+    603.19,
+    598.59,
+    596.14,
+    592.24,
+    588.04,
+    572.33,
+    571.33,
+    576.01,
+    575.3,
+    578.3,
+    581.76,
+    581.1,
+    581.41,
+    584.82,
+    582.85,
+    599.16,
+    598.8,
+    599.82,
+    599.62,
+    601.41,
+    601.16
+   ],
+   "ext": {
+    "label": "after-hours",
+    "price": 601.16,
+    "changePct": 0.0
+   },
+   "relVol": 2.9,
+   "avgVolume": 730306,
+   "symbol": "LMT",
+   "name": "Lockheed Martin",
+   "vertical": "Prime Contractors",
+   "description": "Largest US defense prime \u2014 F-35 fighter, missiles & fire control (PAC-3, HIMARS), Sikorsky helicopters, and space systems.",
+   "price": 601.16,
+   "prevClose": 578.3,
+   "changePct": 3.95,
+   "volume": 2092891,
+   "dayHigh": 601.56,
+   "dayLow": 583.55,
+   "fiftyTwoWeekHigh": 692.0,
+   "fiftyTwoWeekLow": 464.88,
+   "marketTime": 1797627602,
+   "news": [
+    {
+     "title": "Why Lockheed Martin Stock Dropped Today - The Motley Fool",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObE9lUWtDajVVODFrOWlFRFNYalZwd3J2Q2lnaFdnZ1p1UWpXSFNyUmVZTURmd256QkQ2VEpYeEdIcDViMHdJR2oxTGVFNmJrOEYyOTM2LVdGaU5ET0FvOVlRclVGTkVReDNvMFhnNk10cEhEekVsYlVuU3c5VTZGWl9HN1NvUWhpVmc?oc=5",
+     "pubDate": "Wed, 16 Dec 2026 19:01:47 GMT",
+     "source": "The Motley Fool"
+    },
+    {
+     "title": "Why Lockheed Martin Stock Dropped Today - Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQS3Zlb3NObmthUkgtV3dOakJZTmFRWDdLVWJFdG5tT1MtNndXWkk3TUFyc29RQlMwZXZmalRIS0tIZnJLLU04eWZiSjJMWGFra2ExdzBOaVpndkFKTDBRQnU0Mnkza3dzdTRSMVZLZXdiZ2J1R2VVaWVmbmVUaEpCZ1BpVjNNTEd6YzVaMDhxT0J5VmZZbUZVdV92OXdMLWM?oc=5",
+     "pubDate": "Wed, 16 Dec 2026 19:21:47 GMT",
+     "source": "Yahoo Finance"
+    },
+    {
+     "title": "Japan Is Spending Way More on Defense. What That Means for Lockheed Stock. - Barron's",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSmlodC1odVAzMnRoRVVfanQ2djRZS2F0cGZoWDVzS0ZmUExORlZuZUlnb0pUQ2xaX2w2MnBFWG9pSVdEVkw0Z2drN1NsQjhpTzZqbTBUR0d3SDNOTEp5T3Bzcl9KQUJreVFLZXdXS0hwemFXYjc3b2hWWDRWNVV6TnFqZ3ZfUHQ5emVvRHM0NA?oc=5",
+     "pubDate": "Fri, 18 Dec 2026 15:05:00 GMT",
+     "source": "Barron's"
+    },
+    {
+     "title": "What Could Lift Lockheed Martin Stock? - Trefis",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWndGaVllZDhsbVhBSkhLYS05OGp1eUpSOUx1VGFualFjUDRNeThNeHUzNVc2cTBoX2kwZ3hkUU5mSExMdklaQ0x0R2tHUXhKZ3FaMzV5ajlJQmhIMG5fREtPX29QSmlBZkJwQVVkUW9ZMWVsU2l1ZEs4eW01S3NYNWRkdFN6b0xRN3lOY05uS3dkVHYyQ0NJS3Flcjd3Zw?oc=5",
+     "pubDate": "Mon, 14 Dec 2026 11:03:03 GMT",
+     "source": "Trefis"
+    },
+    {
+     "title": "Lockheed Martin Stock: A $24 Billion Saudi F-35 Deal Could Be Coming - 24/7 Wall St.",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZ2tnc19ZQm1CeW1kRnpQbGhIZHJiLTZpU0JQRmt1aUp5N2x6bUw2M0Q3bjhOUkk4djllVW8zMl9sUjNRMU9HWTlqRGRlNnZSWjl0R2lMZFU5WVBGMU5EQWdNbVNZM2pETFMxemZ6UURjSm4yd1RocGl3WnZCS29VSndmY0Z1X2JNSXIxV0oyTzc5VUNhOGRUTmJlYkQ2Z1doSnF0TjZHdDFiWFFzX3gw?oc=5",
+     "pubDate": "Tue, 15 Dec 2026 18:02:00 GMT",
+     "source": "24/7 Wall St."
+    }
+   ]
+  },
+  {
+   "spark": [
     152.87,
     152.8,
     153.76,
@@ -5341,10 +5382,10 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 156.4,
-    "changePct": 0.04
+    "price": 156.0,
+    "changePct": -0.22
    },
-   "relVol": 0.7,
+   "relVol": 1.1,
    "avgVolume": 10973381,
    "symbol": "BA",
    "name": "Boeing",
@@ -5353,12 +5394,12 @@ window.DASHBOARD_DATA = {
    "price": 156.34,
    "prevClose": 150.52,
    "changePct": 3.87,
-   "volume": 7846121,
-   "dayHigh": 156.835,
-   "dayLow": 151.705,
+   "volume": 11606811,
+   "dayHigh": 156.84,
+   "dayLow": 151.66,
    "fiftyTwoWeekHigh": 254.35,
    "fiftyTwoWeekLow": 147.97,
-   "marketTime": 1797627601,
+   "marketTime": 1797627602,
    "news": [
     {
      "title": "Boeing to Cut More Than 800 Jobs in Washington. Its Shares Are Tumbling Further. - Yahoo Finance",
@@ -5418,28 +5459,29 @@ window.DASHBOARD_DATA = {
     346.78,
     345.91,
     347.9,
-    348.75
+    348.78,
+    348.62
    ],
    "ext": {
     "label": "after-hours",
     "price": 348.62,
-    "changePct": -0.04
+    "changePct": 0.0
    },
-   "relVol": 0.6,
+   "relVol": 0.8,
    "avgVolume": 904707,
    "symbol": "HEI",
    "name": "HEICO",
    "vertical": "Engines & Suppliers",
    "description": "FAA-approved replacement parts and niche defense/space electronics; serial acquirer in aerospace aftermarket.",
-   "price": 348.75,
+   "price": 348.62,
    "prevClose": 336.55,
-   "changePct": 3.63,
-   "volume": 499848,
+   "changePct": 3.59,
+   "volume": 760642,
    "dayHigh": 349.635,
-   "dayLow": 343.145,
+   "dayLow": 343.0,
    "fiftyTwoWeekHigh": 376.86,
    "fiftyTwoWeekLow": 256.11,
-   "marketTime": 1797627599,
+   "marketTime": 1797627603,
    "news": [
     {
      "title": "What Did Heico\u2019s Quarter Change For Its Stock? - Trefis",
@@ -5499,28 +5541,29 @@ window.DASHBOARD_DATA = {
     493.05,
     491.8,
     493.45,
-    492.88
+    493.2,
+    492.89
    ],
    "ext": {
     "label": "after-hours",
     "price": 492.89,
     "changePct": 0.0
    },
-   "relVol": 0.9,
+   "relVol": 2.2,
    "avgVolume": 239772,
    "symbol": "CW",
    "name": "Curtiss-Wright",
    "vertical": "Engines & Suppliers",
    "description": "Flow control for naval nuclear propulsion, embedded defense computing, and actuation systems.",
-   "price": 492.88,
+   "price": 492.89,
    "prevClose": 477.32,
    "changePct": 3.26,
-   "volume": 225512,
+   "volume": 535672,
    "dayHigh": 494.58,
-   "dayLow": 485.625,
+   "dayLow": 483.68,
    "fiftyTwoWeekHigh": 808.16,
    "fiftyTwoWeekLow": 432.7,
-   "marketTime": 1797627599,
+   "marketTime": 1797627603,
    "news": [
     {
      "title": "Is Curtiss-Wright Stock Ready To Rebound? - Yahoo Finance",
@@ -5583,8 +5626,12 @@ window.DASHBOARD_DATA = {
     848.0,
     847.52
    ],
-   "ext": null,
-   "relVol": 1.0,
+   "ext": {
+    "label": "after-hours",
+    "price": 847.52,
+    "changePct": 0.0
+   },
+   "relVol": 1.1,
    "avgVolume": 97418,
    "symbol": "ESLT",
    "name": "Elbit Systems",
@@ -5593,7 +5640,7 @@ window.DASHBOARD_DATA = {
    "price": 847.52,
    "prevClose": 820.81,
    "changePct": 3.25,
-   "volume": 98142,
+   "volume": 102715,
    "dayHigh": 848.5,
    "dayLow": 804.99,
    "fiftyTwoWeekHigh": 1016.06,
@@ -5658,28 +5705,29 @@ window.DASHBOARD_DATA = {
     558.77,
     559.8,
     559.67,
-    561.03
+    560.99,
+    560.67
    ],
    "ext": {
     "label": "after-hours",
     "price": 560.67,
-    "changePct": -0.06
+    "changePct": 0.0
    },
-   "relVol": 0.6,
+   "relVol": 1.6,
    "avgVolume": 795864,
    "symbol": "NOC",
    "name": "Northrop Grumman",
    "vertical": "Prime Contractors",
    "description": "Prime behind the B-21 stealth bomber, Sentinel ICBM, military space systems, and advanced sensors.",
-   "price": 561.03,
+   "price": 560.67,
    "prevClose": 544.36,
-   "changePct": 3.06,
-   "volume": 516280,
-   "dayHigh": 562.26,
-   "dayLow": 546.975,
+   "changePct": 3.0,
+   "volume": 1300434,
+   "dayHigh": 562.3,
+   "dayLow": 546.09,
    "fiftyTwoWeekHigh": 774.0,
    "fiftyTwoWeekLow": 470.06,
-   "marketTime": 1797627593,
+   "marketTime": 1797627603,
    "news": [
     {
      "title": "Northrop Grumman Corporation (NOC) Stock Forecasts - Yahoo Finance",
