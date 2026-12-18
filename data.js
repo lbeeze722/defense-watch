@@ -1,5 +1,5 @@
 window.DASHBOARD_DATA = {
- "generatedAt": "2026-12-18T21:16:08.393954+00:00",
+ "generatedAt": "2026-12-18T21:21:40.404351+00:00",
  "threshold": 3.0,
  "verticalOrder": [
   "Prime Contractors",
@@ -249,8 +249,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 2.46,
-    "changePct": -1.99
+    "price": 2.5,
+    "changePct": -0.5
    },
    "relVol": 2.0,
    "avgVolume": 5987302,
@@ -331,8 +331,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 10.78,
-    "changePct": -0.37
+    "price": 10.69,
+    "changePct": -1.2
    },
    "relVol": 1.8,
    "avgVolume": 7324491,
@@ -413,8 +413,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 4.7,
-    "changePct": 0.36
+    "price": 4.69,
+    "changePct": 0.22
    },
    "relVol": 1.7,
    "avgVolume": 32538141,
@@ -495,8 +495,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 11.56,
-    "changePct": -0.09
+    "price": 11.62,
+    "changePct": 0.43
    },
    "relVol": 1.7,
    "avgVolume": 1720546,
@@ -507,7 +507,7 @@ window.DASHBOARD_DATA = {
    "price": 11.57,
    "prevClose": 9.65,
    "changePct": 19.9,
-   "volume": 2854041,
+   "volume": 2887180,
    "dayHigh": 11.66,
    "dayLow": 10.4,
    "fiftyTwoWeekHigh": 34.926,
@@ -577,8 +577,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 6.6,
-    "changePct": -0.9
+    "price": 6.56,
+    "changePct": -1.5
    },
    "relVol": 1.7,
    "avgVolume": 10842749,
@@ -589,7 +589,7 @@ window.DASHBOARD_DATA = {
    "price": 6.66,
    "prevClose": 5.59,
    "changePct": 19.14,
-   "volume": 18075497,
+   "volume": 18761557,
    "dayHigh": 6.66,
    "dayLow": 5.93,
    "fiftyTwoWeekHigh": 26.64,
@@ -659,10 +659,10 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 2.96,
-    "changePct": -0.34
+    "price": 2.97,
+    "changePct": 0.0
    },
-   "relVol": 1.4,
+   "relVol": 1.5,
    "avgVolume": 24099150,
    "symbol": "ACHR",
    "name": "Archer Aviation",
@@ -671,7 +671,7 @@ window.DASHBOARD_DATA = {
    "price": 2.97,
    "prevClose": 2.62,
    "changePct": 13.36,
-   "volume": 34282955,
+   "volume": 35313603,
    "dayHigh": 2.98,
    "dayLow": 2.695,
    "fiftyTwoWeekHigh": 9.29,
@@ -741,8 +741,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 3.77,
-    "changePct": -0.26
+    "price": 3.76,
+    "changePct": -0.5
    },
    "relVol": 2.0,
    "avgVolume": 19815593,
@@ -753,9 +753,9 @@ window.DASHBOARD_DATA = {
    "price": 3.78,
    "prevClose": 3.35,
    "changePct": 12.84,
-   "volume": 39322454,
+   "volume": 40363718,
    "dayHigh": 3.795,
-   "dayLow": 3.29,
+   "dayLow": 3.3,
    "fiftyTwoWeekHigh": 16.585,
    "fiftyTwoWeekLow": 3.2,
    "marketTime": 1797627603,
@@ -905,8 +905,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 204.62,
-    "changePct": 0.18
+    "price": 204.64,
+    "changePct": 0.19
    },
    "relVol": 3.2,
    "avgVolume": 12886870,
@@ -990,7 +990,7 @@ window.DASHBOARD_DATA = {
     "price": 1.41,
     "changePct": 4.42
    },
-   "relVol": 3.9,
+   "relVol": 4.0,
    "avgVolume": 712696,
    "symbol": "KULR",
    "name": "KULR Technology",
@@ -999,9 +999,9 @@ window.DASHBOARD_DATA = {
    "price": 1.35,
    "prevClose": 1.21,
    "changePct": 11.57,
-   "volume": 2793833,
+   "volume": 2843999,
    "dayHigh": 1.44,
-   "dayLow": 1.3,
+   "dayLow": 1.31,
    "fiftyTwoWeekHigh": 5.43,
    "fiftyTwoWeekLow": 1.14,
    "marketTime": 1797627600,
@@ -1069,8 +1069,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 59.65,
-    "changePct": -0.47
+    "price": 59.75,
+    "changePct": -0.3
    },
    "relVol": 1.1,
    "avgVolume": 22619713,
@@ -1233,8 +1233,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 33.56,
-    "changePct": 0.21
+    "price": 33.25,
+    "changePct": -0.72
    },
    "relVol": 2.5,
    "avgVolume": 2726417,
@@ -1318,7 +1318,7 @@ window.DASHBOARD_DATA = {
     "price": 76.35,
     "changePct": 0.0
    },
-   "relVol": 4.6,
+   "relVol": 5.1,
    "avgVolume": 296141,
    "symbol": "VVX",
    "name": "V2X",
@@ -1327,7 +1327,7 @@ window.DASHBOARD_DATA = {
    "price": 76.35,
    "prevClose": 71.93,
    "changePct": 6.14,
-   "volume": 1350526,
+   "volume": 1509691,
    "dayHigh": 76.96,
    "dayLow": 70.86,
    "fiftyTwoWeekHigh": 93.98,
@@ -1400,7 +1400,7 @@ window.DASHBOARD_DATA = {
     "price": 337.12,
     "changePct": -0.68
    },
-   "relVol": 1.2,
+   "relVol": 1.5,
    "avgVolume": 4820697,
    "symbol": "GE",
    "name": "GE Aerospace",
@@ -1409,8 +1409,8 @@ window.DASHBOARD_DATA = {
    "price": 339.44,
    "prevClose": 320.2,
    "changePct": 6.01,
-   "volume": 6024018,
-   "dayHigh": 339.89,
+   "volume": 7393214,
+   "dayHigh": 339.74,
    "dayLow": 330.995,
    "fiftyTwoWeekHigh": 388.84,
    "fiftyTwoWeekLow": 268.91,
@@ -1564,7 +1564,7 @@ window.DASHBOARD_DATA = {
     "price": 135.0,
     "changePct": -0.74
    },
-   "relVol": 2.7,
+   "relVol": 2.9,
    "avgVolume": 836789,
    "symbol": "BWXT",
    "name": "BWX Technologies",
@@ -1573,7 +1573,7 @@ window.DASHBOARD_DATA = {
    "price": 136.01,
    "prevClose": 128.6,
    "changePct": 5.76,
-   "volume": 2271363,
+   "volume": 2434245,
    "dayHigh": 136.355,
    "dayLow": 131.695,
    "fiftyTwoWeekHigh": 241.82,
@@ -1646,7 +1646,7 @@ window.DASHBOARD_DATA = {
     "price": 308.5,
     "changePct": 0.0
    },
-   "relVol": 3.0,
+   "relVol": 3.3,
    "avgVolume": 249635,
    "symbol": "HII",
    "name": "Huntington Ingalls",
@@ -1655,9 +1655,9 @@ window.DASHBOARD_DATA = {
    "price": 308.5,
    "prevClose": 293.11,
    "changePct": 5.25,
-   "volume": 755508,
+   "volume": 825608,
    "dayHigh": 309.525,
-   "dayLow": 295.24,
+   "dayLow": 295.71,
    "fiftyTwoWeekHigh": 460.0,
    "fiftyTwoWeekLow": 255.36,
    "marketTime": 1797627603,
@@ -1810,7 +1810,7 @@ window.DASHBOARD_DATA = {
     "price": 720.67,
     "changePct": 0.0
    },
-   "relVol": 1.6,
+   "relVol": 1.9,
    "avgVolume": 210157,
    "symbol": "CACI",
    "name": "CACI Intl",
@@ -1819,9 +1819,9 @@ window.DASHBOARD_DATA = {
    "price": 720.67,
    "prevClose": 690.33,
    "changePct": 4.39,
-   "volume": 339308,
+   "volume": 406315,
    "dayHigh": 724.18,
-   "dayLow": 697.21,
+   "dayLow": 703.12,
    "fiftyTwoWeekHigh": 741.53,
    "fiftyTwoWeekLow": 434.7,
    "marketTime": 1797627603,
@@ -1863,8 +1863,12 @@ window.DASHBOARD_DATA = {
     107.07,
     107.1
    ],
-   "ext": null,
-   "relVol": 3.0,
+   "ext": {
+    "label": "after-hours",
+    "price": 107.1,
+    "changePct": 0.0
+   },
+   "relVol": 3.5,
    "avgVolume": 1663546,
    "symbol": "BAH",
    "name": "Booz Allen",
@@ -1873,8 +1877,8 @@ window.DASHBOARD_DATA = {
    "price": 107.1,
    "prevClose": 102.67,
    "changePct": 4.31,
-   "volume": 5001920,
-   "dayHigh": 108.28,
+   "volume": 5752168,
+   "dayHigh": 108.27,
    "dayLow": 102.21,
    "fiftyTwoWeekHigh": 112.59,
    "fiftyTwoWeekLow": 59.5,
@@ -1938,28 +1942,29 @@ window.DASHBOARD_DATA = {
     139.68,
     138.87,
     139.1,
+    139.02,
     139.03
    ],
    "ext": {
     "label": "after-hours",
     "price": 139.03,
-    "changePct": 0.01
+    "changePct": 0.0
    },
-   "relVol": 1.2,
+   "relVol": 5.0,
    "avgVolume": 761822,
    "symbol": "LDOS",
    "name": "Leidos",
    "vertical": "Gov Services & IT",
    "description": "Largest federal IT/services contractor \u2014 defense digital modernization, hypersonics support, health and intel missions.",
-   "price": 139.02,
+   "price": 139.03,
    "prevClose": 133.41,
    "changePct": 4.21,
-   "volume": 934019,
+   "volume": 3840814,
    "dayHigh": 140.18,
    "dayLow": 134.75,
    "fiftyTwoWeekHigh": 205.0,
    "fiftyTwoWeekLow": 98.86,
-   "marketTime": 1797627599,
+   "marketTime": 1797627691,
    "news": [
     {
      "title": "Leidos Holdings (LDOS) Supports Missile Tests, Is The Stock Still Cheap? - Yahoo Finance",
@@ -2109,7 +2114,7 @@ window.DASHBOARD_DATA = {
     "price": 601.16,
     "changePct": 0.0
    },
-   "relVol": 2.9,
+   "relVol": 3.1,
    "avgVolume": 730306,
    "symbol": "LMT",
    "name": "Lockheed Martin",
@@ -2118,9 +2123,9 @@ window.DASHBOARD_DATA = {
    "price": 601.16,
    "prevClose": 578.3,
    "changePct": 3.95,
-   "volume": 2092891,
+   "volume": 2247688,
    "dayHigh": 601.56,
-   "dayLow": 583.55,
+   "dayLow": 585.06,
    "fiftyTwoWeekHigh": 692.0,
    "fiftyTwoWeekLow": 464.88,
    "marketTime": 1797627602,
@@ -2188,10 +2193,10 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 156.0,
-    "changePct": -0.22
+    "price": 156.2,
+    "changePct": -0.09
    },
-   "relVol": 1.1,
+   "relVol": 1.2,
    "avgVolume": 10973381,
    "symbol": "BA",
    "name": "Boeing",
@@ -2200,9 +2205,9 @@ window.DASHBOARD_DATA = {
    "price": 156.34,
    "prevClose": 150.52,
    "changePct": 3.87,
-   "volume": 11606811,
-   "dayHigh": 156.84,
-   "dayLow": 151.66,
+   "volume": 13688681,
+   "dayHigh": 156.835,
+   "dayLow": 151.705,
    "fiftyTwoWeekHigh": 254.35,
    "fiftyTwoWeekLow": 147.97,
    "marketTime": 1797627602,
@@ -2273,7 +2278,7 @@ window.DASHBOARD_DATA = {
     "price": 348.62,
     "changePct": 0.0
    },
-   "relVol": 0.8,
+   "relVol": 1.0,
    "avgVolume": 904707,
    "symbol": "HEI",
    "name": "HEICO",
@@ -2282,9 +2287,9 @@ window.DASHBOARD_DATA = {
    "price": 348.62,
    "prevClose": 336.55,
    "changePct": 3.59,
-   "volume": 760642,
+   "volume": 861887,
    "dayHigh": 349.635,
-   "dayLow": 343.0,
+   "dayLow": 343.145,
    "fiftyTwoWeekHigh": 376.86,
    "fiftyTwoWeekLow": 256.11,
    "marketTime": 1797627603,
@@ -2355,7 +2360,7 @@ window.DASHBOARD_DATA = {
     "price": 492.89,
     "changePct": 0.0
    },
-   "relVol": 2.2,
+   "relVol": 2.5,
    "avgVolume": 239772,
    "symbol": "CW",
    "name": "Curtiss-Wright",
@@ -2364,9 +2369,9 @@ window.DASHBOARD_DATA = {
    "price": 492.89,
    "prevClose": 477.32,
    "changePct": 3.26,
-   "volume": 535672,
+   "volume": 592531,
    "dayHigh": 494.58,
-   "dayLow": 483.68,
+   "dayLow": 485.625,
    "fiftyTwoWeekHigh": 808.16,
    "fiftyTwoWeekLow": 432.7,
    "marketTime": 1797627603,
@@ -2519,7 +2524,7 @@ window.DASHBOARD_DATA = {
     "price": 560.67,
     "changePct": 0.0
    },
-   "relVol": 1.6,
+   "relVol": 1.8,
    "avgVolume": 795864,
    "symbol": "NOC",
    "name": "Northrop Grumman",
@@ -2528,9 +2533,9 @@ window.DASHBOARD_DATA = {
    "price": 560.67,
    "prevClose": 544.36,
    "changePct": 3.0,
-   "volume": 1300434,
-   "dayHigh": 562.3,
-   "dayLow": 546.09,
+   "volume": 1468601,
+   "dayHigh": 562.26,
+   "dayLow": 546.975,
    "fiftyTwoWeekHigh": 774.0,
    "fiftyTwoWeekLow": 470.06,
    "marketTime": 1797627603,
@@ -2596,8 +2601,12 @@ window.DASHBOARD_DATA = {
     264.08,
     264.01
    ],
-   "ext": null,
-   "relVol": 1.5,
+   "ext": {
+    "label": "after-hours",
+    "price": 264.01,
+    "changePct": 0.0
+   },
+   "relVol": 1.8,
    "avgVolume": 909464,
    "symbol": "LHX",
    "name": "L3Harris",
@@ -2606,9 +2615,9 @@ window.DASHBOARD_DATA = {
    "price": 264.01,
    "prevClose": 256.42,
    "changePct": 2.96,
-   "volume": 1398247,
+   "volume": 1651725,
    "dayHigh": 264.675,
-   "dayLow": 258.0,
+   "dayLow": 258.39,
    "fiftyTwoWeekHigh": 379.23,
    "fiftyTwoWeekLow": 232.34,
    "marketTime": 1797627603,
@@ -2679,7 +2688,7 @@ window.DASHBOARD_DATA = {
     "price": 78.66,
     "changePct": 0.0
    },
-   "relVol": 1.5,
+   "relVol": 1.7,
    "avgVolume": 1542646,
    "symbol": "TXT",
    "name": "Textron",
@@ -2688,7 +2697,7 @@ window.DASHBOARD_DATA = {
    "price": 78.66,
    "prevClose": 76.49,
    "changePct": 2.84,
-   "volume": 2308176,
+   "volume": 2626007,
    "dayHigh": 79.225,
    "dayLow": 77.79,
    "fiftyTwoWeekHigh": 101.57,
@@ -2831,7 +2840,7 @@ window.DASHBOARD_DATA = {
     "price": 1268.5,
     "changePct": 0.0
    },
-   "relVol": 2.0,
+   "relVol": 2.2,
    "avgVolume": 287225,
    "symbol": "TDG",
    "name": "TransDigm",
@@ -2840,7 +2849,7 @@ window.DASHBOARD_DATA = {
    "price": 1268.5,
    "prevClose": 1236.03,
    "changePct": 2.63,
-   "volume": 588204,
+   "volume": 643731,
    "dayHigh": 1272.64,
    "dayLow": 1251.185,
    "fiftyTwoWeekHigh": 1463.03,
@@ -2904,10 +2913,10 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 201.0,
-    "changePct": -0.35
+    "price": 199.98,
+    "changePct": -0.85
    },
-   "relVol": 1.9,
+   "relVol": 2.1,
    "avgVolume": 3317847,
    "symbol": "RTX",
    "name": "RTX Corp",
@@ -2916,7 +2925,7 @@ window.DASHBOARD_DATA = {
    "price": 201.7,
    "prevClose": 196.61,
    "changePct": 2.59,
-   "volume": 6192320,
+   "volume": 6960787,
    "dayHigh": 202.735,
    "dayLow": 197.21,
    "fiftyTwoWeekHigh": 226.88,
@@ -2983,7 +2992,7 @@ window.DASHBOARD_DATA = {
     "price": 133.51,
     "changePct": 0.0
    },
-   "relVol": 2.0,
+   "relVol": 2.4,
    "avgVolume": 449336,
    "symbol": "OSK",
    "name": "Oshkosh",
@@ -2992,9 +3001,9 @@ window.DASHBOARD_DATA = {
    "price": 133.51,
    "prevClose": 130.16,
    "changePct": 2.57,
-   "volume": 899817,
-   "dayHigh": 135.09,
-   "dayLow": 131.65,
+   "volume": 1064683,
+   "dayHigh": 134.985,
+   "dayLow": 131.985,
    "fiftyTwoWeekHigh": 180.49,
    "fiftyTwoWeekLow": 116.77,
    "marketTime": 1797627603,
@@ -3141,7 +3150,7 @@ window.DASHBOARD_DATA = {
     "price": 367.42,
     "changePct": 0.0
    },
-   "relVol": 2.1,
+   "relVol": 2.9,
    "avgVolume": 924438,
    "symbol": "GD",
    "name": "General Dynamics",
@@ -3150,9 +3159,9 @@ window.DASHBOARD_DATA = {
    "price": 367.42,
    "prevClose": 358.98,
    "changePct": 2.35,
-   "volume": 1907227,
+   "volume": 2675015,
    "dayHigh": 367.88,
-   "dayLow": 359.43,
+   "dayLow": 359.5,
    "fiftyTwoWeekHigh": 400.0,
    "fiftyTwoWeekLow": 306.77,
    "marketTime": 1797627603,
@@ -3209,6 +3218,7 @@ window.DASHBOARD_DATA = {
     242.04,
     241.26,
     240.09,
+    240.47,
     240.38
    ],
    "ext": {
@@ -3216,7 +3226,7 @@ window.DASHBOARD_DATA = {
     "price": 240.38,
     "changePct": 0.0
    },
-   "relVol": 2.5,
+   "relVol": 2.0,
    "avgVolume": 1904772,
    "symbol": "HWM",
    "name": "Howmet Aerospace",
@@ -3225,12 +3235,12 @@ window.DASHBOARD_DATA = {
    "price": 240.38,
    "prevClose": 234.94,
    "changePct": 2.32,
-   "volume": 4766442,
+   "volume": 3827879,
    "dayHigh": 243.94,
-   "dayLow": 239.18,
+   "dayLow": 239.15,
    "fiftyTwoWeekHigh": 310.0,
    "fiftyTwoWeekLow": 183.52,
-   "marketTime": 1797627599,
+   "marketTime": 1797627885,
    "news": [
     {
      "title": "Howmet Aerospace Inc. (HWM) Stock Forecasts - Yahoo Finance",
@@ -3292,7 +3302,7 @@ window.DASHBOARD_DATA = {
     "price": 57.45,
     "changePct": 0.0
    },
-   "relVol": 2.8,
+   "relVol": 3.0,
    "avgVolume": 562170,
    "symbol": "PSN",
    "name": "Parsons",
@@ -3301,8 +3311,8 @@ window.DASHBOARD_DATA = {
    "price": 57.45,
    "prevClose": 56.64,
    "changePct": 1.43,
-   "volume": 1598566,
-   "dayHigh": 58.43,
+   "volume": 1707608,
+   "dayHigh": 58.42,
    "dayLow": 55.92,
    "fiftyTwoWeekHigh": 74.63,
    "fiftyTwoWeekLow": 36.26,
@@ -3368,7 +3378,7 @@ window.DASHBOARD_DATA = {
     "price": 35.78,
     "changePct": 0.0
    },
-   "relVol": 2.4,
+   "relVol": 2.7,
    "avgVolume": 1307461,
    "symbol": "KBR",
    "name": "KBR",
@@ -3377,7 +3387,7 @@ window.DASHBOARD_DATA = {
    "price": 35.78,
    "prevClose": 35.3,
    "changePct": 1.36,
-   "volume": 3120445,
+   "volume": 3510515,
    "dayHigh": 35.885,
    "dayLow": 34.84,
    "fiftyTwoWeekHigh": 45.37,
@@ -3443,8 +3453,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 2.46,
-    "changePct": -1.99
+    "price": 2.5,
+    "changePct": -0.5
    },
    "relVol": 2.0,
    "avgVolume": 5987302,
@@ -3525,8 +3535,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 10.78,
-    "changePct": -0.37
+    "price": 10.69,
+    "changePct": -1.2
    },
    "relVol": 1.8,
    "avgVolume": 7324491,
@@ -3607,8 +3617,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 4.7,
-    "changePct": 0.36
+    "price": 4.69,
+    "changePct": 0.22
    },
    "relVol": 1.7,
    "avgVolume": 32538141,
@@ -3689,8 +3699,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 11.56,
-    "changePct": -0.09
+    "price": 11.62,
+    "changePct": 0.43
    },
    "relVol": 1.7,
    "avgVolume": 1720546,
@@ -3701,7 +3711,7 @@ window.DASHBOARD_DATA = {
    "price": 11.57,
    "prevClose": 9.65,
    "changePct": 19.9,
-   "volume": 2854041,
+   "volume": 2887180,
    "dayHigh": 11.66,
    "dayLow": 10.4,
    "fiftyTwoWeekHigh": 34.926,
@@ -3771,8 +3781,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 6.6,
-    "changePct": -0.9
+    "price": 6.56,
+    "changePct": -1.5
    },
    "relVol": 1.7,
    "avgVolume": 10842749,
@@ -3783,7 +3793,7 @@ window.DASHBOARD_DATA = {
    "price": 6.66,
    "prevClose": 5.59,
    "changePct": 19.14,
-   "volume": 18075497,
+   "volume": 18761557,
    "dayHigh": 6.66,
    "dayLow": 5.93,
    "fiftyTwoWeekHigh": 26.64,
@@ -3853,10 +3863,10 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 2.96,
-    "changePct": -0.34
+    "price": 2.97,
+    "changePct": 0.0
    },
-   "relVol": 1.4,
+   "relVol": 1.5,
    "avgVolume": 24099150,
    "symbol": "ACHR",
    "name": "Archer Aviation",
@@ -3865,7 +3875,7 @@ window.DASHBOARD_DATA = {
    "price": 2.97,
    "prevClose": 2.62,
    "changePct": 13.36,
-   "volume": 34282955,
+   "volume": 35313603,
    "dayHigh": 2.98,
    "dayLow": 2.695,
    "fiftyTwoWeekHigh": 9.29,
@@ -3935,8 +3945,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 3.77,
-    "changePct": -0.26
+    "price": 3.76,
+    "changePct": -0.5
    },
    "relVol": 2.0,
    "avgVolume": 19815593,
@@ -3947,9 +3957,9 @@ window.DASHBOARD_DATA = {
    "price": 3.78,
    "prevClose": 3.35,
    "changePct": 12.84,
-   "volume": 39322454,
+   "volume": 40363718,
    "dayHigh": 3.795,
-   "dayLow": 3.29,
+   "dayLow": 3.3,
    "fiftyTwoWeekHigh": 16.585,
    "fiftyTwoWeekLow": 3.2,
    "marketTime": 1797627603,
@@ -4099,8 +4109,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 204.62,
-    "changePct": 0.18
+    "price": 204.64,
+    "changePct": 0.19
    },
    "relVol": 3.2,
    "avgVolume": 12886870,
@@ -4184,7 +4194,7 @@ window.DASHBOARD_DATA = {
     "price": 1.41,
     "changePct": 4.42
    },
-   "relVol": 3.9,
+   "relVol": 4.0,
    "avgVolume": 712696,
    "symbol": "KULR",
    "name": "KULR Technology",
@@ -4193,9 +4203,9 @@ window.DASHBOARD_DATA = {
    "price": 1.35,
    "prevClose": 1.21,
    "changePct": 11.57,
-   "volume": 2793833,
+   "volume": 2843999,
    "dayHigh": 1.44,
-   "dayLow": 1.3,
+   "dayLow": 1.31,
    "fiftyTwoWeekHigh": 5.43,
    "fiftyTwoWeekLow": 1.14,
    "marketTime": 1797627600,
@@ -4263,8 +4273,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 59.65,
-    "changePct": -0.47
+    "price": 59.75,
+    "changePct": -0.3
    },
    "relVol": 1.1,
    "avgVolume": 22619713,
@@ -4427,8 +4437,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 33.56,
-    "changePct": 0.21
+    "price": 33.25,
+    "changePct": -0.72
    },
    "relVol": 2.5,
    "avgVolume": 2726417,
@@ -4512,7 +4522,7 @@ window.DASHBOARD_DATA = {
     "price": 76.35,
     "changePct": 0.0
    },
-   "relVol": 4.6,
+   "relVol": 5.1,
    "avgVolume": 296141,
    "symbol": "VVX",
    "name": "V2X",
@@ -4521,7 +4531,7 @@ window.DASHBOARD_DATA = {
    "price": 76.35,
    "prevClose": 71.93,
    "changePct": 6.14,
-   "volume": 1350526,
+   "volume": 1509691,
    "dayHigh": 76.96,
    "dayLow": 70.86,
    "fiftyTwoWeekHigh": 93.98,
@@ -4594,7 +4604,7 @@ window.DASHBOARD_DATA = {
     "price": 337.12,
     "changePct": -0.68
    },
-   "relVol": 1.2,
+   "relVol": 1.5,
    "avgVolume": 4820697,
    "symbol": "GE",
    "name": "GE Aerospace",
@@ -4603,8 +4613,8 @@ window.DASHBOARD_DATA = {
    "price": 339.44,
    "prevClose": 320.2,
    "changePct": 6.01,
-   "volume": 6024018,
-   "dayHigh": 339.89,
+   "volume": 7393214,
+   "dayHigh": 339.74,
    "dayLow": 330.995,
    "fiftyTwoWeekHigh": 388.84,
    "fiftyTwoWeekLow": 268.91,
@@ -4758,7 +4768,7 @@ window.DASHBOARD_DATA = {
     "price": 135.0,
     "changePct": -0.74
    },
-   "relVol": 2.7,
+   "relVol": 2.9,
    "avgVolume": 836789,
    "symbol": "BWXT",
    "name": "BWX Technologies",
@@ -4767,7 +4777,7 @@ window.DASHBOARD_DATA = {
    "price": 136.01,
    "prevClose": 128.6,
    "changePct": 5.76,
-   "volume": 2271363,
+   "volume": 2434245,
    "dayHigh": 136.355,
    "dayLow": 131.695,
    "fiftyTwoWeekHigh": 241.82,
@@ -4840,7 +4850,7 @@ window.DASHBOARD_DATA = {
     "price": 308.5,
     "changePct": 0.0
    },
-   "relVol": 3.0,
+   "relVol": 3.3,
    "avgVolume": 249635,
    "symbol": "HII",
    "name": "Huntington Ingalls",
@@ -4849,9 +4859,9 @@ window.DASHBOARD_DATA = {
    "price": 308.5,
    "prevClose": 293.11,
    "changePct": 5.25,
-   "volume": 755508,
+   "volume": 825608,
    "dayHigh": 309.525,
-   "dayLow": 295.24,
+   "dayLow": 295.71,
    "fiftyTwoWeekHigh": 460.0,
    "fiftyTwoWeekLow": 255.36,
    "marketTime": 1797627603,
@@ -5004,7 +5014,7 @@ window.DASHBOARD_DATA = {
     "price": 720.67,
     "changePct": 0.0
    },
-   "relVol": 1.6,
+   "relVol": 1.9,
    "avgVolume": 210157,
    "symbol": "CACI",
    "name": "CACI Intl",
@@ -5013,9 +5023,9 @@ window.DASHBOARD_DATA = {
    "price": 720.67,
    "prevClose": 690.33,
    "changePct": 4.39,
-   "volume": 339308,
+   "volume": 406315,
    "dayHigh": 724.18,
-   "dayLow": 697.21,
+   "dayLow": 703.12,
    "fiftyTwoWeekHigh": 741.53,
    "fiftyTwoWeekLow": 434.7,
    "marketTime": 1797627603,
@@ -5057,8 +5067,12 @@ window.DASHBOARD_DATA = {
     107.07,
     107.1
    ],
-   "ext": null,
-   "relVol": 3.0,
+   "ext": {
+    "label": "after-hours",
+    "price": 107.1,
+    "changePct": 0.0
+   },
+   "relVol": 3.5,
    "avgVolume": 1663546,
    "symbol": "BAH",
    "name": "Booz Allen",
@@ -5067,8 +5081,8 @@ window.DASHBOARD_DATA = {
    "price": 107.1,
    "prevClose": 102.67,
    "changePct": 4.31,
-   "volume": 5001920,
-   "dayHigh": 108.28,
+   "volume": 5752168,
+   "dayHigh": 108.27,
    "dayLow": 102.21,
    "fiftyTwoWeekHigh": 112.59,
    "fiftyTwoWeekLow": 59.5,
@@ -5132,28 +5146,29 @@ window.DASHBOARD_DATA = {
     139.68,
     138.87,
     139.1,
+    139.02,
     139.03
    ],
    "ext": {
     "label": "after-hours",
     "price": 139.03,
-    "changePct": 0.01
+    "changePct": 0.0
    },
-   "relVol": 1.2,
+   "relVol": 5.0,
    "avgVolume": 761822,
    "symbol": "LDOS",
    "name": "Leidos",
    "vertical": "Gov Services & IT",
    "description": "Largest federal IT/services contractor \u2014 defense digital modernization, hypersonics support, health and intel missions.",
-   "price": 139.02,
+   "price": 139.03,
    "prevClose": 133.41,
    "changePct": 4.21,
-   "volume": 934019,
+   "volume": 3840814,
    "dayHigh": 140.18,
    "dayLow": 134.75,
    "fiftyTwoWeekHigh": 205.0,
    "fiftyTwoWeekLow": 98.86,
-   "marketTime": 1797627599,
+   "marketTime": 1797627691,
    "news": [
     {
      "title": "Leidos Holdings (LDOS) Supports Missile Tests, Is The Stock Still Cheap? - Yahoo Finance",
@@ -5303,7 +5318,7 @@ window.DASHBOARD_DATA = {
     "price": 601.16,
     "changePct": 0.0
    },
-   "relVol": 2.9,
+   "relVol": 3.1,
    "avgVolume": 730306,
    "symbol": "LMT",
    "name": "Lockheed Martin",
@@ -5312,9 +5327,9 @@ window.DASHBOARD_DATA = {
    "price": 601.16,
    "prevClose": 578.3,
    "changePct": 3.95,
-   "volume": 2092891,
+   "volume": 2247688,
    "dayHigh": 601.56,
-   "dayLow": 583.55,
+   "dayLow": 585.06,
    "fiftyTwoWeekHigh": 692.0,
    "fiftyTwoWeekLow": 464.88,
    "marketTime": 1797627602,
@@ -5382,10 +5397,10 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 156.0,
-    "changePct": -0.22
+    "price": 156.2,
+    "changePct": -0.09
    },
-   "relVol": 1.1,
+   "relVol": 1.2,
    "avgVolume": 10973381,
    "symbol": "BA",
    "name": "Boeing",
@@ -5394,9 +5409,9 @@ window.DASHBOARD_DATA = {
    "price": 156.34,
    "prevClose": 150.52,
    "changePct": 3.87,
-   "volume": 11606811,
-   "dayHigh": 156.84,
-   "dayLow": 151.66,
+   "volume": 13688681,
+   "dayHigh": 156.835,
+   "dayLow": 151.705,
    "fiftyTwoWeekHigh": 254.35,
    "fiftyTwoWeekLow": 147.97,
    "marketTime": 1797627602,
@@ -5467,7 +5482,7 @@ window.DASHBOARD_DATA = {
     "price": 348.62,
     "changePct": 0.0
    },
-   "relVol": 0.8,
+   "relVol": 1.0,
    "avgVolume": 904707,
    "symbol": "HEI",
    "name": "HEICO",
@@ -5476,9 +5491,9 @@ window.DASHBOARD_DATA = {
    "price": 348.62,
    "prevClose": 336.55,
    "changePct": 3.59,
-   "volume": 760642,
+   "volume": 861887,
    "dayHigh": 349.635,
-   "dayLow": 343.0,
+   "dayLow": 343.145,
    "fiftyTwoWeekHigh": 376.86,
    "fiftyTwoWeekLow": 256.11,
    "marketTime": 1797627603,
@@ -5549,7 +5564,7 @@ window.DASHBOARD_DATA = {
     "price": 492.89,
     "changePct": 0.0
    },
-   "relVol": 2.2,
+   "relVol": 2.5,
    "avgVolume": 239772,
    "symbol": "CW",
    "name": "Curtiss-Wright",
@@ -5558,9 +5573,9 @@ window.DASHBOARD_DATA = {
    "price": 492.89,
    "prevClose": 477.32,
    "changePct": 3.26,
-   "volume": 535672,
+   "volume": 592531,
    "dayHigh": 494.58,
-   "dayLow": 483.68,
+   "dayLow": 485.625,
    "fiftyTwoWeekHigh": 808.16,
    "fiftyTwoWeekLow": 432.7,
    "marketTime": 1797627603,
@@ -5713,7 +5728,7 @@ window.DASHBOARD_DATA = {
     "price": 560.67,
     "changePct": 0.0
    },
-   "relVol": 1.6,
+   "relVol": 1.8,
    "avgVolume": 795864,
    "symbol": "NOC",
    "name": "Northrop Grumman",
@@ -5722,9 +5737,9 @@ window.DASHBOARD_DATA = {
    "price": 560.67,
    "prevClose": 544.36,
    "changePct": 3.0,
-   "volume": 1300434,
-   "dayHigh": 562.3,
-   "dayLow": 546.09,
+   "volume": 1468601,
+   "dayHigh": 562.26,
+   "dayLow": 546.975,
    "fiftyTwoWeekHigh": 774.0,
    "fiftyTwoWeekLow": 470.06,
    "marketTime": 1797627603,
