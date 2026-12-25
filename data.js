@@ -1,5 +1,5 @@
 window.DASHBOARD_DATA = {
- "generatedAt": "2026-12-25T20:30:15.480624+00:00",
+ "generatedAt": "2026-12-25T20:35:55.778663+00:00",
  "threshold": 3.0,
  "verticalOrder": [
   "Prime Contractors",
@@ -190,8 +190,8 @@ window.DASHBOARD_DATA = {
   {
    "date": "2026-12-25",
    "advancers": 26,
-   "decliners": 12,
-   "avgChangePct": 0.98,
+   "decliners": 14,
+   "avgChangePct": 0.81,
    "topMovers": [
     {
      "symbol": "ONDS",
@@ -250,7 +250,7 @@ window.DASHBOARD_DATA = {
     "price": 5.15,
     "changePct": -0.39
    },
-   "relVol": 1.1,
+   "relVol": 1.0,
    "avgVolume": 42572570,
    "symbol": "ONDS",
    "name": "Ondas Holdings",
@@ -490,7 +490,7 @@ window.DASHBOARD_DATA = {
     "price": 360.72,
     "changePct": 0.17
    },
-   "relVol": 0.9,
+   "relVol": 0.8,
    "avgVolume": 2225758,
    "symbol": "GE",
    "name": "GE Aerospace",
@@ -570,7 +570,7 @@ window.DASHBOARD_DATA = {
     "price": 2.97,
     "changePct": -0.67
    },
-   "relVol": 0.6,
+   "relVol": 0.5,
    "avgVolume": 20131466,
    "symbol": "ACHR",
    "name": "Archer Aviation",
@@ -650,7 +650,7 @@ window.DASHBOARD_DATA = {
     "price": 2.43,
     "changePct": -0.41
    },
-   "relVol": 0.8,
+   "relVol": 0.7,
    "avgVolume": 7482038,
    "symbol": "RCAT",
    "name": "Red Cat Holdings",
@@ -665,6 +665,55 @@ window.DASHBOARD_DATA = {
    "fiftyTwoWeekHigh": 18.78,
    "fiftyTwoWeekLow": 1.56,
    "marketTime": 1798135200,
+   "news": []
+  },
+  {
+   "spark": [
+    87.5,
+    88.26,
+    88.23,
+    88.84,
+    87.34,
+    90.86,
+    90.93,
+    91.01,
+    92.83,
+    92.89,
+    90.53,
+    90.0,
+    90.62,
+    90.05,
+    89.72,
+    89.08,
+    88.06,
+    88.73,
+    88.3,
+    87.71,
+    86.98,
+    87.4,
+    87.18,
+    87.12
+   ],
+   "ext": {
+    "label": "after-hours",
+    "price": 87.12,
+    "changePct": 0.0
+   },
+   "relVol": 0.4,
+   "avgVolume": 353453,
+   "symbol": "MRCY",
+   "name": "Mercury Systems",
+   "vertical": "Defense Tech & Software",
+   "description": "Secure processing subsystems \u2014 radar, EW, and avionics computing boards embedded in major weapons programs.",
+   "price": 87.12,
+   "prevClose": 89.75,
+   "changePct": -2.93,
+   "volume": 137201,
+   "dayHigh": 88.24,
+   "dayLow": 86.02,
+   "fiftyTwoWeekHigh": 128.45,
+   "fiftyTwoWeekLow": 64.37,
+   "marketTime": 1798135201,
    "news": []
   },
   {
@@ -699,7 +748,7 @@ window.DASHBOARD_DATA = {
     "price": 135.1,
     "changePct": -0.21
    },
-   "relVol": 0.5,
+   "relVol": 0.4,
    "avgVolume": 977937,
    "symbol": "AVAV",
    "name": "AeroVironment",
@@ -829,7 +878,7 @@ window.DASHBOARD_DATA = {
     "price": 141.05,
     "changePct": 0.0
    },
-   "relVol": 0.5,
+   "relVol": 0.4,
    "avgVolume": 822772,
    "symbol": "BWXT",
    "name": "BWX Technologies",
@@ -903,7 +952,7 @@ window.DASHBOARD_DATA = {
     "price": 140.71,
     "changePct": 0.0
    },
-   "relVol": 0.8,
+   "relVol": 0.7,
    "avgVolume": 285101,
    "symbol": "OSK",
    "name": "Oshkosh",
@@ -977,7 +1026,7 @@ window.DASHBOARD_DATA = {
     "price": 33.45,
     "changePct": -0.45
    },
-   "relVol": 0.9,
+   "relVol": 0.8,
    "avgVolume": 2522462,
    "symbol": "KTOS",
    "name": "Kratos Defense",
@@ -1199,7 +1248,7 @@ window.DASHBOARD_DATA = {
     "price": 211.38,
     "changePct": 0.0
    },
-   "relVol": 0.7,
+   "relVol": 0.6,
    "avgVolume": 2859281,
    "symbol": "RTX",
    "name": "RTX Corp",
@@ -1248,7 +1297,7 @@ window.DASHBOARD_DATA = {
     "price": 441.0,
     "changePct": 0.11
    },
-   "relVol": 0.9,
+   "relVol": 0.8,
    "avgVolume": 1078879,
    "symbol": "AXON",
    "name": "Axon Enterprise",
@@ -1292,6 +1341,55 @@ window.DASHBOARD_DATA = {
   },
   {
    "spark": [
+    74.66,
+    75.42,
+    75.5,
+    76.16,
+    76.31,
+    78.67,
+    77.5,
+    78.16,
+    78.02,
+    77.93,
+    77.97,
+    77.46,
+    77.34,
+    77.75,
+    77.96,
+    77.71,
+    77.89,
+    77.06,
+    76.82,
+    76.43,
+    76.05,
+    76.56,
+    76.54,
+    76.41
+   ],
+   "ext": {
+    "label": "after-hours",
+    "price": 76.41,
+    "changePct": 0.0
+   },
+   "relVol": 0.5,
+   "avgVolume": 179372,
+   "symbol": "VVX",
+   "name": "V2X",
+   "vertical": "Gov Services & IT",
+   "description": "Global military base operations, logistics, and aircraft maintenance across combatant commands.",
+   "price": 76.41,
+   "prevClose": 77.95,
+   "changePct": -1.98,
+   "volume": 77109,
+   "dayHigh": 76.71,
+   "dayLow": 75.64,
+   "fiftyTwoWeekHigh": 93.98,
+   "fiftyTwoWeekLow": 54.09,
+   "marketTime": 1798135202,
+   "news": []
+  },
+  {
+   "spark": [
     74.28,
     73.92,
     73.92,
@@ -1322,7 +1420,7 @@ window.DASHBOARD_DATA = {
     "price": 73.47,
     "changePct": -1.99
    },
-   "relVol": 0.6,
+   "relVol": 0.5,
    "avgVolume": 184313,
    "symbol": "ATRO",
    "name": "Astronics",
@@ -1396,7 +1494,7 @@ window.DASHBOARD_DATA = {
     "price": 147.86,
     "changePct": 0.0
    },
-   "relVol": 0.6,
+   "relVol": 0.5,
    "avgVolume": 269111,
    "symbol": "SAIC",
    "name": "SAIC",
@@ -1470,7 +1568,7 @@ window.DASHBOARD_DATA = {
     "price": 56.25,
     "changePct": 0.55
    },
-   "relVol": 1.2,
+   "relVol": 1.1,
    "avgVolume": 556893,
    "symbol": "PSN",
    "name": "Parsons",
@@ -1544,7 +1642,7 @@ window.DASHBOARD_DATA = {
     "price": 1296.44,
     "changePct": -0.14
    },
-   "relVol": 0.9,
+   "relVol": 0.8,
    "avgVolume": 175713,
    "symbol": "TDG",
    "name": "TransDigm",
@@ -1692,7 +1790,7 @@ window.DASHBOARD_DATA = {
     "price": 82.41,
     "changePct": 0.0
    },
-   "relVol": 1.0,
+   "relVol": 0.9,
    "avgVolume": 878840,
    "symbol": "TXT",
    "name": "Textron",
@@ -1766,7 +1864,7 @@ window.DASHBOARD_DATA = {
     "price": 833.98,
     "changePct": -0.0
    },
-   "relVol": 0.9,
+   "relVol": 0.8,
    "avgVolume": 84459,
    "symbol": "ESLT",
    "name": "Elbit Systems",
@@ -1840,7 +1938,7 @@ window.DASHBOARD_DATA = {
     "price": 322.18,
     "changePct": -0.0
    },
-   "relVol": 1.0,
+   "relVol": 0.8,
    "avgVolume": 222978,
    "symbol": "HII",
    "name": "Huntington Ingalls",
@@ -1883,14 +1981,39 @@ window.DASHBOARD_DATA = {
    ]
   },
   {
-   "spark": [],
+   "spark": [
+    205.09,
+    204.65,
+    203.9,
+    203.72,
+    204.29,
+    205.99,
+    207.85,
+    208.61,
+    208.83,
+    207.01,
+    204.55,
+    203.73,
+    205.62,
+    204.6,
+    205.75,
+    206.91,
+    207.31,
+    207.61,
+    207.63,
+    207.82,
+    208.03,
+    207.9,
+    208.14,
+    207.38
+   ],
    "ext": {
     "label": "after-hours",
     "price": 207.41,
     "changePct": -0.36
    },
-   "relVol": null,
-   "avgVolume": null,
+   "relVol": 0.6,
+   "avgVolume": 14496516,
    "symbol": "PLTR",
    "name": "Palantir",
    "vertical": "Defense Tech & Software",
@@ -1963,7 +2086,7 @@ window.DASHBOARD_DATA = {
     "price": 510.21,
     "changePct": 0.0
    },
-   "relVol": 1.2,
+   "relVol": 1.1,
    "avgVolume": 183405,
    "symbol": "CW",
    "name": "Curtiss-Wright",
@@ -2032,7 +2155,11 @@ window.DASHBOARD_DATA = {
     10.08,
     10.03
    ],
-   "ext": null,
+   "ext": {
+    "label": "after-hours",
+    "price": 10.03,
+    "changePct": -0.5
+   },
    "relVol": 0.6,
    "avgVolume": 7207118,
    "symbol": "LUNR",
@@ -2107,7 +2234,7 @@ window.DASHBOARD_DATA = {
     "price": 12.19,
     "changePct": -0.16
    },
-   "relVol": 1.0,
+   "relVol": 0.9,
    "avgVolume": 1786017,
    "symbol": "UMAC",
    "name": "Unusual Machines",
@@ -2181,7 +2308,7 @@ window.DASHBOARD_DATA = {
     "price": 6.29,
     "changePct": -0.47
    },
-   "relVol": 0.7,
+   "relVol": 0.6,
    "avgVolume": 10277178,
    "symbol": "RDW",
    "name": "Redwire",
@@ -2230,7 +2357,7 @@ window.DASHBOARD_DATA = {
     "price": 583.5,
     "changePct": 0.22
    },
-   "relVol": 0.6,
+   "relVol": 0.5,
    "avgVolume": 372444,
    "symbol": "NOC",
    "name": "Northrop Grumman",
@@ -2304,7 +2431,7 @@ window.DASHBOARD_DATA = {
     "price": 3.6,
     "changePct": 0.0
    },
-   "relVol": 0.6,
+   "relVol": 0.5,
    "avgVolume": 19431801,
    "symbol": "JOBY",
    "name": "Joby Aviation",
@@ -2378,7 +2505,7 @@ window.DASHBOARD_DATA = {
     "price": 382.0,
     "changePct": 0.18
    },
-   "relVol": 1.0,
+   "relVol": 0.9,
    "avgVolume": 496197,
    "symbol": "GD",
    "name": "General Dynamics",
@@ -2421,14 +2548,39 @@ window.DASHBOARD_DATA = {
    ]
   },
   {
-   "spark": [],
+   "spark": [
+    155.44,
+    156.15,
+    156.0,
+    156.39,
+    156.34,
+    159.85,
+    160.45,
+    160.01,
+    160.64,
+    161.16,
+    160.8,
+    160.43,
+    161.6,
+    161.17,
+    161.03,
+    161.02,
+    161.39,
+    161.57,
+    161.04,
+    161.19,
+    161.62,
+    161.86,
+    161.86,
+    161.88
+   ],
    "ext": {
     "label": "after-hours",
     "price": 161.98,
     "changePct": -0.15
    },
-   "relVol": null,
-   "avgVolume": null,
+   "relVol": 0.6,
+   "avgVolume": 5259707,
    "symbol": "BA",
    "name": "Boeing",
    "vertical": "Prime Contractors",
@@ -2501,7 +2653,7 @@ window.DASHBOARD_DATA = {
     "price": 348.55,
     "changePct": 0.12
    },
-   "relVol": 0.6,
+   "relVol": 0.5,
    "avgVolume": 281088,
    "symbol": "HEI",
    "name": "HEICO",
@@ -2575,7 +2727,7 @@ window.DASHBOARD_DATA = {
     "price": 107.17,
     "changePct": 0.0
    },
-   "relVol": 1.0,
+   "relVol": 0.9,
    "avgVolume": 1223204,
    "symbol": "BAH",
    "name": "Booz Allen",
@@ -2649,7 +2801,7 @@ window.DASHBOARD_DATA = {
     "price": 37.75,
     "changePct": 0.0
    },
-   "relVol": 0.8,
+   "relVol": 0.7,
    "avgVolume": 611913,
    "symbol": "DRS",
    "name": "Leonardo DRS",
@@ -2723,7 +2875,7 @@ window.DASHBOARD_DATA = {
     "price": 56.0,
     "changePct": -0.78
    },
-   "relVol": 0.6,
+   "relVol": 0.5,
    "avgVolume": 14521166,
    "symbol": "RKLB",
    "name": "Rocket Lab",
@@ -2797,7 +2949,7 @@ window.DASHBOARD_DATA = {
     "price": 274.75,
     "changePct": 0.0
    },
-   "relVol": 1.0,
+   "relVol": 0.8,
    "avgVolume": 727705,
    "symbol": "LHX",
    "name": "L3Harris",
@@ -2871,7 +3023,7 @@ window.DASHBOARD_DATA = {
     "price": 139.63,
     "changePct": 0.0
    },
-   "relVol": 1.4,
+   "relVol": 1.3,
    "avgVolume": 505676,
    "symbol": "LDOS",
    "name": "Leidos",
@@ -2947,7 +3099,7 @@ window.DASHBOARD_DATA = {
     "price": 5.15,
     "changePct": -0.39
    },
-   "relVol": 1.1,
+   "relVol": 1.0,
    "avgVolume": 42572570,
    "symbol": "ONDS",
    "name": "Ondas Holdings",
@@ -3187,7 +3339,7 @@ window.DASHBOARD_DATA = {
     "price": 360.72,
     "changePct": 0.17
    },
-   "relVol": 0.9,
+   "relVol": 0.8,
    "avgVolume": 2225758,
    "symbol": "GE",
    "name": "GE Aerospace",
@@ -3267,7 +3419,7 @@ window.DASHBOARD_DATA = {
     "price": 2.97,
     "changePct": -0.67
    },
-   "relVol": 0.6,
+   "relVol": 0.5,
    "avgVolume": 20131466,
    "symbol": "ACHR",
    "name": "Archer Aviation",
