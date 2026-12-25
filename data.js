@@ -1,5 +1,5 @@
 window.DASHBOARD_DATA = {
- "generatedAt": "2026-12-25T20:41:27.172902+00:00",
+ "generatedAt": "2026-12-25T20:47:14.278227+00:00",
  "threshold": 3.0,
  "verticalOrder": [
   "Prime Contractors",
@@ -371,9 +371,9 @@ window.DASHBOARD_DATA = {
      "source": "The Globe and Mail"
     },
     {
-     "title": "KULR Technology Group, Inc. Announces Court Date and Shareholder Procedures for Section 205 Action - Nasdaq",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZkVFdTRmX3BRNlpJM2gxemhTWlhDdEEwVW5EbmlSelotOXM2MTU3NUZqM2FBY01pSWkyWWg1eUU1NUIzb1UzNGQ3Rk9YWkRqSmE4MnNkbUdZOVcxMkQ3cVZOb0hrN1VEcmUxOVJfSFc4VFRIaHNwc3E3Y2x2cTBVaU1wZzJyRkJVcDg3cWtkd0lWZ0JnQXlkdUstRHNNUlpMUXlCSHlJMWVjV0MxcVgzbGtZam9JRnNz?oc=5",
-     "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT",
+     "title": "KULR Technology Group, Inc. Announces Executive Departure and Annual Meeting Voting Results - Nasdaq",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRngtMUd3NkFmUURtekNRS2RZSnJGSUw4UTU5TU1KaUtYS3F0LUxhdlRPNnRTcmw5OG1Gc3RWNk9NQV9helJBdGtUOThPRDBmMG5ldDZpSklocDhybS1MZDlwdXV3T0JrdUpKNzRIWVNaTjQ1dWdreEVYcmRfbnFQU1E5WWlvcWRqOWVrTnhFNmQ4WEdqZHZ2cjVDcm5LTlNUTmg3SzRiaEtabkM0Vl90WXppSVB4WUFWMU1CNXBR?oc=5",
+     "pubDate": "Sat, 19 Dec 2026 04:48:00 GMT",
      "source": "Nasdaq"
     }
    ]
@@ -433,10 +433,10 @@ window.DASHBOARD_DATA = {
      "source": "Seeking Alpha"
     },
     {
-     "title": "KBR, Inc. Market Cap \u2013 NYSE:KBR - TradingView",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96SU1sUW1EZVllTkIzblBJVHBNd2ZtRWc0cWM5SlR6WVdpU2FCNWpPb05ER1dYWk1wei01eWlPajMyTVZRbjdYYjhScEx3SkpUNmdlSUhGR0ZqTWNJQVRQVmxocnI4eHVaQ0tWRWtlb05xTVE2Y3c?oc=5",
-     "pubDate": "Fri, 25 Dec 2026 03:42:36 GMT",
-     "source": "TradingView"
+     "title": "Houston contractor KBR shuffles leadership, shrinks its board as spinoff of Trinzic nears - The Business Journals",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTzBoMV9ZZVNfM01VeXVFYWROR1N3STlybVRMTTRoakhBNm5EV3VEbjVsc1U2SUJTU244aEwxSzl3MUNOZExhYVZrNUZMSFVHbnJTdHdlQzBtZ1FjRTN6Q0ZxNk9nbWxiQUN0NDRRc3l3Y0pnT3F6cm9aTlJxc1lhR0JtbHdTN0N1dVMzaUNmc1VvNnYtWmRtOEV4aUk2NDQ?oc=5",
+     "pubDate": "Thu, 24 Dec 2026 13:51:00 GMT",
+     "source": "The Business Journals"
     },
     {
      "title": "KBR, Inc. (KBR) Stock Forecasts - Yahoo Finance",
@@ -445,10 +445,10 @@ window.DASHBOARD_DATA = {
      "source": "Yahoo Finance"
     },
     {
-     "title": "Houston contractor KBR shuffles leadership, shrinks its board as spinoff of Trinzic nears - The Business Journals",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTzBoMV9ZZVNfM01VeXVFYWROR1N3STlybVRMTTRoakhBNm5EV3VEbjVsc1U2SUJTU244aEwxSzl3MUNOZExhYVZrNUZMSFVHbnJTdHdlQzBtZ1FjRTN6Q0ZxNk9nbWxiQUN0NDRRc3l3Y0pnT3F6cm9aTlJxc1lhR0JtbHdTN0N1dVMzaUNmc1VvNnYtWmRtOEV4aUk2NDQ?oc=5",
-     "pubDate": "Thu, 24 Dec 2026 13:51:00 GMT",
-     "source": "The Business Journals"
+     "title": "KBR, Inc. Market Cap \u2013 NYSE:KBR - TradingView",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96SU1sUW1EZVllTkIzblBJVHBNd2ZtRWc0cWM5SlR6WVdpU2FCNWpPb05ER1dYWk1wei01eWlPajMyTVZRbjdYYjhScEx3SkpUNmdlSUhGR0ZqTWNJQVRQVmxocnI4eHVaQ0tWRWtlb05xTVE2Y3c?oc=5",
+     "pubDate": "Fri, 25 Dec 2026 03:42:36 GMT",
+     "source": "TradingView"
     },
     {
      "title": "KBR (KBR)'s True Worth: Is the Stock Significantly Undervalued? - GuruFocus",
@@ -593,28 +593,28 @@ window.DASHBOARD_DATA = {
      "source": "Yahoo Finance"
     },
     {
-     "title": "Cathie Wood Bought Archer Aviation Four Sessions in a Row. Here's What It Means for a 65-Year-Old With $100,000 in ACHR - 24/7 Wall St.",
-     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQNGZralNyR2JiTnJWdlBRQTcyQnN2RU9aZVFUMVlya0RJa1kwUFpiR2tDcmRRTDVCX1B5b2Z3OGdmdmVteTdiNzBYRWh3ZUZxM0lkSlNXa2Njb0xMYnl2eHpHLXVOQi1mbkJpRnRGTy1ubEtoOUw0RC1uVldFZUU3TjFfZFl0SUdVWEhrWG0wYk9IbGg2anVrRk9pRUlxWG5XTWFGWC1lOTlqVVZmUHota2FaV1hUcnpiSGNBQVp5QlRBUjRkay1Dekc3eEE0cGdLZGQ1ZVlLVlZaQy1pTG0ydEpLaDRUeFVoZXdMX25BYl8?oc=5",
-     "pubDate": "Fri, 25 Dec 2026 16:07:00 GMT",
-     "source": "24/7 Wall St."
-    },
-    {
      "title": "Cathie Wood Picks Flying Taxis Over Palantir as Archer Aviation Buying Spree Continues - Benzinga",
      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOckNMTld5NW13TXhMWjQ3Si10dEd5OGl5ZlNVMTd5VVo0UGN6WFhPWFUtQWExOTJwamZwMjhoWWUwMW1oZkVqQll4VC0wQk50V0hkWDhSYnM1RUlFOGxJV3QxU3dVSHpuV0ZWb0hzTC1WMHFkTjZtQkY5WHh6aU16TWs3VXhYTWNYM0g4Qi1PYWtrVWQyT05TXzF4Rkhxdm9rT1pYRDlYcXNDSS1VSVo5Z0NFQkxWQXQ4dVhnLXc4VWdHQQ?oc=5",
      "pubDate": "Wed, 23 Dec 2026 01:41:01 GMT",
      "source": "Benzinga"
     },
     {
-     "title": "Could Buying Archer Aviation Stock Under $3 Make You Rich by 2035? - Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVEVKY2V4SFd2bU5ic2VjWkdmRzJFLTR3Y3RzcDdEVDV4YUlYd21GRmo2TEZYbnZvWnQxcGlfZHFiMjFpQnMtZTgxb1BabEtZOVZGTFgzR0hpSEwtTVdOQmMyYzA5aEVMUS01R0d0bmY2X2xGOWtoekE2YzRDWmc1WFdJRWJSQ3YxWjlOTnI2b2ZsVU1KYTNDODRIWGxEMTNh?oc=5",
-     "pubDate": "Thu, 24 Dec 2026 09:35:01 GMT",
-     "source": "Yahoo Finance"
+     "title": "Cathie Wood Bought Archer Aviation Four Sessions in a Row. Here's What It Means for a 65-Year-Old With $100,000 in ACHR - 24/7 Wall St.",
+     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQNGZralNyR2JiTnJWdlBRQTcyQnN2RU9aZVFUMVlya0RJa1kwUFpiR2tDcmRRTDVCX1B5b2Z3OGdmdmVteTdiNzBYRWh3ZUZxM0lkSlNXa2Njb0xMYnl2eHpHLXVOQi1mbkJpRnRGTy1ubEtoOUw0RC1uVldFZUU3TjFfZFl0SUdVWEhrWG0wYk9IbGg2anVrRk9pRUlxWG5XTWFGWC1lOTlqVVZmUHota2FaV1hUcnpiSGNBQVp5QlRBUjRkay1Dekc3eEE0cGdLZGQ1ZVlLVlZaQy1pTG0ydEpLaDRUeFVoZXdMX25BYl8?oc=5",
+     "pubDate": "Fri, 25 Dec 2026 16:07:00 GMT",
+     "source": "24/7 Wall St."
     },
     {
      "title": "Did The Market Read Archer Aviation Stock Right? - Trefis",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQakFZMEJHMXN3Wkdoc3ducG0zNEp2ZzYyWFc0UkhfUk5wWXJ2OXdVVi1qX2VhZ1V5N1JENGR0V29BV2Job1pXeFVBRmVURnFfUURoLXI2ODFydEJ5WkZPa2lCeXF1REFYSHNpRmJuLWFzMUZxRl9pWXZ4Z3I3N05vZzFXVVMtb19aYUtpc3EzTUJyUjRndkJBVXYtSzhicnV5YVhjZGpHbThvX1ho?oc=5",
      "pubDate": "Wed, 23 Dec 2026 10:50:06 GMT",
      "source": "Trefis"
+    },
+    {
+     "title": "Could Buying Archer Aviation Stock Under $3 Make You Rich by 2035? - The Motley Fool",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaHR5YnVpVElTWGZUelhOV0lHLW1MQjE1TGpsM0hoOEp3UVB4d2UyMWNZOHRzdk9tbzI4b1pHNk8tTlFPM1lHUElwc2lQeTA0aC1HY3VzdGNUYTVRc0xNQ0F5b3FwbWt2WFlLbjZOX3U2T3hfa1hwcU1kQkZZQ3FlLU51RF9CU2ZoQUVTSjJZQVdLczdQMUhRSV9UTW5ka1k?oc=5",
+     "pubDate": "Thu, 24 Dec 2026 09:15:01 GMT",
+     "source": "The Motley Fool"
     }
    ]
   },
@@ -822,7 +822,7 @@ window.DASHBOARD_DATA = {
     "price": 705.56,
     "changePct": -0.0
    },
-   "relVol": 0.9,
+   "relVol": 0.8,
    "avgVolume": 139161,
    "symbol": "CACI",
    "name": "CACI Intl",
@@ -952,7 +952,7 @@ window.DASHBOARD_DATA = {
     "price": 140.71,
     "changePct": 0.0
    },
-   "relVol": 0.7,
+   "relVol": 0.6,
    "avgVolume": 285101,
    "symbol": "OSK",
    "name": "Oshkosh",
@@ -1026,7 +1026,7 @@ window.DASHBOARD_DATA = {
     "price": 33.45,
     "changePct": -0.45
    },
-   "relVol": 0.8,
+   "relVol": 0.7,
    "avgVolume": 2522462,
    "symbol": "KTOS",
    "name": "Kratos Defense",
@@ -1297,7 +1297,7 @@ window.DASHBOARD_DATA = {
     "price": 441.0,
     "changePct": 0.11
    },
-   "relVol": 0.8,
+   "relVol": 0.7,
    "avgVolume": 1078879,
    "symbol": "AXON",
    "name": "Axon Enterprise",
@@ -1371,7 +1371,7 @@ window.DASHBOARD_DATA = {
     "price": 76.41,
     "changePct": 0.0
    },
-   "relVol": 0.5,
+   "relVol": 0.4,
    "avgVolume": 179372,
    "symbol": "VVX",
    "name": "V2X",
@@ -1568,7 +1568,7 @@ window.DASHBOARD_DATA = {
     "price": 56.25,
     "changePct": 0.55
    },
-   "relVol": 1.1,
+   "relVol": 1.0,
    "avgVolume": 556893,
    "symbol": "PSN",
    "name": "Parsons",
@@ -1790,7 +1790,7 @@ window.DASHBOARD_DATA = {
     "price": 82.41,
     "changePct": 0.0
    },
-   "relVol": 0.9,
+   "relVol": 0.8,
    "avgVolume": 878840,
    "symbol": "TXT",
    "name": "Textron",
@@ -2012,7 +2012,7 @@ window.DASHBOARD_DATA = {
     "price": 207.41,
     "changePct": -0.36
    },
-   "relVol": 0.6,
+   "relVol": 0.5,
    "avgVolume": 14496516,
    "symbol": "PLTR",
    "name": "Palantir",
@@ -2086,7 +2086,7 @@ window.DASHBOARD_DATA = {
     "price": 510.21,
     "changePct": 0.0
    },
-   "relVol": 1.1,
+   "relVol": 1.0,
    "avgVolume": 183405,
    "symbol": "CW",
    "name": "Curtiss-Wright",
@@ -3220,9 +3220,9 @@ window.DASHBOARD_DATA = {
      "source": "The Globe and Mail"
     },
     {
-     "title": "KULR Technology Group, Inc. Announces Court Date and Shareholder Procedures for Section 205 Action - Nasdaq",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZkVFdTRmX3BRNlpJM2gxemhTWlhDdEEwVW5EbmlSelotOXM2MTU3NUZqM2FBY01pSWkyWWg1eUU1NUIzb1UzNGQ3Rk9YWkRqSmE4MnNkbUdZOVcxMkQ3cVZOb0hrN1VEcmUxOVJfSFc4VFRIaHNwc3E3Y2x2cTBVaU1wZzJyRkJVcDg3cWtkd0lWZ0JnQXlkdUstRHNNUlpMUXlCSHlJMWVjV0MxcVgzbGtZam9JRnNz?oc=5",
-     "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT",
+     "title": "KULR Technology Group, Inc. Announces Executive Departure and Annual Meeting Voting Results - Nasdaq",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRngtMUd3NkFmUURtekNRS2RZSnJGSUw4UTU5TU1KaUtYS3F0LUxhdlRPNnRTcmw5OG1Gc3RWNk9NQV9helJBdGtUOThPRDBmMG5ldDZpSklocDhybS1MZDlwdXV3T0JrdUpKNzRIWVNaTjQ1dWdreEVYcmRfbnFQU1E5WWlvcWRqOWVrTnhFNmQ4WEdqZHZ2cjVDcm5LTlNUTmg3SzRiaEtabkM0Vl90WXppSVB4WUFWMU1CNXBR?oc=5",
+     "pubDate": "Sat, 19 Dec 2026 04:48:00 GMT",
      "source": "Nasdaq"
     }
    ]
@@ -3282,10 +3282,10 @@ window.DASHBOARD_DATA = {
      "source": "Seeking Alpha"
     },
     {
-     "title": "KBR, Inc. Market Cap \u2013 NYSE:KBR - TradingView",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96SU1sUW1EZVllTkIzblBJVHBNd2ZtRWc0cWM5SlR6WVdpU2FCNWpPb05ER1dYWk1wei01eWlPajMyTVZRbjdYYjhScEx3SkpUNmdlSUhGR0ZqTWNJQVRQVmxocnI4eHVaQ0tWRWtlb05xTVE2Y3c?oc=5",
-     "pubDate": "Fri, 25 Dec 2026 03:42:36 GMT",
-     "source": "TradingView"
+     "title": "Houston contractor KBR shuffles leadership, shrinks its board as spinoff of Trinzic nears - The Business Journals",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTzBoMV9ZZVNfM01VeXVFYWROR1N3STlybVRMTTRoakhBNm5EV3VEbjVsc1U2SUJTU244aEwxSzl3MUNOZExhYVZrNUZMSFVHbnJTdHdlQzBtZ1FjRTN6Q0ZxNk9nbWxiQUN0NDRRc3l3Y0pnT3F6cm9aTlJxc1lhR0JtbHdTN0N1dVMzaUNmc1VvNnYtWmRtOEV4aUk2NDQ?oc=5",
+     "pubDate": "Thu, 24 Dec 2026 13:51:00 GMT",
+     "source": "The Business Journals"
     },
     {
      "title": "KBR, Inc. (KBR) Stock Forecasts - Yahoo Finance",
@@ -3294,10 +3294,10 @@ window.DASHBOARD_DATA = {
      "source": "Yahoo Finance"
     },
     {
-     "title": "Houston contractor KBR shuffles leadership, shrinks its board as spinoff of Trinzic nears - The Business Journals",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTzBoMV9ZZVNfM01VeXVFYWROR1N3STlybVRMTTRoakhBNm5EV3VEbjVsc1U2SUJTU244aEwxSzl3MUNOZExhYVZrNUZMSFVHbnJTdHdlQzBtZ1FjRTN6Q0ZxNk9nbWxiQUN0NDRRc3l3Y0pnT3F6cm9aTlJxc1lhR0JtbHdTN0N1dVMzaUNmc1VvNnYtWmRtOEV4aUk2NDQ?oc=5",
-     "pubDate": "Thu, 24 Dec 2026 13:51:00 GMT",
-     "source": "The Business Journals"
+     "title": "KBR, Inc. Market Cap \u2013 NYSE:KBR - TradingView",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96SU1sUW1EZVllTkIzblBJVHBNd2ZtRWc0cWM5SlR6WVdpU2FCNWpPb05ER1dYWk1wei01eWlPajMyTVZRbjdYYjhScEx3SkpUNmdlSUhGR0ZqTWNJQVRQVmxocnI4eHVaQ0tWRWtlb05xTVE2Y3c?oc=5",
+     "pubDate": "Fri, 25 Dec 2026 03:42:36 GMT",
+     "source": "TradingView"
     },
     {
      "title": "KBR (KBR)'s True Worth: Is the Stock Significantly Undervalued? - GuruFocus",
@@ -3442,28 +3442,28 @@ window.DASHBOARD_DATA = {
      "source": "Yahoo Finance"
     },
     {
-     "title": "Cathie Wood Bought Archer Aviation Four Sessions in a Row. Here's What It Means for a 65-Year-Old With $100,000 in ACHR - 24/7 Wall St.",
-     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQNGZralNyR2JiTnJWdlBRQTcyQnN2RU9aZVFUMVlya0RJa1kwUFpiR2tDcmRRTDVCX1B5b2Z3OGdmdmVteTdiNzBYRWh3ZUZxM0lkSlNXa2Njb0xMYnl2eHpHLXVOQi1mbkJpRnRGTy1ubEtoOUw0RC1uVldFZUU3TjFfZFl0SUdVWEhrWG0wYk9IbGg2anVrRk9pRUlxWG5XTWFGWC1lOTlqVVZmUHota2FaV1hUcnpiSGNBQVp5QlRBUjRkay1Dekc3eEE0cGdLZGQ1ZVlLVlZaQy1pTG0ydEpLaDRUeFVoZXdMX25BYl8?oc=5",
-     "pubDate": "Fri, 25 Dec 2026 16:07:00 GMT",
-     "source": "24/7 Wall St."
-    },
-    {
      "title": "Cathie Wood Picks Flying Taxis Over Palantir as Archer Aviation Buying Spree Continues - Benzinga",
      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOckNMTld5NW13TXhMWjQ3Si10dEd5OGl5ZlNVMTd5VVo0UGN6WFhPWFUtQWExOTJwamZwMjhoWWUwMW1oZkVqQll4VC0wQk50V0hkWDhSYnM1RUlFOGxJV3QxU3dVSHpuV0ZWb0hzTC1WMHFkTjZtQkY5WHh6aU16TWs3VXhYTWNYM0g4Qi1PYWtrVWQyT05TXzF4Rkhxdm9rT1pYRDlYcXNDSS1VSVo5Z0NFQkxWQXQ4dVhnLXc4VWdHQQ?oc=5",
      "pubDate": "Wed, 23 Dec 2026 01:41:01 GMT",
      "source": "Benzinga"
     },
     {
-     "title": "Could Buying Archer Aviation Stock Under $3 Make You Rich by 2035? - Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVEVKY2V4SFd2bU5ic2VjWkdmRzJFLTR3Y3RzcDdEVDV4YUlYd21GRmo2TEZYbnZvWnQxcGlfZHFiMjFpQnMtZTgxb1BabEtZOVZGTFgzR0hpSEwtTVdOQmMyYzA5aEVMUS01R0d0bmY2X2xGOWtoekE2YzRDWmc1WFdJRWJSQ3YxWjlOTnI2b2ZsVU1KYTNDODRIWGxEMTNh?oc=5",
-     "pubDate": "Thu, 24 Dec 2026 09:35:01 GMT",
-     "source": "Yahoo Finance"
+     "title": "Cathie Wood Bought Archer Aviation Four Sessions in a Row. Here's What It Means for a 65-Year-Old With $100,000 in ACHR - 24/7 Wall St.",
+     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQNGZralNyR2JiTnJWdlBRQTcyQnN2RU9aZVFUMVlya0RJa1kwUFpiR2tDcmRRTDVCX1B5b2Z3OGdmdmVteTdiNzBYRWh3ZUZxM0lkSlNXa2Njb0xMYnl2eHpHLXVOQi1mbkJpRnRGTy1ubEtoOUw0RC1uVldFZUU3TjFfZFl0SUdVWEhrWG0wYk9IbGg2anVrRk9pRUlxWG5XTWFGWC1lOTlqVVZmUHota2FaV1hUcnpiSGNBQVp5QlRBUjRkay1Dekc3eEE0cGdLZGQ1ZVlLVlZaQy1pTG0ydEpLaDRUeFVoZXdMX25BYl8?oc=5",
+     "pubDate": "Fri, 25 Dec 2026 16:07:00 GMT",
+     "source": "24/7 Wall St."
     },
     {
      "title": "Did The Market Read Archer Aviation Stock Right? - Trefis",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQakFZMEJHMXN3Wkdoc3ducG0zNEp2ZzYyWFc0UkhfUk5wWXJ2OXdVVi1qX2VhZ1V5N1JENGR0V29BV2Job1pXeFVBRmVURnFfUURoLXI2ODFydEJ5WkZPa2lCeXF1REFYSHNpRmJuLWFzMUZxRl9pWXZ4Z3I3N05vZzFXVVMtb19aYUtpc3EzTUJyUjRndkJBVXYtSzhicnV5YVhjZGpHbThvX1ho?oc=5",
      "pubDate": "Wed, 23 Dec 2026 10:50:06 GMT",
      "source": "Trefis"
+    },
+    {
+     "title": "Could Buying Archer Aviation Stock Under $3 Make You Rich by 2035? - The Motley Fool",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaHR5YnVpVElTWGZUelhOV0lHLW1MQjE1TGpsM0hoOEp3UVB4d2UyMWNZOHRzdk9tbzI4b1pHNk8tTlFPM1lHUElwc2lQeTA0aC1HY3VzdGNUYTVRc0xNQ0F5b3FwbWt2WFlLbjZOX3U2T3hfa1hwcU1kQkZZQ3FlLU51RF9CU2ZoQUVTSjJZQVdLczdQMUhRSV9UTW5ka1k?oc=5",
+     "pubDate": "Thu, 24 Dec 2026 09:15:01 GMT",
+     "source": "The Motley Fool"
     }
    ]
   }
@@ -3536,10 +3536,10 @@ window.DASHBOARD_DATA = {
    "source": "Th\u00f4ng t\u1ea5n x\u00e3 Vi\u1ec7t Nam (TTXVN)"
   },
   {
-   "title": "Global Security Challenges Intensify in 2026 Amidst Rising Military Spending and Geopolitical Tensions - Hamro Patro",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNT19mYUtoakdKdGZVb0trdXpzNXB5WmVCYnhpdGZ5d1FtOUduLXZmVmtYYklCWFkzc29ZUW5DVmpJdTA5ejBDZzlBWDRMVDhDQmpjWlQzVk5RS0poQzFSNkdFNGNjY3pWQXhjdy1lR0tuYndxX0lHMVBwd2tPcjNCUUlnVVVPckZBMFA5ZjByMmhSLV9oQVRTWTBZdE44R1l5NVhuNHhGZTZDTHRjODBqSTIxb2xwajlQbGUybHJjeXJfRXJYVEpONE5JVTdGQkk3RFY0eA?oc=5",
-   "pubDate": "Fri, 25 Dec 2026 03:16:27 GMT",
-   "source": "Hamro Patro"
+   "title": "US Banks Face Unprecedented Wave of AI-Powered Cyberattacks, Suspect State-Backed Hackers - UG Diplomat",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdk1qa0YtM1l6QUVXYzJ3Ym4ydUxocFhfWkF3QmViUjRva205SGtrWmE1WnR5Z24yMDBXQnNTNTRIOFRaTTJrbENnbGVWMXBSNVBsWW0zZjhCc2RVeXZvSERNZTdBWjhaWTI0ZGd1N2tQeDlhazNMUVlSSFczS2ppSFNiWU9EeWlabEVsc3JaZkU1clY4QUJTNTI2Rks0SVVJOUZhRWpvUzFaNG5pd24tbEFOeFYwdTBGMHFUVktFRQ?oc=5",
+   "pubDate": "Thu, 24 Dec 2026 20:55:37 GMT",
+   "source": "UG Diplomat"
   }
  ],
  "mna": [
@@ -3606,6 +3606,12 @@ window.DASHBOARD_DATA = {
  ],
  "sectorNews": [
   {
+   "title": "Turkish Kaan Fighter\u2019s Second Prototype Completes Maiden Flight - The Aviationist",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcjJxN3M0QXFsWm0tQ1pTTnpxb3dnTXo2U2tCUmVGTTFDbXBOVWcwZWU2T3F6Ri0xRmVFdUpwbHlQYjh0b2piNTl5a2VSZ2JRUDRTNFU2TURuQkVjaXBYUERQQUVyNWZaZC1zcWd3WV9CczZ3V2VIQXh5aXZFTW5nV004d1VwbEZjS3c?oc=5",
+   "pubDate": "Fri, 25 Dec 2026 20:34:00 GMT",
+   "source": "The Aviationist"
+  },
+  {
    "title": "Investors Heavily Search GE Aerospace (GE): Here is What You Need to Know - Yahoo! Finance Canada",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQR0xxeWFFemlsaWZscjVONG1reXpFVlVFVHlIMzBhc0ZPbjNleDlCMFFteklFcndHSk1KNHpfZmtVR2pVemlXNlRtYnltTmxQT1pmcUFwTUR6Qm94THp2cEllekhJa25DX1hUb29LNmd4Sm5VaE9LMWxaNmVhVHJEMmpXczBBWUVCTklPZUJvOA?oc=5",
    "pubDate": "Fri, 25 Dec 2026 13:00:06 GMT",
@@ -3636,12 +3642,6 @@ window.DASHBOARD_DATA = {
    "source": "Philippine News Agency"
   },
   {
-   "title": "2026 Wrapped: Funding Boom - Payload Space",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KQzNjVHlFdFZLUF9BUmVUUi1hVWRuOHNVSmYwSFRaZEE0Vk1Nc3NRSGpOdGtmTmlJeHhMTUt0ZnhHSmpYYVdNcnM4VDBEMzNFcE5lT3puNkg0SXBTc0Qtaw?oc=5",
-   "pubDate": "Fri, 25 Dec 2026 03:26:08 GMT",
-   "source": "Payload Space"
-  },
-  {
    "title": "KAAN-1 stealth fighter makes first flight near Ankara - The Defence Blog",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNF9RdlBWWmdXaFhCZU1fam9KQmt3cTl3QmJkTFRyS204UWZfQktXLUc0UDNIaWx3cmVaMFNIS2lzUnNnYWI1YUZPRDJ4NVdTcHFfSWlGZW5QLUxYbi02eVFEaEJoWS1aNW1ZM2hJXzRUZkkwZGtlbkphUW9RZUtzd01ac3ZJUdIB2gJBVV95cUxOSFdYTjZOd2FUYU1zbEl0VTA1OGJEVmlQb2RyWDNXY0Y5emJPbnhGOGxPcFRYSW1RWk52c2hncy13QURCYlJPNUtWd0ZvQ19DQ3M4ME9UX3Z5VlZLbGc5MVJ2QXNzS3ZJUHZBOE1mOEtSd1hZRllOdW1iSFBraWJ5TTdrTm1OWEhYNy0xWnpzYkhoYXdRQkdUT1pqRjVTNDdKV0VlUzZZRzJqTnNXcEVTUFpaaV9IRmpqTzNyVEtBaEJXcWFfdDEzVFVVaUlMY1gxQnRBbjBnTzdpemNkc09hY3M4MUJsUlAyMGFVYU50TFd1N05hYjJ3T0ZkMFRjWU5tNUJ4S3Z6X3lGUlRNcC0xNEtiZmZ4Mnk4R0RoRzdEcEQtQ3prR1FiVDNZcXlBYlVOa1lCUllJTnM1ajlSbTZzZFF5ekd5Tzg1TE9Uc3h4eS1wd040dUNqbXNB?oc=5",
    "pubDate": "Fri, 25 Dec 2026 07:52:47 GMT",
@@ -3654,16 +3654,16 @@ window.DASHBOARD_DATA = {
    "source": "The Defense Post"
   },
   {
+   "title": "2026 Wrapped: Funding Boom - Payload Space",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KQzNjVHlFdFZLUF9BUmVUUi1hVWRuOHNVSmYwSFRaZEE0Vk1Nc3NRSGpOdGtmTmlJeHhMTUt0ZnhHSmpYYVdNcnM4VDBEMzNFcE5lT3puNkg0SXBTc0Qtaw?oc=5",
+   "pubDate": "Fri, 25 Dec 2026 03:26:08 GMT",
+   "source": "Payload Space"
+  },
+  {
    "title": "Industry insiders think Trump will not come through on his January 1 Canada auto tariff deadline: Report | Hindustan Times - Hindustan Times",
    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPdHlVVEw3RnBFMEhHWDJuQ1pIMDdmaU5HWlc5MDBrWjBXa0VUdGd0QWhJeEZyNUFjQmRnbnV4TFR6VlZlQUJRSjUtRU1YYXV6QnU0ei1ydWFfN0xLeTU2VDMtTFc2Q3hpQWhTY0FfN1ZTSHBDamtPb0FMRW85UnBTX25PV0tDT3BVN2hLbXNTSG9xNkhkYVphdWpRUU9JT3ZkQ2M0NXl5ZWZQbkVNdGJOd1pDcnRsN01sbm1ySmlvaXN6OHAxX0lrbV9GdThWcUpmYVpVM2c0M01UVmNkVUE4Uk80TFpQcVZDZlpDTnAteW1HUXhGSHI2T05LSjByM2hCZTFiTNIBigJBVV95cUxQdG95ZDJjTnhoajg0TTJEZGVZOGdVQngyRno0UENJRjNpQmNtakVFUUZFcHNMNGhrMzdrZG1tSFBtVE5wTTBmSVFEMWlFLUFUNi1uRFFHQXpuVnI4MklXLVFrc1dTUDlWZFlvNUp5NWw2eGQwNE5OZG1RZFV0YlNoUWZ4SHo2ZkZiOVRpbThLMXMyd0t6Qm5nSHNpc3NxMFk4ak1HVElaT1NuamxCaE9FTWpTU09TMWloaHhYYURVWW5CUmJ0c01obktZZnlxN1VQT19hTGdCOVlaSm9oZHlqWllqTFdfbnVMeEt0STJkR3BLQkZpR3VRZmVIeEhteFhmMVZNTFREQ1Zadw?oc=5",
    "pubDate": "Fri, 25 Dec 2026 16:46:08 GMT",
    "source": "Hindustan Times"
-  },
-  {
-   "title": "Turkey Flight-Tests Pre-Production Prototype of the Fifth-Generation KAAN Fighter Jet - \u041c\u0456\u043b\u0456\u0442\u0430\u0440\u043d\u0438\u0439",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeW5nbkUwdXg5UGtxLVlsYm8wYmE2TWluY1BITHJqeWpFVzZhUVVHYmtCZ1d4UGxlNVRzdDlBd0dKdXM3dFBMdV95YzBUU2dlNXF6eVphR2V0T0E3WTBWdDBwUFRMVmxILTV5eW1ZUGVTTWVqQ0lYVDhKNV80WWtkLUhub0dqYkhMa0NjcWN2Vi1naEVlamZuYXhVUWdjUFV0Z2gzdmVFVl9waUxxZURSUnlmNTN4SXJj?oc=5",
-   "pubDate": "Fri, 25 Dec 2026 10:54:37 GMT",
-   "source": "\u041c\u0456\u043b\u0456\u0442\u0430\u0440\u043d\u0438\u0439"
   }
  ],
  "industrialsNews": [
