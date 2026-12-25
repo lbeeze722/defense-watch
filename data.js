@@ -1,5 +1,5 @@
 window.DASHBOARD_DATA = {
- "generatedAt": "2026-12-25T20:35:55.778663+00:00",
+ "generatedAt": "2026-12-25T20:41:27.172902+00:00",
  "threshold": 3.0,
  "verticalOrder": [
   "Prime Contractors",
@@ -330,7 +330,7 @@ window.DASHBOARD_DATA = {
     "price": 1.35,
     "changePct": -2.88
    },
-   "relVol": 1.0,
+   "relVol": 0.9,
    "avgVolume": 785924,
    "symbol": "KULR",
    "name": "KULR Technology",
@@ -410,7 +410,7 @@ window.DASHBOARD_DATA = {
     "price": 37.67,
     "changePct": 3.69
    },
-   "relVol": 0.5,
+   "relVol": 0.4,
    "avgVolume": 1977438,
    "symbol": "KBR",
    "name": "KBR",
@@ -1100,7 +1100,7 @@ window.DASHBOARD_DATA = {
     "price": 249.84,
     "changePct": 0.0
    },
-   "relVol": 0.6,
+   "relVol": 0.5,
    "avgVolume": 1165724,
    "symbol": "HWM",
    "name": "Howmet Aerospace",
@@ -3023,7 +3023,7 @@ window.DASHBOARD_DATA = {
     "price": 139.63,
     "changePct": 0.0
    },
-   "relVol": 1.3,
+   "relVol": 1.2,
    "avgVolume": 505676,
    "symbol": "LDOS",
    "name": "Leidos",
@@ -3179,7 +3179,7 @@ window.DASHBOARD_DATA = {
     "price": 1.35,
     "changePct": -2.88
    },
-   "relVol": 1.0,
+   "relVol": 0.9,
    "avgVolume": 785924,
    "symbol": "KULR",
    "name": "KULR Technology",
@@ -3259,7 +3259,7 @@ window.DASHBOARD_DATA = {
     "price": 37.67,
     "changePct": 3.69
    },
-   "relVol": 0.5,
+   "relVol": 0.4,
    "avgVolume": 1977438,
    "symbol": "KBR",
    "name": "KBR",
