@@ -1,5 +1,5 @@
 window.DASHBOARD_DATA = {
- "generatedAt": "2026-12-30T21:24:38.872626+00:00",
+ "generatedAt": "2026-12-30T21:30:18.625928+00:00",
  "threshold": 3.0,
  "verticalOrder": [
   "Prime Contractors",
@@ -248,8 +248,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 2.24,
-    "changePct": -0.38
+    "price": 2.25,
+    "changePct": -0.22
    },
    "relVol": 1.0,
    "avgVolume": 7772433,
@@ -269,7 +269,7 @@ window.DASHBOARD_DATA = {
    "news": [
     {
      "title": "Red Cat Is Down 7% Today and 72% This Year as Drone Stocks Slide After the Fed Minutes. What Will It Take to Get RCAT Stock Back to $3? - 24/7 Wall St.",
-     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQT01yUkU3YUNpcHJmMElaZm13eWpzd0NubGl0b2Jud1hpSXFkaHN3cHNUMURvYzZMNG9KeDlNUzJndS1Pc2NuNEpFQ05BRl9CX2RVY2xaNWtGZGo1SzQ5a3cwa2lIVENaUmtBSFB0NVpfY0dqaXd2SXMyZmluMVd4WG5sdTU2amJMTjE4STRWU0ZRbloyYlpIVTZBbnlEVDV1R1BDRWtERkphTlJjdUh3VmI2S1FkTG5sSW05aEtQX0lPMGFPTDdjM1d5SXJKdUVQUXdxVjdRRzhGN1M0blp0YWNiUTgyaDBBdkJieDFMWnlLRGYzSVp5bXNKbkxwVGJ0azRKZw?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNUHJuZDFBMk1FeWFFR1BhTDhmTFItR0lSbngxVHQwMXMxRVdtcm9QNnBhMldyUFRoUjZqRW03aG5VLWYxUGJNa3ZmSjlrYjU0T1F3TGEtMXd3VmJOS01pTWtjTzQtSjBxQmY5N1FiZVRmNUtzeE1OcHp3ZEdmejJibWgzdUR0TXJZc1FVemJVdWljZlRxMndDdUV5M2tMWExUSDVtSHh6R01yTEJuRmpveWJKM1JLSl9VQWg3RFlXWXVxeUU5MHItM3FiX3MyR0RhSXhxTEs1aGZOWkt6clNYbVpjMjN4LWFmSnp2RHFuMFFsbTA0QVQ2OVBmNFdvNGttNjhGV01kYzJfVEtPb1ozQ0U3dnZyT1NHR0RmVmtaOXBsTERjMS1YRWI0eWRrVl9kQTJV?oc=5",
      "pubDate": "Wed, 30 Dec 2026 19:58:00 GMT",
      "source": "24/7 Wall St."
     },
@@ -410,8 +410,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 3.31,
-    "changePct": -0.02
+    "price": 3.3,
+    "changePct": -0.24
    },
    "relVol": 1.3,
    "avgVolume": 15694916,
@@ -442,22 +442,22 @@ window.DASHBOARD_DATA = {
      "source": "The Motley Fool"
     },
     {
-     "title": "What Matters Now For Joby Aviation Stock? - Trefis",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONzVVSWhZNUFuU1JGWXROaHlJc2E3aFVyWFJXcFJEQld5N1NCRnlOT2lQQkV2dmJEcVBTYUhxcFlGOXc5TGl3UlZnQ1NjWTdWQmk5TmVPazJyWnNiajlLNXp3LW13Ym43NXh5RnEyM01ENE9ZRkhFWnBxQTBneENYUHpWUE5JYnFHMUY0UTBrX3dVN3ZqWWVVT3FEazdIODR6dXdV?oc=5",
-     "pubDate": "Wed, 23 Dec 2026 13:22:34 GMT",
-     "source": "Trefis"
-    },
-    {
      "title": "Joby Aviation Stock (JOBY): $690M of Bonds Convert at $14.19 - FourWeekMBA",
      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWUNFaGpidmlFbjQwV0UyVllKNlR4ejJ5UGs1RjR5eXItNW54MU9tM0VOYjh1SXNWYW90WVdVSzFKV1BRNWE2ZWtpaVpHaEJSWWQ0MEFaMGNMNy1GQ0xsSTlUUUNoazF4Y2lpazM3Y3Fhemlhc0JobVpKN1ZzVFFiWFJlODU1V2RYZEk5VEtBQmN3eHd0Nnk1ZzkzallMRktIQkJYdQ?oc=5",
      "pubDate": "Tue, 29 Dec 2026 14:09:48 GMT",
      "source": "FourWeekMBA"
     },
     {
-     "title": "Joby Aviation Is Down 80% From Its January High. What Will It Take to Get Back to $16? - TIKR.com",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdUgtUC1yendYamlRU1dOTU9JNXJmLXFGT2Exczd0cDhNNGhYMFUyeHg2YVVfM3JETnEtVGd0R01lSVZVQ3JaSXJybUM2b0lLWGpDeEg3c3E1WHRsaXo5aFl2ZmdiX3FSTkNQV2lFX0NaQ0JRcmJmb1B1MjI1OWtWM2ktbkoyUDIwNkdtU09hSWl4Z3JvUG5FOWh1XzM0dGxHYy1aQTZpclZRTmF3YXc?oc=5",
-     "pubDate": "Wed, 30 Dec 2026 15:33:47 GMT",
-     "source": "TIKR.com"
+     "title": "What Matters Now For Joby Aviation Stock? - Trefis",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONzVVSWhZNUFuU1JGWXROaHlJc2E3aFVyWFJXcFJEQld5N1NCRnlOT2lQQkV2dmJEcVBTYUhxcFlGOXc5TGl3UlZnQ1NjWTdWQmk5TmVPazJyWnNiajlLNXp3LW13Ym43NXh5RnEyM01ENE9ZRkhFWnBxQTBneENYUHpWUE5JYnFHMUY0UTBrX3dVN3ZqWWVVT3FEazdIODR6dXdV?oc=5",
+     "pubDate": "Wed, 23 Dec 2026 13:22:34 GMT",
+     "source": "Trefis"
+    },
+    {
+     "title": "Joby Aviation Is Down 31% in a Month as Air Taxi Stocks Slide. What Will It Take to Get JOBY Stock Back to $5? - 24/7 Wall St.",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQLTVlaXMyV09BWWd6UjUzeHlwVE5VcmFEc2RZc25JV0dRV3pRVUNpeHIzemJ0N2FycmNWODlTWXVWSGFtMXYzd1FDeGpjU2pMWHRRd29lbkkyZG9mWTRydUtGTkhWOWlfV2xHaE96a0g4QTBKTG8wSV9iQUFJMlIzMUt3S1NieUM3MGxZc2dVTWlUWHp0X2E1MG9OUWtVNUQtaFhGZUh3X0p3ak5rSF9rQnFUMnVLbThQYll6UVNsY2NBTEpaemNxd1hFVDRxZjRpRTYxSTE4ajQ2M0pSSkl5UTBHZm0?oc=5",
+     "pubDate": "Tue, 15 Dec 2026 08:00:00 GMT",
+     "source": "24/7 Wall St."
     }
    ]
   },
@@ -511,12 +511,6 @@ window.DASHBOARD_DATA = {
    "marketTime": 1798664400,
    "news": [
     {
-     "title": "Kulr Technology Group Stock Price Forecast. Should You Buy KULR? - StockInvest.us",
-     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1fZVVGX2Z2VklNNmg5dGtsX1l2ek9PZTFxOTZuR3FwRmVWYkI4WUNjTzRxWm1kQlZUdVVpUmhhQW96d3NBdDlyQQ?oc=5",
-     "pubDate": "Mon, 28 Dec 2026 08:00:00 GMT",
-     "source": "StockInvest.us"
-    },
-    {
      "title": "KULR Technology Group Inc (7FA0.MU) stock price, news, quote and history - Yahoo Finance UK",
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBFMzRNUDVoZXdYNXY0UENhTnRsaWFydE1wM05qdjVfb09VLVpZQ002TjUxOWdzcnBWdXNKX2NFR01xZUVlYjUxUnVVSDAyM21aeTgwazZuVmdyZzQzVWFsZ2FWY0U?oc=5",
      "pubDate": "Tue, 29 Dec 2026 08:52:29 GMT",
@@ -539,6 +533,12 @@ window.DASHBOARD_DATA = {
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYVMxNlh2X1VRdG16Y2ptQ2paTW95bklKSW1oR0VaQXJnRVdZVi03WlRJZXFkaXlCRUI2SERKdVh5QzA2elAzNnpFMklaSndRUEhEQ0NpeE9XZkVaOTJ5OGNfT2o5X3pCaWJTeDFpNGo5WFZqdVFhV2w4WjdKZGZIRHVlZTRacU50dTVOa1laQW1qenlSQzdrSWdVbWNSV2kzQXNKRWxpdERCT0FENzN4WA?oc=5",
      "pubDate": "Fri, 26 Jun 2026 07:00:00 GMT",
      "source": "Seeking Alpha"
+    },
+    {
+     "title": "KULR Technology Group\u2019s Q3 2026 Product Sales Rise 299% YoY - StockTitan",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMHc4TmpOWS1seEVBX1RFTlZBQ3JSZ3Jldk51RENXR0RzX2xPa3ZjV2Y0RFIzMDVMUmNsZzdIYTNFbjdwZ3FvN0hrOUs3Wmhxc250WVpOMFlEWVFHX0pZel94aUtWaXo4WFJjbWVLaWVQZDNhb2EtVTBQS1ZwbUNXOURSbV9HY3A5dlVfbGx5TlhQS1F6THM0QWdHejBqamR4MlpaRTJfbzJ0OFZFbGp0c1JnRXQ?oc=5",
+     "pubDate": "Mon, 28 Dec 2026 21:17:27 GMT",
+     "source": "StockTitan"
     }
    ]
   },
@@ -572,8 +572,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 2.73,
-    "changePct": 0.0
+    "price": 2.74,
+    "changePct": 0.54
    },
    "relVol": 1.8,
    "avgVolume": 17012786,
@@ -734,8 +734,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 9.11,
-    "changePct": -0.65
+    "price": 9.18,
+    "changePct": 0.1
    },
    "relVol": 1.4,
    "avgVolume": 5679930,
@@ -896,8 +896,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 212.67,
-    "changePct": -0.12
+    "price": 212.93,
+    "changePct": 0.0
    },
    "relVol": 1.9,
    "avgVolume": 10628406,
@@ -1778,8 +1778,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 635.1,
-    "changePct": 0.12
+    "price": 636.63,
+    "changePct": 0.37
    },
    "relVol": 2.6,
    "avgVolume": 343873,
@@ -1853,8 +1853,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 32.11,
-    "changePct": -0.61
+    "price": 32.28,
+    "changePct": -0.09
    },
    "relVol": 1.3,
    "avgVolume": 2480380,
@@ -2078,8 +2078,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 53.21,
-    "changePct": -0.46
+    "price": 53.46,
+    "changePct": 0.0
    },
    "relVol": 1.2,
    "avgVolume": 10386525,
@@ -2153,8 +2153,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 6.04,
-    "changePct": -0.49
+    "price": 6.03,
+    "changePct": -0.66
    },
    "relVol": 1.2,
    "avgVolume": 10826837,
@@ -2526,7 +2526,11 @@ window.DASHBOARD_DATA = {
     322.97,
     323.12
    ],
-   "ext": null,
+   "ext": {
+    "label": "after-hours",
+    "price": 323.12,
+    "changePct": 0.0
+   },
    "relVol": 1.6,
    "avgVolume": 176358,
    "symbol": "HII",
@@ -2599,8 +2603,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 4.87,
-    "changePct": -0.41
+    "price": 4.88,
+    "changePct": -0.2
    },
    "relVol": 0.8,
    "avgVolume": 45200975,
@@ -2824,8 +2828,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 160.35,
-    "changePct": -0.15
+    "price": 160.56,
+    "changePct": -0.02
    },
    "relVol": 1.6,
    "avgVolume": 3790748,
@@ -3276,8 +3280,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 2.24,
-    "changePct": -0.38
+    "price": 2.25,
+    "changePct": -0.22
    },
    "relVol": 1.0,
    "avgVolume": 7772433,
@@ -3297,7 +3301,7 @@ window.DASHBOARD_DATA = {
    "news": [
     {
      "title": "Red Cat Is Down 7% Today and 72% This Year as Drone Stocks Slide After the Fed Minutes. What Will It Take to Get RCAT Stock Back to $3? - 24/7 Wall St.",
-     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQT01yUkU3YUNpcHJmMElaZm13eWpzd0NubGl0b2Jud1hpSXFkaHN3cHNUMURvYzZMNG9KeDlNUzJndS1Pc2NuNEpFQ05BRl9CX2RVY2xaNWtGZGo1SzQ5a3cwa2lIVENaUmtBSFB0NVpfY0dqaXd2SXMyZmluMVd4WG5sdTU2amJMTjE4STRWU0ZRbloyYlpIVTZBbnlEVDV1R1BDRWtERkphTlJjdUh3VmI2S1FkTG5sSW05aEtQX0lPMGFPTDdjM1d5SXJKdUVQUXdxVjdRRzhGN1M0blp0YWNiUTgyaDBBdkJieDFMWnlLRGYzSVp5bXNKbkxwVGJ0azRKZw?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNUHJuZDFBMk1FeWFFR1BhTDhmTFItR0lSbngxVHQwMXMxRVdtcm9QNnBhMldyUFRoUjZqRW03aG5VLWYxUGJNa3ZmSjlrYjU0T1F3TGEtMXd3VmJOS01pTWtjTzQtSjBxQmY5N1FiZVRmNUtzeE1OcHp3ZEdmejJibWgzdUR0TXJZc1FVemJVdWljZlRxMndDdUV5M2tMWExUSDVtSHh6R01yTEJuRmpveWJKM1JLSl9VQWg3RFlXWXVxeUU5MHItM3FiX3MyR0RhSXhxTEs1aGZOWkt6clNYbVpjMjN4LWFmSnp2RHFuMFFsbTA0QVQ2OVBmNFdvNGttNjhGV01kYzJfVEtPb1ozQ0U3dnZyT1NHR0RmVmtaOXBsTERjMS1YRWI0eWRrVl9kQTJV?oc=5",
      "pubDate": "Wed, 30 Dec 2026 19:58:00 GMT",
      "source": "24/7 Wall St."
     },
@@ -3438,8 +3442,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 3.31,
-    "changePct": -0.02
+    "price": 3.3,
+    "changePct": -0.24
    },
    "relVol": 1.3,
    "avgVolume": 15694916,
@@ -3470,22 +3474,22 @@ window.DASHBOARD_DATA = {
      "source": "The Motley Fool"
     },
     {
-     "title": "What Matters Now For Joby Aviation Stock? - Trefis",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONzVVSWhZNUFuU1JGWXROaHlJc2E3aFVyWFJXcFJEQld5N1NCRnlOT2lQQkV2dmJEcVBTYUhxcFlGOXc5TGl3UlZnQ1NjWTdWQmk5TmVPazJyWnNiajlLNXp3LW13Ym43NXh5RnEyM01ENE9ZRkhFWnBxQTBneENYUHpWUE5JYnFHMUY0UTBrX3dVN3ZqWWVVT3FEazdIODR6dXdV?oc=5",
-     "pubDate": "Wed, 23 Dec 2026 13:22:34 GMT",
-     "source": "Trefis"
-    },
-    {
      "title": "Joby Aviation Stock (JOBY): $690M of Bonds Convert at $14.19 - FourWeekMBA",
      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWUNFaGpidmlFbjQwV0UyVllKNlR4ejJ5UGs1RjR5eXItNW54MU9tM0VOYjh1SXNWYW90WVdVSzFKV1BRNWE2ZWtpaVpHaEJSWWQ0MEFaMGNMNy1GQ0xsSTlUUUNoazF4Y2lpazM3Y3Fhemlhc0JobVpKN1ZzVFFiWFJlODU1V2RYZEk5VEtBQmN3eHd0Nnk1ZzkzallMRktIQkJYdQ?oc=5",
      "pubDate": "Tue, 29 Dec 2026 14:09:48 GMT",
      "source": "FourWeekMBA"
     },
     {
-     "title": "Joby Aviation Is Down 80% From Its January High. What Will It Take to Get Back to $16? - TIKR.com",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdUgtUC1yendYamlRU1dOTU9JNXJmLXFGT2Exczd0cDhNNGhYMFUyeHg2YVVfM3JETnEtVGd0R01lSVZVQ3JaSXJybUM2b0lLWGpDeEg3c3E1WHRsaXo5aFl2ZmdiX3FSTkNQV2lFX0NaQ0JRcmJmb1B1MjI1OWtWM2ktbkoyUDIwNkdtU09hSWl4Z3JvUG5FOWh1XzM0dGxHYy1aQTZpclZRTmF3YXc?oc=5",
-     "pubDate": "Wed, 30 Dec 2026 15:33:47 GMT",
-     "source": "TIKR.com"
+     "title": "What Matters Now For Joby Aviation Stock? - Trefis",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONzVVSWhZNUFuU1JGWXROaHlJc2E3aFVyWFJXcFJEQld5N1NCRnlOT2lQQkV2dmJEcVBTYUhxcFlGOXc5TGl3UlZnQ1NjWTdWQmk5TmVPazJyWnNiajlLNXp3LW13Ym43NXh5RnEyM01ENE9ZRkhFWnBxQTBneENYUHpWUE5JYnFHMUY0UTBrX3dVN3ZqWWVVT3FEazdIODR6dXdV?oc=5",
+     "pubDate": "Wed, 23 Dec 2026 13:22:34 GMT",
+     "source": "Trefis"
+    },
+    {
+     "title": "Joby Aviation Is Down 31% in a Month as Air Taxi Stocks Slide. What Will It Take to Get JOBY Stock Back to $5? - 24/7 Wall St.",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQLTVlaXMyV09BWWd6UjUzeHlwVE5VcmFEc2RZc25JV0dRV3pRVUNpeHIzemJ0N2FycmNWODlTWXVWSGFtMXYzd1FDeGpjU2pMWHRRd29lbkkyZG9mWTRydUtGTkhWOWlfV2xHaE96a0g4QTBKTG8wSV9iQUFJMlIzMUt3S1NieUM3MGxZc2dVTWlUWHp0X2E1MG9OUWtVNUQtaFhGZUh3X0p3ak5rSF9rQnFUMnVLbThQYll6UVNsY2NBTEpaemNxd1hFVDRxZjRpRTYxSTE4ajQ2M0pSSkl5UTBHZm0?oc=5",
+     "pubDate": "Tue, 15 Dec 2026 08:00:00 GMT",
+     "source": "24/7 Wall St."
     }
    ]
   },
@@ -3539,12 +3543,6 @@ window.DASHBOARD_DATA = {
    "marketTime": 1798664400,
    "news": [
     {
-     "title": "Kulr Technology Group Stock Price Forecast. Should You Buy KULR? - StockInvest.us",
-     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1fZVVGX2Z2VklNNmg5dGtsX1l2ek9PZTFxOTZuR3FwRmVWYkI4WUNjTzRxWm1kQlZUdVVpUmhhQW96d3NBdDlyQQ?oc=5",
-     "pubDate": "Mon, 28 Dec 2026 08:00:00 GMT",
-     "source": "StockInvest.us"
-    },
-    {
      "title": "KULR Technology Group Inc (7FA0.MU) stock price, news, quote and history - Yahoo Finance UK",
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBFMzRNUDVoZXdYNXY0UENhTnRsaWFydE1wM05qdjVfb09VLVpZQ002TjUxOWdzcnBWdXNKX2NFR01xZUVlYjUxUnVVSDAyM21aeTgwazZuVmdyZzQzVWFsZ2FWY0U?oc=5",
      "pubDate": "Tue, 29 Dec 2026 08:52:29 GMT",
@@ -3567,6 +3565,12 @@ window.DASHBOARD_DATA = {
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYVMxNlh2X1VRdG16Y2ptQ2paTW95bklKSW1oR0VaQXJnRVdZVi03WlRJZXFkaXlCRUI2SERKdVh5QzA2elAzNnpFMklaSndRUEhEQ0NpeE9XZkVaOTJ5OGNfT2o5X3pCaWJTeDFpNGo5WFZqdVFhV2w4WjdKZGZIRHVlZTRacU50dTVOa1laQW1qenlSQzdrSWdVbWNSV2kzQXNKRWxpdERCT0FENzN4WA?oc=5",
      "pubDate": "Fri, 26 Jun 2026 07:00:00 GMT",
      "source": "Seeking Alpha"
+    },
+    {
+     "title": "KULR Technology Group\u2019s Q3 2026 Product Sales Rise 299% YoY - StockTitan",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMHc4TmpOWS1seEVBX1RFTlZBQ3JSZ3Jldk51RENXR0RzX2xPa3ZjV2Y0RFIzMDVMUmNsZzdIYTNFbjdwZ3FvN0hrOUs3Wmhxc250WVpOMFlEWVFHX0pZel94aUtWaXo4WFJjbWVLaWVQZDNhb2EtVTBQS1ZwbUNXOURSbV9HY3A5dlVfbGx5TlhQS1F6THM0QWdHejBqamR4MlpaRTJfbzJ0OFZFbGp0c1JnRXQ?oc=5",
+     "pubDate": "Mon, 28 Dec 2026 21:17:27 GMT",
+     "source": "StockTitan"
     }
    ]
   },
@@ -3600,8 +3604,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 2.73,
-    "changePct": 0.0
+    "price": 2.74,
+    "changePct": 0.54
    },
    "relVol": 1.8,
    "avgVolume": 17012786,
@@ -3762,8 +3766,8 @@ window.DASHBOARD_DATA = {
    ],
    "ext": {
     "label": "after-hours",
-    "price": 9.11,
-    "changePct": -0.65
+    "price": 9.18,
+    "changePct": 0.1
    },
    "relVol": 1.4,
    "avgVolume": 5679930,
@@ -3921,16 +3925,16 @@ window.DASHBOARD_DATA = {
    "source": "DW.com"
   },
   {
-   "title": "Russia\u2019s Endless Conflict With the West - Asociaci\u00f3n Almendr\u00f3n",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBKTkpFR1pMVkItSDg4YkFldFJKMkhNdTN6RmRiREt1TDdER1F2clNOTTMwbmhibVc0YmRxNUZoR2FTY2J2alNYbUJKTnRtZTZaWDRtdFd4MVpKSFF5OFYwVzFDWEpqbXdocldYcmVTLWk4em5SSHhLdnJ6UVhBQQ?oc=5",
-   "pubDate": "Wed, 30 Dec 2026 12:54:15 GMT",
-   "source": "Asociaci\u00f3n Almendr\u00f3n"
-  },
-  {
    "title": "One billionaire, one satellite network: How Musk gained extraordinary leverage in Russian-Ukraine war - The Times of India",
    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNQWFhTHdLUzRzMXpDby1mVVBlVVhFakhzeFZpWVY4TVZRaXBUV1licml2dHJ3ZnFxYVowcXFqaFBEcW81SXNiZUFaWThHSjVTMnNvd2lySXNyelFFbXg1ODJ3MFQ4N0hxdEZDT25mdHRRZlRHTHgwWHhaV1Z6RFJ3UjNSYUFmbkJxS0lTcnpJS2hrX21ENHJRamxpaG9xUDVJVjN5WTRDYTVFUjZfMHc5MUZ0YVJNWlhNb2pPX1JZcXFoRTlCanVnTkNlTEhhcHdMXzdnaG0wbENsYjZNLUw4ekdzT3ZmVTI1bXAzZGJKcGdOQnpVa1hRdGNhYVNPdjDSAYQCQVVfeXFMT2xaM3NGQ1NRcE1jTExiUFNDYTVDVzZpWE41ODFESVgwajlqRjl4T1h3Z3hLd2lPNERZWFc1TGNBWkVaRFIwbVNyaTUwNVRVZzVfOGJvUURET0NvSU1LU2trbXFiWE8zSnRMVHYxRWNPY01CN1hBU29OWEZkemFhRGN4Q2lLVkszcmFPWkctQnNHUjZPMHFOSF9TMkVPcWh1SXItYWswZm11VnczX3hhNWFiclZZY0FtWE4zQnM5TlRjUFpaNHNTdzZnS3AwdVJqcF9qNWlmblozSjNvV0hLSW9OaWV6VW42NmlPU2RPaEIzR0dfZ2l0eUtGTGpVM0lLMXc0TVU?oc=5",
    "pubDate": "Wed, 30 Dec 2026 15:28:00 GMT",
    "source": "The Times of India"
+  },
+  {
+   "title": "Russia\u2019s Endless Conflict With the West - Asociaci\u00f3n Almendr\u00f3n",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBKTkpFR1pMVkItSDg4YkFldFJKMkhNdTN6RmRiREt1TDdER1F2clNOTTMwbmhibVc0YmRxNUZoR2FTY2J2alNYbUJKTnRtZTZaWDRtdFd4MVpKSFF5OFYwVzFDWEpqbXdocldYcmVTLWk4em5SSHhLdnJ6UVhBQQ?oc=5",
+   "pubDate": "Wed, 30 Dec 2026 12:54:15 GMT",
+   "source": "Asociaci\u00f3n Almendr\u00f3n"
   },
   {
    "title": "Over 100 US-based international law experts condemn Cuba strike, call US military action manifestly unlawful - The Tribune",
@@ -4063,12 +4067,6 @@ window.DASHBOARD_DATA = {
    "source": "Envanter Medya"
   },
   {
-   "title": "BGL Announces the Sale of Total Military Management to Third Harbor Partners - StreetInsider",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbG5mOEE4UjR6NXlRZy11Q0VkZ1dmSmpSMEFWTUNsVnVGVFZHZHZSRWF2V3dxMnNrbUlvYW90Ulc5REYxcFZDWGRRM2VmUzgzSjBoQkZaR2xMOFZnU0YyclU5NEpPZXgyc1A2MlNpSTZUck5RdzlkLVd2YXBsZVVENXlHd2dBeGlrZnJPTkxmT3N2VkxXamItZkJzelBCMlBpNmk0d21CSVhldmI2TE9neC1ORk5xa2RTcnlSemVQckZKRXhZMHFCMTdnaw?oc=5",
-   "pubDate": "Wed, 30 Dec 2026 21:22:01 GMT",
-   "source": "StreetInsider"
-  },
-  {
    "title": "YEAR-ENDER - T\u00fcrkiye marks historic firsts in defense, space, artificial intelligence in 2026 - Anadolu Ajans\u0131",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOLU1GNGpVSzNkNV9RNzBLS2lTNUFBSU5YZDBXaUsyZklfblphUzg2VVpUNFA4eE83VVlOUjlMRkh0R01IYWwyOWZrODNfOXlLSGdpSVhnRklZUnNGb1ZTVzNmTWMxdDJ6TlVWSkFaNXhOWFV3MlVnYlp5N3FGTmh0QnZHUUl6aTQ2NEVYSV9OWTRUOHRWTjB6bWN0SE5GWGNkcHhIWEpsY1ZEcExIMXFKbnF2UFlDc0tfTFZJRE4tbWVDQnl1UlE?oc=5",
    "pubDate": "Wed, 30 Dec 2026 16:17:43 GMT",
@@ -4091,6 +4089,12 @@ window.DASHBOARD_DATA = {
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90QU1VUVBoZUxOVzdNTzQ1SFNrQWdtck1SNTVqNGlWV3pNckNaWHVjeDhTT2NiQjFsNXB6NDdPcTdJNGdMY1BfNWQ1Vy1hNXFsRmY5Z1FHZHhtSHQ0RWZqMy1Bbk9VUVZaNjYwSw?oc=5",
    "pubDate": "Wed, 30 Dec 2026 07:36:05 GMT",
    "source": "Ynetnews"
+  },
+  {
+   "title": "The Zacks Analyst Blog Highlights Dell, BHP and The Boeing - Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVC14dl9XNmROVXltQjFXZmZ2T2E5NEE1Rm9jSW0zSVZtY2NnNHBJUXA5OUZzZHZuc25CMXR5YS1YSzlDR0tPZk1mNW4wRjFudC1QUFg4LTlNRVhaU3VzaE9BaG5lT1NJYm1ZNlFCZmx5bW4teVdyRzljeENYczRVcFQxb2o1WE56?oc=5",
+   "pubDate": "Wed, 30 Dec 2026 07:32:00 GMT",
+   "source": "Nasdaq"
   }
  ],
  "industrialsNews": [
@@ -4211,10 +4215,10 @@ window.DASHBOARD_DATA = {
    "source": "Defense and Munitions"
   },
   {
-   "title": "Contracts for Dec. 29, 2026 - U.S. Department of War (.gov)",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYnZhTXhFRzRGX1duMnhteU9jZ1FXV21GVTI2N0tXanJIeFRrcE1CdjA2ekZZaUFxMkxOb080YzdCOEdKckxvdkV5RjhXcEMyaU1Tb0lIbURoQ1NCX0k1WF8xdVM4SDhXZWZXVGNCSlByV3RCUHY4M1hVZGpmanlVM1B1NTNXVF9YVFVZSm96RQ?oc=5",
-   "pubDate": "Tue, 29 Dec 2026 22:23:17 GMT",
-   "source": "U.S. Department of War (.gov)"
+   "title": "Northrop Grumman\u2019s E-2D Advanced Hawkeye Program: 2026 Navy Contracts, Block II Upgrades & Global Demand - GovCon Wire",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc2Zzdi11VzFkTEdYeXBiVDlXdkh5SHl5STBIUEdEVHBUUEZJOTVVcVp0cHJCNldyX3BwZ2ppWTJId1VXQ2lWZ2RHYUxFM0s2WXA0UDRZZzRlUk1JazlVRzQydWd2b1BqWWNhelVFbW5ZMkUwWEhNRFlyUVEtekZNQmJ3RzNkdUwwVlpMZXlSYmI3b0FLczlkMkZ0cGl5VmpoNFZsdlo4ck5obUpmWTVVQmVaeUtMcXVtOXVJ?oc=5",
+   "pubDate": "Tue, 29 Dec 2026 08:00:00 GMT",
+   "source": "GovCon Wire"
   }
  ],
  "sdaNews": [
