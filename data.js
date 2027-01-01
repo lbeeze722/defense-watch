@@ -1,5 +1,5 @@
 window.DASHBOARD_DATA = {
- "generatedAt": "2027-01-01T20:03:50.942799+00:00",
+ "generatedAt": "2027-01-01T20:09:28.590225+00:00",
  "threshold": 3.0,
  "verticalOrder": [
   "Prime Contractors",
@@ -311,7 +311,7 @@ window.DASHBOARD_DATA = {
     "price": 185.61,
     "changePct": 0.41
    },
-   "relVol": 2.2,
+   "relVol": 2.1,
    "avgVolume": 206997,
    "symbol": "VSEC",
    "name": "VSE Corp",
@@ -554,7 +554,7 @@ window.DASHBOARD_DATA = {
     "price": 340.73,
     "changePct": -0.07
    },
-   "relVol": 2.1,
+   "relVol": 2.0,
    "avgVolume": 2013376,
    "symbol": "GE",
    "name": "GE Aerospace",
@@ -635,7 +635,7 @@ window.DASHBOARD_DATA = {
     "price": 239.44,
     "changePct": 0.0
    },
-   "relVol": 2.4,
+   "relVol": 2.3,
    "avgVolume": 725004,
    "symbol": "HWM",
    "name": "Howmet Aerospace",
@@ -716,7 +716,7 @@ window.DASHBOARD_DATA = {
     "price": 2.77,
     "changePct": 0.36
    },
-   "relVol": 1.7,
+   "relVol": 1.6,
    "avgVolume": 21067037,
    "symbol": "ACHR",
    "name": "Archer Aviation",
@@ -797,7 +797,7 @@ window.DASHBOARD_DATA = {
     "price": 51.65,
     "changePct": -0.58
    },
-   "relVol": 1.5,
+   "relVol": 1.4,
    "avgVolume": 10278066,
    "symbol": "RKLB",
    "name": "Rocket Lab",
@@ -959,7 +959,7 @@ window.DASHBOARD_DATA = {
     "price": 1263.37,
     "changePct": 0.0
    },
-   "relVol": 2.0,
+   "relVol": 1.9,
    "avgVolume": 137619,
    "symbol": "TDG",
    "name": "TransDigm",
@@ -1109,7 +1109,7 @@ window.DASHBOARD_DATA = {
     "price": 5.94,
     "changePct": -0.45
    },
-   "relVol": 1.2,
+   "relVol": 1.1,
    "avgVolume": 11258844,
    "symbol": "RDW",
    "name": "Redwire",
@@ -1184,7 +1184,7 @@ window.DASHBOARD_DATA = {
     "price": 493.68,
     "changePct": 0.0
    },
-   "relVol": 1.4,
+   "relVol": 1.3,
    "avgVolume": 149401,
    "symbol": "CW",
    "name": "Curtiss-Wright",
@@ -1259,7 +1259,7 @@ window.DASHBOARD_DATA = {
     "price": 337.59,
     "changePct": 0.0
    },
-   "relVol": 2.0,
+   "relVol": 1.9,
    "avgVolume": 160037,
    "symbol": "HEI",
    "name": "HEICO",
@@ -1559,7 +1559,7 @@ window.DASHBOARD_DATA = {
     "price": 37.17,
     "changePct": 0.0
    },
-   "relVol": 1.5,
+   "relVol": 1.4,
    "avgVolume": 540334,
    "symbol": "DRS",
    "name": "Leonardo DRS",
@@ -2216,7 +2216,7 @@ window.DASHBOARD_DATA = {
     "price": 31.51,
     "changePct": -0.91
    },
-   "relVol": 1.4,
+   "relVol": 1.3,
    "avgVolume": 2550661,
    "symbol": "KTOS",
    "name": "Kratos Defense",
@@ -3349,7 +3349,7 @@ window.DASHBOARD_DATA = {
     "price": 185.61,
     "changePct": 0.41
    },
-   "relVol": 2.2,
+   "relVol": 2.1,
    "avgVolume": 206997,
    "symbol": "VSEC",
    "name": "VSE Corp",
@@ -3592,7 +3592,7 @@ window.DASHBOARD_DATA = {
     "price": 340.73,
     "changePct": -0.07
    },
-   "relVol": 2.1,
+   "relVol": 2.0,
    "avgVolume": 2013376,
    "symbol": "GE",
    "name": "GE Aerospace",
@@ -3673,7 +3673,7 @@ window.DASHBOARD_DATA = {
     "price": 239.44,
     "changePct": 0.0
    },
-   "relVol": 2.4,
+   "relVol": 2.3,
    "avgVolume": 725004,
    "symbol": "HWM",
    "name": "Howmet Aerospace",
@@ -3754,7 +3754,7 @@ window.DASHBOARD_DATA = {
     "price": 2.77,
     "changePct": 0.36
    },
-   "relVol": 1.7,
+   "relVol": 1.6,
    "avgVolume": 21067037,
    "symbol": "ACHR",
    "name": "Archer Aviation",
@@ -3835,7 +3835,7 @@ window.DASHBOARD_DATA = {
     "price": 51.65,
     "changePct": -0.58
    },
-   "relVol": 1.5,
+   "relVol": 1.4,
    "avgVolume": 10278066,
    "symbol": "RKLB",
    "name": "Rocket Lab",
