@@ -1,5 +1,5 @@
 window.DASHBOARD_DATA = {
- "generatedAt": "2027-01-01T20:39:38.117965+00:00",
+ "generatedAt": "2027-01-01T20:47:27.791835+00:00",
  "threshold": 3.0,
  "verticalOrder": [
   "Prime Contractors",
@@ -554,7 +554,7 @@ window.DASHBOARD_DATA = {
     "price": 340.73,
     "changePct": -0.07
    },
-   "relVol": 1.9,
+   "relVol": 1.8,
    "avgVolume": 2013376,
    "symbol": "GE",
    "name": "GE Aerospace",
@@ -959,7 +959,7 @@ window.DASHBOARD_DATA = {
     "price": 1263.37,
     "changePct": 0.0
    },
-   "relVol": 1.8,
+   "relVol": 1.7,
    "avgVolume": 137619,
    "symbol": "TDG",
    "name": "TransDigm",
@@ -1259,7 +1259,7 @@ window.DASHBOARD_DATA = {
     "price": 337.59,
     "changePct": 0.0
    },
-   "relVol": 1.8,
+   "relVol": 1.7,
    "avgVolume": 160037,
    "symbol": "HEI",
    "name": "HEICO",
@@ -1334,7 +1334,7 @@ window.DASHBOARD_DATA = {
     "price": 79.66,
     "changePct": 0.0
    },
-   "relVol": 1.3,
+   "relVol": 1.2,
    "avgVolume": 870411,
    "symbol": "TXT",
    "name": "Textron",
@@ -1634,7 +1634,7 @@ window.DASHBOARD_DATA = {
     "price": 423.08,
     "changePct": 0.0
    },
-   "relVol": 1.3,
+   "relVol": 1.2,
    "avgVolume": 647164,
    "symbol": "AXON",
    "name": "Axon Enterprise",
@@ -1784,7 +1784,7 @@ window.DASHBOARD_DATA = {
     "price": 75.9,
     "changePct": 0.0
    },
-   "relVol": 1.6,
+   "relVol": 1.5,
    "avgVolume": 99111,
    "symbol": "VVX",
    "name": "V2X",
@@ -1859,7 +1859,7 @@ window.DASHBOARD_DATA = {
     "price": 109.92,
     "changePct": 0.0
    },
-   "relVol": 1.4,
+   "relVol": 1.3,
    "avgVolume": 838442,
    "symbol": "BAH",
    "name": "Booz Allen",
@@ -2009,7 +2009,7 @@ window.DASHBOARD_DATA = {
     "price": 319.66,
     "changePct": 0.0
    },
-   "relVol": 1.2,
+   "relVol": 1.1,
    "avgVolume": 185039,
    "symbol": "HII",
    "name": "Huntington Ingalls",
@@ -2084,7 +2084,7 @@ window.DASHBOARD_DATA = {
     "price": 719.45,
     "changePct": 0.0
    },
-   "relVol": 1.6,
+   "relVol": 1.5,
    "avgVolume": 151903,
    "symbol": "CACI",
    "name": "CACI Intl",
@@ -2666,7 +2666,7 @@ window.DASHBOARD_DATA = {
     "price": 54.28,
     "changePct": -1.99
    },
-   "relVol": 1.3,
+   "relVol": 1.2,
    "avgVolume": 499947,
    "symbol": "PSN",
    "name": "Parsons",
@@ -2741,7 +2741,7 @@ window.DASHBOARD_DATA = {
     "price": 628.47,
     "changePct": -0.06
    },
-   "relVol": 2.0,
+   "relVol": 1.9,
    "avgVolume": 427795,
    "symbol": "LMT",
    "name": "Lockheed Martin",
@@ -2891,7 +2891,7 @@ window.DASHBOARD_DATA = {
     "price": 839.18,
     "changePct": 0.0
    },
-   "relVol": 0.8,
+   "relVol": 0.7,
    "avgVolume": 91792,
    "symbol": "ESLT",
    "name": "Elbit Systems",
@@ -3191,7 +3191,7 @@ window.DASHBOARD_DATA = {
     "price": 86.4,
     "changePct": 0.0
    },
-   "relVol": 2.1,
+   "relVol": 2.0,
    "avgVolume": 227218,
    "symbol": "MRCY",
    "name": "Mercury Systems",
@@ -3592,7 +3592,7 @@ window.DASHBOARD_DATA = {
     "price": 340.73,
     "changePct": -0.07
    },
-   "relVol": 1.9,
+   "relVol": 1.8,
    "avgVolume": 2013376,
    "symbol": "GE",
    "name": "GE Aerospace",
