@@ -1,5 +1,5 @@
 window.DASHBOARD_DATA = {
- "generatedAt": "2026-12-31T23:38:44.903138+00:00",
+ "generatedAt": "2027-01-01T12:12:34.369449+00:00",
  "threshold": 3.0,
  "verticalOrder": [
   "Prime Contractors",
@@ -13,35 +13,6 @@ window.DASHBOARD_DATA = {
   "Gov Services & IT"
  ],
  "history": [
-  {
-   "date": "2026-12-25",
-   "advancers": 26,
-   "decliners": 14,
-   "avgChangePct": 0.81,
-   "topMovers": [
-    {
-     "symbol": "ONDS",
-     "changePct": 9.77
-    },
-    {
-     "symbol": "KULR",
-     "changePct": 6.92
-    },
-    {
-     "symbol": "KBR",
-     "changePct": -4.09
-    },
-    {
-     "symbol": "GE",
-     "changePct": 3.51
-    },
-    {
-     "symbol": "ACHR",
-     "changePct": 3.46
-    }
-   ],
-   "summary": "It's a post-SpaceX-IPO rotation, not a broad defense selloff. SpaceX debuted June 12 (priced $135, trading near $161 for a ~$1.75T cap \u2014 short of the $2T some hoped), and traders are taking profits across pure-play space names while rotating into established defense. That split is today's whole story: small space/drone names (LUNR, RDW, RCAT, KULR) are down hard, while aerospace and defense primes (GE, RTX, LHX, HWM) are bid. Geopolitics is a secondary, stabilizing factor \u2014 a US-Iran memorandum of understanding is set to be signed June 19."
-  },
   {
    "date": "2026-12-26",
    "advancers": 26,
@@ -189,6 +160,14 @@ window.DASHBOARD_DATA = {
   },
   {
    "date": "2026-12-31",
+   "advancers": 0,
+   "decliners": 0,
+   "avgChangePct": 0.0,
+   "topMovers": [],
+   "summary": "It's a post-SpaceX-IPO rotation, not a broad defense selloff. SpaceX debuted June 12 (priced $135, trading near $161 for a ~$1.75T cap \u2014 short of the $2T some hoped), and traders are taking profits across pure-play space names while rotating into established defense. That split is today's whole story: small space/drone names (LUNR, RDW, RCAT, KULR) are down hard, while aerospace and defense primes (GE, RTX, LHX, HWM) are bid. Geopolitics is a secondary, stabilizing factor \u2014 a US-Iran memorandum of understanding is set to be signed June 19."
+  },
+  {
+   "date": "2027-01-01",
    "advancers": 0,
    "decliners": 0,
    "avgChangePct": 0.0,
