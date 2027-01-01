@@ -1,5 +1,5 @@
 window.DASHBOARD_DATA = {
- "generatedAt": "2027-01-01T19:58:06.771425+00:00",
+ "generatedAt": "2027-01-01T20:03:50.942799+00:00",
  "threshold": 3.0,
  "verticalOrder": [
   "Prime Contractors",
@@ -230,7 +230,7 @@ window.DASHBOARD_DATA = {
     "price": 2.21,
     "changePct": -0.45
    },
-   "relVol": 1.3,
+   "relVol": 1.2,
    "avgVolume": 8007278,
    "symbol": "RCAT",
    "name": "Red Cat Holdings",
@@ -652,12 +652,6 @@ window.DASHBOARD_DATA = {
    "marketTime": 1798750973,
    "news": [
     {
-     "title": "Howmet Aerospace Inc. stock underperforms Thursday when compared to competitors - MarketWatch",
-     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcS0takh1WTY0WnJVRHE1d1hqeVVIUDBLUlltNWpHakFQNUdPR05HdDdzNDlPM1NISURJUnJHU25fVFdzUDVFSndUU2Y1YnNmWlFGZzJZSnFJR09uRm5UVFdYR1ZWSkZBNFpFZko3WWxiZHdRM1VmVzVWTU5zSnA1RFJpR2p3NDR2RGVLWW1SazkyQXJ2OEk3Y0NyN3BsOXZSTmJUT3dGZ19saE82LTByaVBrYjVSQVg5blZ4YUxQakdsZGllcnM0bXJfb3o4X2Qtcm5qYUhwMnoycXQ4YXJ5N1E2Z1Jxa2t5N09WTA?oc=5",
-     "pubDate": "Thu, 31 Dec 2026 21:39:00 GMT",
-     "source": "MarketWatch"
-    },
-    {
      "title": "Howmet Aerospace Inc (48Z.DU) stock price, news, quote and history - Yahoo Finance UK",
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xNTZzSHFWcTR0SWw1aG4yTXdLRGJZWmxwUFp2X2JtbEVVNDQxX2xuSVpqVEZ2TlREQWJZRjhXWFNBaHdnQVU3U3VMTV93MW1SblF4ODRzbWtlV1FqZVM5MmMwVQ?oc=5",
      "pubDate": "Wed, 30 Dec 2026 12:55:17 GMT",
@@ -680,6 +674,12 @@ window.DASHBOARD_DATA = {
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY2treTBaZHRNRFM1Nm8wdW1sckpST1NKd253bDJkZ2JUcXFwX01QOGU2YUh1TTNRVTE5RkdNSWtpeHRXblk2RExqclRKc2pnSVlydS11Z05GY2RVRVYwcnpxVU9rZVYxd2tTT1EwNm1rbjVQMzRsUERHQ1RDeGk4RnRoTG5VQk80VWc2RTQ3NnlWWk1aRkU0bHFxNXMzLWpVQ0E?oc=5",
      "pubDate": "Fri, 11 Dec 2026 08:00:00 GMT",
      "source": "Quantisnow"
+    },
+    {
+     "title": "Howmet's Capital Distribution Strategy: Can It Sustain Higher Payouts? - TradingView",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMk81QTlwaDFRbjJ2SjZWREZjR2pScmZFWkVzckMweG5Ca0lYSDQwcXhyVlVGQTE0dmd2Q1BfT09nZWViWXl1OWg1Y1BzT21CSE1SbGxWcjBFcko2R04tUlpPaXg3ZnpqTWRabmpndkYwVzZwRjJ4NHR3bmhQcjZ0VU53RlFLbzdsX0tHdUtqM2pMRG9XU3ktVktreWJ5QXZFU3pHN2UtaFAxd2NPUUtlTmNCSDltTFVMZWJ3aUt3OFg2dw?oc=5",
+     "pubDate": "Thu, 31 Dec 2026 13:51:00 GMT",
+     "source": "TradingView"
     }
    ]
   },
@@ -739,28 +739,28 @@ window.DASHBOARD_DATA = {
      "source": "Yahoo Finance"
     },
     {
-     "title": "Archer Aviation Stock Is Under $3. Is It a Bargain or a Trap? - Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRDk4SmZ2R05mUWttWFkwMlZMT3haWXRpWXdKS0pDR0JmRldBc1lUem5SVWtoRzljY3laYnJSdzlKOWdiNHI0RWEyZE5jekRMVVVLN050aVJ3LTUyeXNxbnl3bkt3R0JubkEyU0RaZTNSbjVjeWZpQTl5eHBYZ1IzeU9pSzJ2Y2JrVFZsMlk3MENEZ0R3eWMtRnZn?oc=5",
-     "pubDate": "Thu, 31 Dec 2026 14:30:02 GMT",
-     "source": "Yahoo Finance"
-    },
-    {
      "title": "Why Are Investors Still Not Selling Archer Aviation Stock? - Trefis",
      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdU9GcDdVSFd5SnBaVG82a3hQaURmQlFpYVBlYTUydzZhem1JM3RFU0lBdHR1dEJERXFENjFYSmQwRkFNY3QtY21LWGJnNXRmb09zYnAyN3NVMzdOQ0dORS0xSld4N25VUUwwQ3l1ODc2NjczdWlSNFVGQi1OZlU4X1VubTZqQ2w3RkVNRUUyVFlnNlkxYktfUGEwNmdodTVGMnZSY1Z4R0YyaldmZlRLU3VzcjhBbFJRbVE?oc=5",
      "pubDate": "Thu, 31 Dec 2026 19:40:25 GMT",
      "source": "Trefis"
     },
     {
-     "title": "Archer Aviation Is Down 62% This Year and 12% in the Past Month. Can ACHR Stock Get Back to $4 by 2028? - 24/7 Wall St.",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTUY2c0hEZ1hCNTdsRUFpSEZ6Z1A3NWZ4SXVUY2JSek5UV1NSZFU4UzVwcWJqQ1MySUZnemJpalVXYXQ2VDZIN0cxM3JHUVF5U2lQQklwaVVoblJGX2lvRUpOcktrb0pnUU9OcHZBYjYzQ3o5dnR1SUZoZXJmaXNaMnpBTXlJLXliMExCRy1wdkNZS29GdHVQS3FxNGxHclJGalRqcFpBU19hdDlzbTFkYzdmb2JIb0tuVWl5ekNzVDVHdEwyN0hNN1JhMmRfU0J0UUlDUEt5c0s1dw?oc=5",
-     "pubDate": "Tue, 29 Dec 2026 17:54:00 GMT",
-     "source": "24/7 Wall St."
+     "title": "Archer Aviation Stock Is Under $3. Is It a Bargain or a Trap? - The Motley Fool",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSUxPSjVwamJZUFQ2VkRTOXRxdW13bnFIbzNqODJSYXlvTGwxY1RrVVlpZVY2eHI0bmkwUGQ1LVhZOWtWbk9YOHljZGE2REVhd3RiM1p0VkljYm1meHYzUkZRU1NPTjJJMzR5a25GQTYtQkYxMENad0k2V3RyT25BUXBLU09vQ09TMXhfSG5DcU1KdXYyTHpVd0hTMTBzbmFTNWNR?oc=5",
+     "pubDate": "Thu, 31 Dec 2026 14:10:02 GMT",
+     "source": "The Motley Fool"
     },
     {
      "title": "Archer Aviation (ACHR) vs. Joby Aviation (JOBY): Which eVTOL Stock Has More Upside in 2027, According to Analysts? - TipRanks",
      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPNzlERFF4X1g0bnRaUUZnYmxHZWdQM3d6cHhKc2JQM0d1UXBiNGp5M19tLXhsQlptQ2plRXlBYnVPaFR3SDRJbEpjcm9BWWxheVcxQklZSWstQS10Mk03NUNWUy16blFUOFZONXFKR0JLLXlLMkNrQlV2ZWJHaHhQQnVtTmtGNWJyVDZyVVh2TzFmRjlHanliQm1WZ0JiUFdqWUJtQzNxYW5Nb1ItcnRxSWZxTkNGamZhdlE5UEoxc19QblhzYkp6OUJiUUVZR3duSmtLNkVZb25rR0cw?oc=5",
      "pubDate": "Fri, 01 Jan 2027 08:13:48 GMT",
      "source": "TipRanks"
+    },
+    {
+     "title": "ACHR Stock Alert: Wisk Aero Is Laying Off 75% of Its Staff After Archer Aviation Acquired the Air Taxi Startup - Barchart.com",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNM2oyTTMzdWVYVmZxdUZGX0RIZkV6dmh2dmUzbXJtNG42N3JaZlZrckw0bkR0cWR5ZC12U1RBZ1ZHWnNrRlBZNkNBaExCNHFvcVpYb1FiRGQ4YVVpX0xSX29JY0xhM0VKcnZjc3BOcWVJSEExd0ZYdjJ4d0xQN1QwYThtdkk3bHNwaVdnSFJJRTN5WkE1ODNkYzQ4UjRNRURrdC1XZWtWcVA3RDdPUEpvenVPX1g1eE5lVmxuYTdfbzlDOE1PR01sMGNQM3ZITzF4aXJnaEotVGlNVGFraUFlMkNNTEx5TlE?oc=5",
+     "pubDate": "Thu, 31 Dec 2026 19:07:25 GMT",
+     "source": "Barchart.com"
     }
    ]
   },
@@ -1034,7 +1034,7 @@ window.DASHBOARD_DATA = {
     "price": 1.32,
     "changePct": 0.7
    },
-   "relVol": 1.3,
+   "relVol": 1.2,
    "avgVolume": 625421,
    "symbol": "KULR",
    "name": "KULR Technology",
@@ -1409,7 +1409,7 @@ window.DASHBOARD_DATA = {
     "price": 137.29,
     "changePct": 0.0
    },
-   "relVol": 1.5,
+   "relVol": 1.4,
    "avgVolume": 298780,
    "symbol": "OSK",
    "name": "Oshkosh",
@@ -1784,7 +1784,7 @@ window.DASHBOARD_DATA = {
     "price": 75.9,
     "changePct": 0.0
    },
-   "relVol": 1.8,
+   "relVol": 1.7,
    "avgVolume": 99111,
    "symbol": "VVX",
    "name": "V2X",
@@ -2084,7 +2084,7 @@ window.DASHBOARD_DATA = {
     "price": 719.45,
     "changePct": 0.0
    },
-   "relVol": 1.8,
+   "relVol": 1.7,
    "avgVolume": 151903,
    "symbol": "CACI",
    "name": "CACI Intl",
@@ -2141,7 +2141,7 @@ window.DASHBOARD_DATA = {
     "price": 136.9,
     "changePct": -0.51
    },
-   "relVol": 2.1,
+   "relVol": 2.0,
    "avgVolume": 451580,
    "symbol": "BWXT",
    "name": "BWX Technologies",
@@ -2291,7 +2291,7 @@ window.DASHBOARD_DATA = {
     "price": 37.0,
     "changePct": -0.24
    },
-   "relVol": 1.5,
+   "relVol": 1.4,
    "avgVolume": 916803,
    "symbol": "KBR",
    "name": "KBR",
@@ -2366,7 +2366,7 @@ window.DASHBOARD_DATA = {
     "price": 209.18,
     "changePct": -0.65
    },
-   "relVol": 1.5,
+   "relVol": 1.4,
    "avgVolume": 12392868,
    "symbol": "PLTR",
    "name": "Palantir",
@@ -2516,7 +2516,7 @@ window.DASHBOARD_DATA = {
     "price": 207.39,
     "changePct": -0.13
    },
-   "relVol": 2.0,
+   "relVol": 1.9,
    "avgVolume": 1871216,
    "symbol": "RTX",
    "name": "RTX Corp",
@@ -2891,7 +2891,7 @@ window.DASHBOARD_DATA = {
     "price": 839.18,
     "changePct": 0.0
    },
-   "relVol": 0.9,
+   "relVol": 0.8,
    "avgVolume": 91792,
    "symbol": "ESLT",
    "name": "Elbit Systems",
@@ -2966,7 +2966,7 @@ window.DASHBOARD_DATA = {
     "price": 273.5,
     "changePct": 0.0
    },
-   "relVol": 2.3,
+   "relVol": 2.2,
    "avgVolume": 373404,
    "symbol": "LHX",
    "name": "L3Harris",
@@ -3041,7 +3041,7 @@ window.DASHBOARD_DATA = {
     "price": 380.81,
     "changePct": 0.0
    },
-   "relVol": 2.3,
+   "relVol": 2.2,
    "avgVolume": 442271,
    "symbol": "GD",
    "name": "General Dynamics",
@@ -3268,7 +3268,7 @@ window.DASHBOARD_DATA = {
     "price": 2.21,
     "changePct": -0.45
    },
-   "relVol": 1.3,
+   "relVol": 1.2,
    "avgVolume": 8007278,
    "symbol": "RCAT",
    "name": "Red Cat Holdings",
@@ -3690,12 +3690,6 @@ window.DASHBOARD_DATA = {
    "marketTime": 1798750973,
    "news": [
     {
-     "title": "Howmet Aerospace Inc. stock underperforms Thursday when compared to competitors - MarketWatch",
-     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcS0takh1WTY0WnJVRHE1d1hqeVVIUDBLUlltNWpHakFQNUdPR05HdDdzNDlPM1NISURJUnJHU25fVFdzUDVFSndUU2Y1YnNmWlFGZzJZSnFJR09uRm5UVFdYR1ZWSkZBNFpFZko3WWxiZHdRM1VmVzVWTU5zSnA1RFJpR2p3NDR2RGVLWW1SazkyQXJ2OEk3Y0NyN3BsOXZSTmJUT3dGZ19saE82LTByaVBrYjVSQVg5blZ4YUxQakdsZGllcnM0bXJfb3o4X2Qtcm5qYUhwMnoycXQ4YXJ5N1E2Z1Jxa2t5N09WTA?oc=5",
-     "pubDate": "Thu, 31 Dec 2026 21:39:00 GMT",
-     "source": "MarketWatch"
-    },
-    {
      "title": "Howmet Aerospace Inc (48Z.DU) stock price, news, quote and history - Yahoo Finance UK",
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xNTZzSHFWcTR0SWw1aG4yTXdLRGJZWmxwUFp2X2JtbEVVNDQxX2xuSVpqVEZ2TlREQWJZRjhXWFNBaHdnQVU3U3VMTV93MW1SblF4ODRzbWtlV1FqZVM5MmMwVQ?oc=5",
      "pubDate": "Wed, 30 Dec 2026 12:55:17 GMT",
@@ -3718,6 +3712,12 @@ window.DASHBOARD_DATA = {
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY2treTBaZHRNRFM1Nm8wdW1sckpST1NKd253bDJkZ2JUcXFwX01QOGU2YUh1TTNRVTE5RkdNSWtpeHRXblk2RExqclRKc2pnSVlydS11Z05GY2RVRVYwcnpxVU9rZVYxd2tTT1EwNm1rbjVQMzRsUERHQ1RDeGk4RnRoTG5VQk80VWc2RTQ3NnlWWk1aRkU0bHFxNXMzLWpVQ0E?oc=5",
      "pubDate": "Fri, 11 Dec 2026 08:00:00 GMT",
      "source": "Quantisnow"
+    },
+    {
+     "title": "Howmet's Capital Distribution Strategy: Can It Sustain Higher Payouts? - TradingView",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMk81QTlwaDFRbjJ2SjZWREZjR2pScmZFWkVzckMweG5Ca0lYSDQwcXhyVlVGQTE0dmd2Q1BfT09nZWViWXl1OWg1Y1BzT21CSE1SbGxWcjBFcko2R04tUlpPaXg3ZnpqTWRabmpndkYwVzZwRjJ4NHR3bmhQcjZ0VU53RlFLbzdsX0tHdUtqM2pMRG9XU3ktVktreWJ5QXZFU3pHN2UtaFAxd2NPUUtlTmNCSDltTFVMZWJ3aUt3OFg2dw?oc=5",
+     "pubDate": "Thu, 31 Dec 2026 13:51:00 GMT",
+     "source": "TradingView"
     }
    ]
   },
@@ -3777,28 +3777,28 @@ window.DASHBOARD_DATA = {
      "source": "Yahoo Finance"
     },
     {
-     "title": "Archer Aviation Stock Is Under $3. Is It a Bargain or a Trap? - Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRDk4SmZ2R05mUWttWFkwMlZMT3haWXRpWXdKS0pDR0JmRldBc1lUem5SVWtoRzljY3laYnJSdzlKOWdiNHI0RWEyZE5jekRMVVVLN050aVJ3LTUyeXNxbnl3bkt3R0JubkEyU0RaZTNSbjVjeWZpQTl5eHBYZ1IzeU9pSzJ2Y2JrVFZsMlk3MENEZ0R3eWMtRnZn?oc=5",
-     "pubDate": "Thu, 31 Dec 2026 14:30:02 GMT",
-     "source": "Yahoo Finance"
-    },
-    {
      "title": "Why Are Investors Still Not Selling Archer Aviation Stock? - Trefis",
      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdU9GcDdVSFd5SnBaVG82a3hQaURmQlFpYVBlYTUydzZhem1JM3RFU0lBdHR1dEJERXFENjFYSmQwRkFNY3QtY21LWGJnNXRmb09zYnAyN3NVMzdOQ0dORS0xSld4N25VUUwwQ3l1ODc2NjczdWlSNFVGQi1OZlU4X1VubTZqQ2w3RkVNRUUyVFlnNlkxYktfUGEwNmdodTVGMnZSY1Z4R0YyaldmZlRLU3VzcjhBbFJRbVE?oc=5",
      "pubDate": "Thu, 31 Dec 2026 19:40:25 GMT",
      "source": "Trefis"
     },
     {
-     "title": "Archer Aviation Is Down 62% This Year and 12% in the Past Month. Can ACHR Stock Get Back to $4 by 2028? - 24/7 Wall St.",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTUY2c0hEZ1hCNTdsRUFpSEZ6Z1A3NWZ4SXVUY2JSek5UV1NSZFU4UzVwcWJqQ1MySUZnemJpalVXYXQ2VDZIN0cxM3JHUVF5U2lQQklwaVVoblJGX2lvRUpOcktrb0pnUU9OcHZBYjYzQ3o5dnR1SUZoZXJmaXNaMnpBTXlJLXliMExCRy1wdkNZS29GdHVQS3FxNGxHclJGalRqcFpBU19hdDlzbTFkYzdmb2JIb0tuVWl5ekNzVDVHdEwyN0hNN1JhMmRfU0J0UUlDUEt5c0s1dw?oc=5",
-     "pubDate": "Tue, 29 Dec 2026 17:54:00 GMT",
-     "source": "24/7 Wall St."
+     "title": "Archer Aviation Stock Is Under $3. Is It a Bargain or a Trap? - The Motley Fool",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSUxPSjVwamJZUFQ2VkRTOXRxdW13bnFIbzNqODJSYXlvTGwxY1RrVVlpZVY2eHI0bmkwUGQ1LVhZOWtWbk9YOHljZGE2REVhd3RiM1p0VkljYm1meHYzUkZRU1NPTjJJMzR5a25GQTYtQkYxMENad0k2V3RyT25BUXBLU09vQ09TMXhfSG5DcU1KdXYyTHpVd0hTMTBzbmFTNWNR?oc=5",
+     "pubDate": "Thu, 31 Dec 2026 14:10:02 GMT",
+     "source": "The Motley Fool"
     },
     {
      "title": "Archer Aviation (ACHR) vs. Joby Aviation (JOBY): Which eVTOL Stock Has More Upside in 2027, According to Analysts? - TipRanks",
      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPNzlERFF4X1g0bnRaUUZnYmxHZWdQM3d6cHhKc2JQM0d1UXBiNGp5M19tLXhsQlptQ2plRXlBYnVPaFR3SDRJbEpjcm9BWWxheVcxQklZSWstQS10Mk03NUNWUy16blFUOFZONXFKR0JLLXlLMkNrQlV2ZWJHaHhQQnVtTmtGNWJyVDZyVVh2TzFmRjlHanliQm1WZ0JiUFdqWUJtQzNxYW5Nb1ItcnRxSWZxTkNGamZhdlE5UEoxc19QblhzYkp6OUJiUUVZR3duSmtLNkVZb25rR0cw?oc=5",
      "pubDate": "Fri, 01 Jan 2027 08:13:48 GMT",
      "source": "TipRanks"
+    },
+    {
+     "title": "ACHR Stock Alert: Wisk Aero Is Laying Off 75% of Its Staff After Archer Aviation Acquired the Air Taxi Startup - Barchart.com",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNM2oyTTMzdWVYVmZxdUZGX0RIZkV6dmh2dmUzbXJtNG42N3JaZlZrckw0bkR0cWR5ZC12U1RBZ1ZHWnNrRlBZNkNBaExCNHFvcVpYb1FiRGQ4YVVpX0xSX29JY0xhM0VKcnZjc3BOcWVJSEExd0ZYdjJ4d0xQN1QwYThtdkk3bHNwaVdnSFJJRTN5WkE1ODNkYzQ4UjRNRURrdC1XZWtWcVA3RDdPUEpvenVPX1g1eE5lVmxuYTdfbzlDOE1PR01sMGNQM3ZITzF4aXJnaEotVGlNVGFraUFlMkNNTEx5TlE?oc=5",
+     "pubDate": "Thu, 31 Dec 2026 19:07:25 GMT",
+     "source": "Barchart.com"
     }
    ]
   },
@@ -3973,16 +3973,16 @@ window.DASHBOARD_DATA = {
    "source": "horn review"
   },
   {
-   "title": "Trump says \u2018nothing imminent\u2019 on Iran strikes as Tehran seeks regional talks \n\nUS President Donald Trump says the United States had no immediate plans to launch new strikes against Iran.\n\nFull story: https://www.rappler.com/world/middle-east/iran-ready-war-trump-weighs-resuming-strikes/ - Facebook",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWFRyekt6S1NuSkdQZTJsLTR2NExsWWRHNFdFcDF6VG9uNzExcEdKMnNxb3YyQUFDOHBzUHZYMlVEMVpCVHlHbnQyY2dSVjJabGRMUjkzODE0MEwyZ2RHUHNQQ3dHdHJWZm0wdTRBNXVJd1BvN0RSTVl0MnNlZ0doaWpXVVZTRFU5SFJRdVdJTGJpZndjeEx2eGI2VDFaWDRweGVWYVN4OGRkaFBjNE5JRGk1eXdoNTlBUGFaZ0UzN0Uxa0FjWlRPRGpNRzBtN0pXV3ViUVhFbkRtaUVs?oc=5",
-   "pubDate": "Fri, 01 Jan 2027 15:52:44 GMT",
-   "source": "Facebook"
-  },
-  {
    "title": "What will shape global politics and conflicts in 2027? - DW.com",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcTh2ZmxRbWRvRzF6bmZubENMdk95WS0xSGJBbTJUcFJvSjRKMjJxME5rZ19iREk2Nkp2N3RvMGpBckdIeHdlZlRUZTNXRks5YmF3cG1RTEVxMEFNQ2g0MTVkZEZBVWZTOV9JaVRVMjljb3pLMXJOSkV1MWhseEVkR1JGcmZadmJBbUxfLUdpeEwxTVk5?oc=5",
    "pubDate": "Fri, 01 Jan 2027 16:06:41 GMT",
    "source": "DW.com"
+  },
+  {
+   "title": "Trump says \u2018nothing imminent\u2019 on Iran strikes as Tehran seeks regional talks \n\nUS President Donald Trump says the United States had no immediate plans to launch new strikes against Iran.\n\nFull story: https://www.rappler.com/world/middle-east/iran-ready-war-trump-weighs-resuming-strikes/ - Facebook",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWFRyekt6S1NuSkdQZTJsLTR2NExsWWRHNFdFcDF6VG9uNzExcEdKMnNxb3YyQUFDOHBzUHZYMlVEMVpCVHlHbnQyY2dSVjJabGRMUjkzODE0MEwyZ2RHUHNQQ3dHdHJWZm0wdTRBNXVJd1BvN0RSTVl0MnNlZ0doaWpXVVZTRFU5SFJRdVdJTGJpZndjeEx2eGI2VDFaWDRweGVWYVN4OGRkaFBjNE5JRGk1eXdoNTlBUGFaZ0UzN0Uxa0FjWlRPRGpNRzBtN0pXV3ViUVhFbkRtaUVs?oc=5",
+   "pubDate": "Fri, 01 Jan 2027 15:52:44 GMT",
+   "source": "Facebook"
   },
   {
    "title": "A geopolitical outlook for 2027 - France 24",
@@ -4151,16 +4151,16 @@ window.DASHBOARD_DATA = {
    "source": "Defence Industry Europe"
   },
   {
+   "title": "US intel agencies brief Congress but provide no evidence Cuba was planning an imminent drone attack - Ottumwa Courier",
+   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQcXI4NXlNZVR5VlBKUzZBajFMcG5pSWRJaUZSZldCMXdBRHl3dEJnd0lobkNTZTRZTHhTNWU0ZHJQX1JJRjQ0TzZjNklFM2RnN1FWVWIxTG9XMENlUUl3UldNd0Myb0hlS3Fxck1aS29DZUQyTVd1bWdUOFNORWJqcFdoRExYQlJ4ZXBldVpuNmwzU09aZkxVS0FRa1BTbXlmRW0zNDhWS2k1UlVacmtDMEl6U1c4RjlPdFViWE5NTFpLMWtjMFVDVmNReWM2TWNQc09oemZoSzNjZzdraUNzMXEzbmlYVzgyNThVUVV5UzB0QlJOXzkwLTRQZUR1TWdMT05aX0cxZ05kSnNURE95OWVfN3hPQWtDbHNNUA?oc=5",
+   "pubDate": "Fri, 01 Jan 2027 17:33:55 GMT",
+   "source": "Ottumwa Courier"
+  },
+  {
    "title": "Why ATI (ATI) Dipped More Than Broader Market Today - Nasdaq",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTTN5LTY1cHNUTS1tTjBNQVVzenJPY2hRVmxIejdQV3lZakROOVh3c3B0dlBJa3RYSWowTHB5aFVsbjBuZ3NmUlpHWFcyZ0pNT3VleURGX2ZZT01oWnhpckMwTkhZLTVaRF9lbjRJOTJpcGFKamhKUlpWb2tiUnRWbHJB?oc=5",
    "pubDate": "Thu, 31 Dec 2026 22:15:00 GMT",
    "source": "Nasdaq"
-  },
-  {
-   "title": "It\u2019s Time for Another Aegis Moment | Proceedings Proceedings - January 2027 Vol. 153/1/1,487 - U.S. Naval Institute",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRGc3Q08xcnNmZXY4SHlOYmxKYWljMWpFQVFxLVZIS2tIS1cyZ1JFNk10MFFYT1J2dVV2ZzdYa0xtVjZsV3BQMUtpMHd0ZjBCY3JzRHlSQ1l0NjFrUXpYUVZxczhnX0VTNHhIZkNnbWpPdXk5ZDZIdnhUSHNwSm9FakdkNnFXZmtxbjQ3SVlB?oc=5",
-   "pubDate": "Fri, 01 Jan 2027 00:05:21 GMT",
-   "source": "U.S. Naval Institute"
   }
  ],
  "industrialsNews": [
@@ -4215,16 +4215,16 @@ window.DASHBOARD_DATA = {
  ],
  "contractNews": [
   {
-   "title": "Contracts for Dec. 31, 2026 - U.S. Department of War (.gov)",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcDR1Y2dpZGJ0ckNQLUNzdGFlSmdUTVhURkNjbWhvd29rX29QODdScGxGM2lvU19OdTBWQzktWGZGTG5Ld0Vua3JNcEhPZXlraGxtU1NZdGxwZHNhU21xUTdDSmpxNzdTbkoyaWY1NFQtV3QxWFNXcm84TzhYQXhZM1AzSkMyaFZiRmpMaFlWaw?oc=5",
-   "pubDate": "Thu, 31 Dec 2026 22:52:48 GMT",
-   "source": "U.S. Department of War (.gov)"
-  },
-  {
    "title": "Mb Solutions wins $33M Army Redstone Arsenal Professional Services and Logistics Consulting contract - OrangeSlices AI",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYl94RkstLWpfQXlvcU4wbkF3cmF3SEEyWWdjOThBUmtueVJ6UzB6SGh5aC1yV2lMU0w3V3dKYm1iTlRjYmJNRU96NkZfd3djZEZZNFNfSV9pODN1c2pFanpFU0x6emJNWFpGN3NUX1pNUlFfNXRzSnY4U2lvdVMtekltc25GSE0zT3FFZjJPX01kNnlLc18xZ1VmX2MzNkVscDBwRGFJOUdxbXZhWDJrX0dFT3BpR2ZQaWo4cmhiX2RzUQ?oc=5",
    "pubDate": "Fri, 01 Jan 2027 19:27:16 GMT",
    "source": "OrangeSlices AI"
+  },
+  {
+   "title": "Contracts for Dec. 31, 2026 - U.S. Department of War (.gov)",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcDR1Y2dpZGJ0ckNQLUNzdGFlSmdUTVhURkNjbWhvd29rX29QODdScGxGM2lvU19OdTBWQzktWGZGTG5Ld0Vua3JNcEhPZXlraGxtU1NZdGxwZHNhU21xUTdDSmpxNzdTbkoyaWY1NFQtV3QxWFNXcm84TzhYQXhZM1AzSkMyaFZiRmpMaFlWaw?oc=5",
+   "pubDate": "Thu, 31 Dec 2026 22:52:48 GMT",
+   "source": "U.S. Department of War (.gov)"
   },
   {
    "title": "Army eyeing potential $1.6B contract for 3D mapping operations and tech integration services - DefenseScoop",
@@ -4257,16 +4257,16 @@ window.DASHBOARD_DATA = {
    "source": "TheStreet"
   },
   {
-   "title": "SpaceX Awarded $2 Billion Contract from DoD a Week Before Elon Musk Was Made Director of Military Project - Yahoo",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOazVFOTFtUHA1ZXNCbmFzbTQ3Rndtd1ByOG9rZ3FZRHRfMVR6X01YY2pmS1VHYXpHRkoyRkJCckxWQ3k0dFFReEFvOEF6Mm4yNWw4TE9WX1hwMUpNN3kxRXhWWDZ5Vm0xVUVnRVVlLTNIRDE4TEZHRXl6cjhPSDY4M2pBOXFfd1RZVmh6enNwZjhyY09yNVREWg?oc=5",
-   "pubDate": "Thu, 31 Dec 2026 19:43:37 GMT",
-   "source": "Yahoo"
-  },
-  {
    "title": "\u2018Tis the season: USS Rafael Peralta sailor asks Trump for more missiles in Christmas call - Military Times",
    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVXA4aFJYeWliMWNOMDYteml1dU1qT1E1VnJnM2pnS3kydVhxcGh5TmIzTU9VeHFVb0swX2M2eXFaSUVhR3BBYmJLUVc0RGo4WWhmV0c2OG1TYWFyV05neHUtU3p1TVh1eEx3N3lHNldxV3BmaWhiY21TOGdRYmN2N04tTkZwU0FDY0pBRGpjN1pFVU1iRVZXczc2aEhuYWZBNW13RGUzcHpJWlNCdkgzN2ZYNDRFTlQ5cE1VMzk1Und2UEdhNFRGR2hCRXM3MXdNMUdXeWZjdFhoR2p5QWZVVnVB?oc=5",
    "pubDate": "Wed, 30 Dec 2026 15:44:06 GMT",
    "source": "Military Times"
+  },
+  {
+   "title": "SpaceX Awarded $2 Billion Contract from DoD a Week Before Elon Musk Was Made Director of Military Project - Yahoo",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOazVFOTFtUHA1ZXNCbmFzbTQ3Rndtd1ByOG9rZ3FZRHRfMVR6X01YY2pmS1VHYXpHRkoyRkJCckxWQ3k0dFFReEFvOEF6Mm4yNWw4TE9WX1hwMUpNN3kxRXhWWDZ5Vm0xVUVnRVVlLTNIRDE4TEZHRXl6cjhPSDY4M2pBOXFfd1RZVmh6enNwZjhyY09yNVREWg?oc=5",
+   "pubDate": "Thu, 31 Dec 2026 19:43:37 GMT",
+   "source": "Yahoo"
   },
   {
    "title": "U.S. Army sets up $150M for WWII-era ammunition plant in Virginia - The Defence Blog",
@@ -4275,16 +4275,16 @@ window.DASHBOARD_DATA = {
    "source": "The Defence Blog"
   },
   {
-   "title": "US Navy awards Conrad Shipyard $157.6M for two berthing barges - MLQ.ai",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSHFEU04tTkJRaThqUVE1eUhfVDJFcmUySjBlQ2lmWnBxMndSeVVQbXowRnhQWGtmWjlicEtkRm1nSTQwUWprMlRkOXNqdC01bG8xQU1MZUtRYjhKMmxfM2RWMmxKb2dseTR6UXd4c2p2OEswSmVZUXBRd0FIV0hEYUc1MUdRSkJl?oc=5",
-   "pubDate": "Fri, 01 Jan 2027 15:24:20 GMT",
-   "source": "MLQ.ai"
-  },
-  {
    "title": "US Air Force Orders Six More HH-60W Jolly Green II Helicopters - MiGFlug",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQUx6c0lEQ3p2bkRIZUdyNFRZS0dsNThnaTdaNDNHNlA0TEdTblFqZTVGcFl0VzRIZHdneUVsTEZYdnI4Mm1aSDh4VlBNbm5aVFlwZm52b3pibkRmdU5MSnhxWlRiWE0waUtMaU80MVdIaTh4Q3JrNUsyMFdZdHFsTjIxMkZxazN2TVpPN1l1MkpEWVB5MTd6VFhqNGtsUQ?oc=5",
    "pubDate": "Fri, 01 Jan 2027 11:44:48 GMT",
    "source": "MiGFlug"
+  },
+  {
+   "title": "US Navy awards Conrad Shipyard $157.6M for two berthing barges - MLQ.ai",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSHFEU04tTkJRaThqUVE1eUhfVDJFcmUySjBlQ2lmWnBxMndSeVVQbXowRnhQWGtmWjlicEtkRm1nSTQwUWprMlRkOXNqdC01bG8xQU1MZUtRYjhKMmxfM2RWMmxKb2dseTR6UXd4c2p2OEswSmVZUXBRd0FIV0hEYUc1MUdRSkJl?oc=5",
+   "pubDate": "Fri, 01 Jan 2027 15:24:20 GMT",
+   "source": "MLQ.ai"
   }
  ],
  "sdaNews": [
