@@ -1,5 +1,5 @@
 window.DASHBOARD_DATA = {
- "generatedAt": "2027-01-01T20:33:55.213818+00:00",
+ "generatedAt": "2027-01-01T20:39:38.117965+00:00",
  "threshold": 3.0,
  "verticalOrder": [
   "Prime Contractors",
@@ -311,7 +311,7 @@ window.DASHBOARD_DATA = {
     "price": 185.61,
     "changePct": 0.41
    },
-   "relVol": 2.0,
+   "relVol": 1.9,
    "avgVolume": 206997,
    "symbol": "VSEC",
    "name": "VSE Corp",
@@ -473,7 +473,7 @@ window.DASHBOARD_DATA = {
     "price": 8.92,
     "changePct": -0.27
    },
-   "relVol": 1.3,
+   "relVol": 1.2,
    "avgVolume": 6090283,
    "symbol": "LUNR",
    "name": "Intuitive Machines",
@@ -635,7 +635,7 @@ window.DASHBOARD_DATA = {
     "price": 239.44,
     "changePct": 0.0
    },
-   "relVol": 2.2,
+   "relVol": 2.1,
    "avgVolume": 725004,
    "symbol": "HWM",
    "name": "Howmet Aerospace",
@@ -676,10 +676,10 @@ window.DASHBOARD_DATA = {
      "source": "Barchart.com"
     },
     {
-     "title": "Howmet Aerospace upgraded by Wells Fargo with a new price target - Quantisnow",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY2treTBaZHRNRFM1Nm8wdW1sckpST1NKd253bDJkZ2JUcXFwX01QOGU2YUh1TTNRVTE5RkdNSWtpeHRXblk2RExqclRKc2pnSVlydS11Z05GY2RVRVYwcnpxVU9rZVYxd2tTT1EwNm1rbjVQMzRsUERHQ1RDeGk4RnRoTG5VQk80VWc2RTQ3NnlWWk1aRkU0bHFxNXMzLWpVQ0E?oc=5",
-     "pubDate": "Fri, 11 Dec 2026 08:00:00 GMT",
-     "source": "Quantisnow"
+     "title": "Howmet Aerospace Inc. stock outperforms competitors on strong trading day - MarketWatch",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUlhqNFdLM2FJR2xmX05sMkRHYkVHc0h5Wi1rejZNWlVfMm5GVHdrN1ZHWDdvWlVOX0Y3a1lTTm82d2IzaGh5YnpIRVVjcnFHYm5PMUVKYWx6OVF2MVc1ZGtNYWJHaUZYWTFtbFQxREZVZHhyM280OWt0STd0VEpCenowaEQ3QkZ2SFFwZHUyaU54WUZBclV6NmNocGlpNXY1WV9RSUJZd2Mybzc2QTVKMDQxOEtrMkk3Y1NXRXBIWFZYNHd5cmI3VVZfZTA?oc=5",
+     "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
+     "source": "MarketWatch"
     }
    ]
   },
@@ -814,15 +814,9 @@ window.DASHBOARD_DATA = {
    "marketTime": 1798750800,
    "news": [
     {
-     "title": "RKLB, LUNR: Cathie Wood Loads Up on One Space Stock, Trims the Other - TipRanks",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE55R0xETkdqdUhIcWlwVkZBdm5qbmd2YXpkMWJmWVpaLS1rcmVwUXhLODdLVDd2ZW5Jb0pXdUNBVWVlMXVQWHJhWVY4ZndfOV9TaGtUYm8yQ3ZXOG91aHlNSmlud3lKSlhHc2paTGs4VDhUbWJIZllObGJB?oc=5",
-     "pubDate": "Thu, 31 Dec 2026 13:51:01 GMT",
-     "source": "TipRanks"
-    },
-    {
      "title": "A 67-Year-Old Who Bought 1,000 Rocket Lab Shares at $12 Watched a Rough 2026 Send It Down 26%. Here\u2019s What\u2019s Left of His $40,000 Gain - The Globe and Mail",
-     "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOMnNET2V3QXUxU2NWSDZwd1dXN2Vxc0lSRG1YdWs3NWxPQ3NhVjJ6RjYzcE80NXZLZU1saTc4NUlnbVd3eTRnbnlqRkc5WWFGYnNwbTA1LVVadzFiaUd1ZkpOTzNhV1daQWp6dVpiT1B6UTlJU0FoQlAySS1LM2QtdlVMRVI1emQ1eEh2SFFJRmRrdnlhUEdrVkF3S0NUT01tcTZHbjZyeFNBdFdQOW9WVGlWb0trTlFKWVVPSmgySmxsdjhxc3VpSDFXMDFWZVBHendpVnhGdGFPT0YtQmNjeWlORzlsbElrYVFIRXZDWGxsWmpEaDB5ZGJRLUhxdm9McURzTW81THh2MUhPcjBNV21EZjJibVoyaUtrQWoxenBHalZXMTRfRS1NVjFDRVlYZlNPMA?oc=5",
-     "pubDate": "Fri, 01 Jan 2027 17:47:07 GMT",
+     "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPRThNS1ozaWVGUE9tdklEWTQxdGRnaWxQZU9fNURBMGF0S3h2bjJKc3lpNWFNSHYtdU9OWjV0RzhieWRWbG94MjhRMnhJdzN5SC1raDQwNmhUT1NDS01GdEt4YUw3eE9rWGlxa2NaYkc4bXU5RHU3SlllT1dqNjNtV0JtM19kOEdOaEJJQ3pyWjlQVGdtUXlkZlVzekEzWEN4MllOYXhFSF9taEYybUQySm1tWUtOcVdzX2tIQ0VkLVdsNkRmNTlzZy1aS01NYXlNUlVwR2I3d2FZR0ZjRkd3WFRVWHFnaWl3c1RDUm5GbzdsYWdJaV9lcjdEc1pTejhiUnlmWDMwZUx1TmpWU3U4NXJ0b21LcW1TbUFBSURNQlFpakRFdjN4ZlFmdFBUaEVXSWdqRw?oc=5",
+     "pubDate": "Fri, 01 Jan 2027 17:25:04 GMT",
      "source": "The Globe and Mail"
     },
     {
@@ -832,16 +826,22 @@ window.DASHBOARD_DATA = {
      "source": "Yahoo Finance"
     },
     {
-     "title": "Rocket Lab Is Down 65% From Its May High. What Will It Take to Get Back to $150? - TIKR.com",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQanB3Nkd5dkV5NnIteklHTmFLQ015cEcxMVZaMVY4bGVlZzVHdWxKTG9ydzd1QW1kUTJGWHI0QkQ1WkxobjVJLXcxc3doc1NKSm0wRmgyUm9FclNUc2ZGX0lPWEp5WW1DYXIxYjRuZGJXUVlfOFF0bE9nb01JaUpKM1dJcEpGYmxaZlhwLUVRemdQNzJiV2dXZjN5bkV2WVJOZmtIT3Q1TXFYY2JBMmZDQ3gzUjBJdw?oc=5",
-     "pubDate": "Wed, 30 Dec 2026 22:19:39 GMT",
-     "source": "TIKR.com"
+     "title": "Rocket Lab (RKLB) Launch Success Keeps Valuation Questions Front And Center - Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNEpha0daNy1VclJNNlFIMWNDWjlRbFFldkxUeXZmeUNfTVMtTmdoczhsd3pHc2IwdU5fRzJmeWc0MTFxX2Vpc2dBY080eWMyTDdnRU9VOVUydk5SdlotT1dvYjJhd3dtZzd2c2E0T05OZ1E1TjNuUm02OGZkQTZocHZYR2tYbXI4d1lRWWhSdllXbnNRdEtUeGJyQQ?oc=5",
+     "pubDate": "Thu, 31 Dec 2026 15:09:06 GMT",
+     "source": "Yahoo Finance"
     },
     {
-     "title": "Rocket Lab\u2019s Real Risk Is The Price You Pay - Trefis",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc1RYcWx1a0hRemtwZUZrMUExRHZIM1l6N19NYUFoMWxEdE9sVXZpNktUY1VlNnd3djhzaHNaQ1R2WndlT3k0TzNKeUVCLVI2Nk0xeUxSanBNVllwdUFJblo1R3U3WkRKM2NPaGl6Yk00c1Vld0dnc0lISUdtUnhJMVM2ZXRjQ3Q3eGNlRWJiMDZDSHZsV2pmdUR1bUhTRHpKZVMySGdjcw?oc=5",
-     "pubDate": "Tue, 29 Dec 2026 13:32:21 GMT",
-     "source": "Trefis"
+     "title": "Cathie Wood Holds Rocket Lab in Three ARK Funds. Today It's Dropping 4% as Space Stocks Retreat, Leaving It Down 26% for 2026 - 24/7 Wall St.",
+     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOMnB0aHl2SnpBanFrbF9tQ3prR1lSU1pyYmhaNFBWcklVa0JnOWdEMDhiUUZ1MVBZQnlQSU02TjJMWDM0bUhJZ2xpX2tqUWJvcXpWdmdhNTZNOUYzdkNRNk42WU5peVRDb2xDcVo4bzVsVmlzTVptMjg1TzJKdWVvWTd2bjlqTGVLSjFuZkxJdkFwVzd3WXpORUYzYnE2MjJIMmo1OEhhZ0VxeDZRdkFaVEhmQUtITVpmS0oxTVBILU9aYk1EMnhjSUtzR2R1VWpNX2VIRGg5Q3QxMTBKYTFYeGtNQVZ6U3ZqWWlDd20ySnFTaHJ1UWdR?oc=5",
+     "pubDate": "Thu, 31 Dec 2026 19:51:00 GMT",
+     "source": "24/7 Wall St."
+    },
+    {
+     "title": "RKLB, LUNR: Cathie Wood Loads Up on One Space Stock, Trims the Other - TipRanks",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE55R0xETkdqdUhIcWlwVkZBdm5qbmd2YXpkMWJmWVpaLS1rcmVwUXhLODdLVDd2ZW5Jb0pXdUNBVWVlMXVQWHJhWVY4ZndfOV9TaGtUYm8yQ3ZXOG91aHlNSmlud3lKSlhHc2paTGs4VDhUbWJIZllObGJB?oc=5",
+     "pubDate": "Thu, 31 Dec 2026 13:51:01 GMT",
+     "source": "TipRanks"
     }
    ]
   },
@@ -1109,7 +1109,7 @@ window.DASHBOARD_DATA = {
     "price": 5.94,
     "changePct": -0.45
    },
-   "relVol": 1.1,
+   "relVol": 1.0,
    "avgVolume": 11258844,
    "symbol": "RDW",
    "name": "Redwire",
@@ -1184,7 +1184,7 @@ window.DASHBOARD_DATA = {
     "price": 493.68,
     "changePct": 0.0
    },
-   "relVol": 1.3,
+   "relVol": 1.2,
    "avgVolume": 149401,
    "symbol": "CW",
    "name": "Curtiss-Wright",
@@ -1709,7 +1709,7 @@ window.DASHBOARD_DATA = {
     "price": 3.36,
     "changePct": -0.1
    },
-   "relVol": 1.5,
+   "relVol": 1.4,
    "avgVolume": 17644546,
    "symbol": "JOBY",
    "name": "Joby Aviation",
@@ -1934,7 +1934,7 @@ window.DASHBOARD_DATA = {
     "price": 158.25,
     "changePct": -0.46
    },
-   "relVol": 1.6,
+   "relVol": 1.5,
    "avgVolume": 4339771,
    "symbol": "BA",
    "name": "Boeing",
@@ -2141,7 +2141,7 @@ window.DASHBOARD_DATA = {
     "price": 136.9,
     "changePct": -0.51
    },
-   "relVol": 1.9,
+   "relVol": 1.8,
    "avgVolume": 451580,
    "symbol": "BWXT",
    "name": "BWX Technologies",
@@ -2216,7 +2216,7 @@ window.DASHBOARD_DATA = {
     "price": 31.51,
     "changePct": -0.91
    },
-   "relVol": 1.3,
+   "relVol": 1.2,
    "avgVolume": 2550661,
    "symbol": "KTOS",
    "name": "Kratos Defense",
@@ -2441,7 +2441,7 @@ window.DASHBOARD_DATA = {
     "price": 127.34,
     "changePct": -0.02
    },
-   "relVol": 1.5,
+   "relVol": 1.4,
    "avgVolume": 701502,
    "symbol": "AVAV",
    "name": "AeroVironment",
@@ -2516,7 +2516,7 @@ window.DASHBOARD_DATA = {
     "price": 207.39,
     "changePct": -0.13
    },
-   "relVol": 1.8,
+   "relVol": 1.7,
    "avgVolume": 1871216,
    "symbol": "RTX",
    "name": "RTX Corp",
@@ -2966,7 +2966,7 @@ window.DASHBOARD_DATA = {
     "price": 273.5,
     "changePct": 0.0
    },
-   "relVol": 2.1,
+   "relVol": 2.0,
    "avgVolume": 373404,
    "symbol": "LHX",
    "name": "L3Harris",
@@ -3349,7 +3349,7 @@ window.DASHBOARD_DATA = {
     "price": 185.61,
     "changePct": 0.41
    },
-   "relVol": 2.0,
+   "relVol": 1.9,
    "avgVolume": 206997,
    "symbol": "VSEC",
    "name": "VSE Corp",
@@ -3511,7 +3511,7 @@ window.DASHBOARD_DATA = {
     "price": 8.92,
     "changePct": -0.27
    },
-   "relVol": 1.3,
+   "relVol": 1.2,
    "avgVolume": 6090283,
    "symbol": "LUNR",
    "name": "Intuitive Machines",
@@ -3673,7 +3673,7 @@ window.DASHBOARD_DATA = {
     "price": 239.44,
     "changePct": 0.0
    },
-   "relVol": 2.2,
+   "relVol": 2.1,
    "avgVolume": 725004,
    "symbol": "HWM",
    "name": "Howmet Aerospace",
@@ -3714,10 +3714,10 @@ window.DASHBOARD_DATA = {
      "source": "Barchart.com"
     },
     {
-     "title": "Howmet Aerospace upgraded by Wells Fargo with a new price target - Quantisnow",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY2treTBaZHRNRFM1Nm8wdW1sckpST1NKd253bDJkZ2JUcXFwX01QOGU2YUh1TTNRVTE5RkdNSWtpeHRXblk2RExqclRKc2pnSVlydS11Z05GY2RVRVYwcnpxVU9rZVYxd2tTT1EwNm1rbjVQMzRsUERHQ1RDeGk4RnRoTG5VQk80VWc2RTQ3NnlWWk1aRkU0bHFxNXMzLWpVQ0E?oc=5",
-     "pubDate": "Fri, 11 Dec 2026 08:00:00 GMT",
-     "source": "Quantisnow"
+     "title": "Howmet Aerospace Inc. stock outperforms competitors on strong trading day - MarketWatch",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUlhqNFdLM2FJR2xmX05sMkRHYkVHc0h5Wi1rejZNWlVfMm5GVHdrN1ZHWDdvWlVOX0Y3a1lTTm82d2IzaGh5YnpIRVVjcnFHYm5PMUVKYWx6OVF2MVc1ZGtNYWJHaUZYWTFtbFQxREZVZHhyM280OWt0STd0VEpCenowaEQ3QkZ2SFFwZHUyaU54WUZBclV6NmNocGlpNXY1WV9RSUJZd2Mybzc2QTVKMDQxOEtrMkk3Y1NXRXBIWFZYNHd5cmI3VVZfZTA?oc=5",
+     "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
+     "source": "MarketWatch"
     }
    ]
   },
@@ -3852,15 +3852,9 @@ window.DASHBOARD_DATA = {
    "marketTime": 1798750800,
    "news": [
     {
-     "title": "RKLB, LUNR: Cathie Wood Loads Up on One Space Stock, Trims the Other - TipRanks",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE55R0xETkdqdUhIcWlwVkZBdm5qbmd2YXpkMWJmWVpaLS1rcmVwUXhLODdLVDd2ZW5Jb0pXdUNBVWVlMXVQWHJhWVY4ZndfOV9TaGtUYm8yQ3ZXOG91aHlNSmlud3lKSlhHc2paTGs4VDhUbWJIZllObGJB?oc=5",
-     "pubDate": "Thu, 31 Dec 2026 13:51:01 GMT",
-     "source": "TipRanks"
-    },
-    {
      "title": "A 67-Year-Old Who Bought 1,000 Rocket Lab Shares at $12 Watched a Rough 2026 Send It Down 26%. Here\u2019s What\u2019s Left of His $40,000 Gain - The Globe and Mail",
-     "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOMnNET2V3QXUxU2NWSDZwd1dXN2Vxc0lSRG1YdWs3NWxPQ3NhVjJ6RjYzcE80NXZLZU1saTc4NUlnbVd3eTRnbnlqRkc5WWFGYnNwbTA1LVVadzFiaUd1ZkpOTzNhV1daQWp6dVpiT1B6UTlJU0FoQlAySS1LM2QtdlVMRVI1emQ1eEh2SFFJRmRrdnlhUEdrVkF3S0NUT01tcTZHbjZyeFNBdFdQOW9WVGlWb0trTlFKWVVPSmgySmxsdjhxc3VpSDFXMDFWZVBHendpVnhGdGFPT0YtQmNjeWlORzlsbElrYVFIRXZDWGxsWmpEaDB5ZGJRLUhxdm9McURzTW81THh2MUhPcjBNV21EZjJibVoyaUtrQWoxenBHalZXMTRfRS1NVjFDRVlYZlNPMA?oc=5",
-     "pubDate": "Fri, 01 Jan 2027 17:47:07 GMT",
+     "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPRThNS1ozaWVGUE9tdklEWTQxdGRnaWxQZU9fNURBMGF0S3h2bjJKc3lpNWFNSHYtdU9OWjV0RzhieWRWbG94MjhRMnhJdzN5SC1raDQwNmhUT1NDS01GdEt4YUw3eE9rWGlxa2NaYkc4bXU5RHU3SlllT1dqNjNtV0JtM19kOEdOaEJJQ3pyWjlQVGdtUXlkZlVzekEzWEN4MllOYXhFSF9taEYybUQySm1tWUtOcVdzX2tIQ0VkLVdsNkRmNTlzZy1aS01NYXlNUlVwR2I3d2FZR0ZjRkd3WFRVWHFnaWl3c1RDUm5GbzdsYWdJaV9lcjdEc1pTejhiUnlmWDMwZUx1TmpWU3U4NXJ0b21LcW1TbUFBSURNQlFpakRFdjN4ZlFmdFBUaEVXSWdqRw?oc=5",
+     "pubDate": "Fri, 01 Jan 2027 17:25:04 GMT",
      "source": "The Globe and Mail"
     },
     {
@@ -3870,16 +3864,22 @@ window.DASHBOARD_DATA = {
      "source": "Yahoo Finance"
     },
     {
-     "title": "Rocket Lab Is Down 65% From Its May High. What Will It Take to Get Back to $150? - TIKR.com",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQanB3Nkd5dkV5NnIteklHTmFLQ015cEcxMVZaMVY4bGVlZzVHdWxKTG9ydzd1QW1kUTJGWHI0QkQ1WkxobjVJLXcxc3doc1NKSm0wRmgyUm9FclNUc2ZGX0lPWEp5WW1DYXIxYjRuZGJXUVlfOFF0bE9nb01JaUpKM1dJcEpGYmxaZlhwLUVRemdQNzJiV2dXZjN5bkV2WVJOZmtIT3Q1TXFYY2JBMmZDQ3gzUjBJdw?oc=5",
-     "pubDate": "Wed, 30 Dec 2026 22:19:39 GMT",
-     "source": "TIKR.com"
+     "title": "Rocket Lab (RKLB) Launch Success Keeps Valuation Questions Front And Center - Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNEpha0daNy1VclJNNlFIMWNDWjlRbFFldkxUeXZmeUNfTVMtTmdoczhsd3pHc2IwdU5fRzJmeWc0MTFxX2Vpc2dBY080eWMyTDdnRU9VOVUydk5SdlotT1dvYjJhd3dtZzd2c2E0T05OZ1E1TjNuUm02OGZkQTZocHZYR2tYbXI4d1lRWWhSdllXbnNRdEtUeGJyQQ?oc=5",
+     "pubDate": "Thu, 31 Dec 2026 15:09:06 GMT",
+     "source": "Yahoo Finance"
     },
     {
-     "title": "Rocket Lab\u2019s Real Risk Is The Price You Pay - Trefis",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc1RYcWx1a0hRemtwZUZrMUExRHZIM1l6N19NYUFoMWxEdE9sVXZpNktUY1VlNnd3djhzaHNaQ1R2WndlT3k0TzNKeUVCLVI2Nk0xeUxSanBNVllwdUFJblo1R3U3WkRKM2NPaGl6Yk00c1Vld0dnc0lISUdtUnhJMVM2ZXRjQ3Q3eGNlRWJiMDZDSHZsV2pmdUR1bUhTRHpKZVMySGdjcw?oc=5",
-     "pubDate": "Tue, 29 Dec 2026 13:32:21 GMT",
-     "source": "Trefis"
+     "title": "Cathie Wood Holds Rocket Lab in Three ARK Funds. Today It's Dropping 4% as Space Stocks Retreat, Leaving It Down 26% for 2026 - 24/7 Wall St.",
+     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOMnB0aHl2SnpBanFrbF9tQ3prR1lSU1pyYmhaNFBWcklVa0JnOWdEMDhiUUZ1MVBZQnlQSU02TjJMWDM0bUhJZ2xpX2tqUWJvcXpWdmdhNTZNOUYzdkNRNk42WU5peVRDb2xDcVo4bzVsVmlzTVptMjg1TzJKdWVvWTd2bjlqTGVLSjFuZkxJdkFwVzd3WXpORUYzYnE2MjJIMmo1OEhhZ0VxeDZRdkFaVEhmQUtITVpmS0oxTVBILU9aYk1EMnhjSUtzR2R1VWpNX2VIRGg5Q3QxMTBKYTFYeGtNQVZ6U3ZqWWlDd20ySnFTaHJ1UWdR?oc=5",
+     "pubDate": "Thu, 31 Dec 2026 19:51:00 GMT",
+     "source": "24/7 Wall St."
+    },
+    {
+     "title": "RKLB, LUNR: Cathie Wood Loads Up on One Space Stock, Trims the Other - TipRanks",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE55R0xETkdqdUhIcWlwVkZBdm5qbmd2YXpkMWJmWVpaLS1rcmVwUXhLODdLVDd2ZW5Jb0pXdUNBVWVlMXVQWHJhWVY4ZndfOV9TaGtUYm8yQ3ZXOG91aHlNSmlud3lKSlhHc2paTGs4VDhUbWJIZllObGJB?oc=5",
+     "pubDate": "Thu, 31 Dec 2026 13:51:01 GMT",
+     "source": "TipRanks"
     }
    ]
   },
@@ -3973,22 +3973,16 @@ window.DASHBOARD_DATA = {
    "source": "horn review"
   },
   {
-   "title": "What will shape global politics and conflicts in 2027? - DW.com",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcTh2ZmxRbWRvRzF6bmZubENMdk95WS0xSGJBbTJUcFJvSjRKMjJxME5rZ19iREk2Nkp2N3RvMGpBckdIeHdlZlRUZTNXRks5YmF3cG1RTEVxMEFNQ2g0MTVkZEZBVWZTOV9JaVRVMjljb3pLMXJOSkV1MWhseEVkR1JGcmZadmJBbUxfLUdpeEwxTVk5?oc=5",
-   "pubDate": "Fri, 01 Jan 2027 16:06:41 GMT",
-   "source": "DW.com"
-  },
-  {
    "title": "Trump says \u2018nothing imminent\u2019 on Iran strikes as Tehran seeks regional talks \n\nUS President Donald Trump says the United States had no immediate plans to launch new strikes against Iran.\n\nFull story: https://www.rappler.com/world/middle-east/iran-ready-war-trump-weighs-resuming-strikes/ - Facebook",
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWFRyekt6S1NuSkdQZTJsLTR2NExsWWRHNFdFcDF6VG9uNzExcEdKMnNxb3YyQUFDOHBzUHZYMlVEMVpCVHlHbnQyY2dSVjJabGRMUjkzODE0MEwyZ2RHUHNQQ3dHdHJWZm0wdTRBNXVJd1BvN0RSTVl0MnNlZ0doaWpXVVZTRFU5SFJRdVdJTGJpZndjeEx2eGI2VDFaWDRweGVWYVN4OGRkaFBjNE5JRGk1eXdoNTlBUGFaZ0UzN0Uxa0FjWlRPRGpNRzBtN0pXV3ViUVhFbkRtaUVs?oc=5",
    "pubDate": "Fri, 01 Jan 2027 15:52:44 GMT",
    "source": "Facebook"
   },
   {
-   "title": "A geopolitical outlook for 2027 - France 24",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HUktHeWFic1VBM1cwQkh0TWJwaFFtNkpHMjcyU1dGYVl2V0xNUGpFeXlDb0ZYMm1yd1lVZ1F4M3RZZDZDZndqdkFPZEhGdV9LeFJiNkJSRWZuQ2FtVjZ6VGI5aTZWTE5FenpocFRxdEdkanBOZmRCaGdfZjdfbzg?oc=5",
-   "pubDate": "Fri, 01 Jan 2027 09:14:56 GMT",
-   "source": "France 24"
+   "title": "What will shape global politics and conflicts in 2027? - DW.com",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcTh2ZmxRbWRvRzF6bmZubENMdk95WS0xSGJBbTJUcFJvSjRKMjJxME5rZ19iREk2Nkp2N3RvMGpBckdIeHdlZlRUZTNXRks5YmF3cG1RTEVxMEFNQ2g0MTVkZEZBVWZTOV9JaVRVMjljb3pLMXJOSkV1MWhseEVkR1JGcmZadmJBbUxfLUdpeEwxTVk5?oc=5",
+   "pubDate": "Fri, 01 Jan 2027 16:06:41 GMT",
+   "source": "DW.com"
   },
   {
    "title": "'Truly inspirational': IATA executive hails T\u00fcrkiye's aviation strategy as model for economic growth - TRT World",
@@ -4003,10 +3997,10 @@ window.DASHBOARD_DATA = {
    "source": "Middle East Online"
   },
   {
-   "title": "The Neutrality Test: Putin\u2019s Pause and Beijing\u2019s Geopolitical Price - Modern Ghana",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQmlON01uN0dMRzhILU9fdUkwMjJ4ZDlqaDlST2lwZzJDOGtOSnZENkNOSUpQcHU4S2hMM3lzcmQ5U0t5akxqQy1iS0xtay1NZ0VMaXl3MGZ0ak5lTC1XM2tkRlBJcnFaQ2RfTVFldXdnMXI2NDlfQkJDQVRiMU5FZWZCajBXQ3hpa1F4NWhaSVN4UzFJUHfSAZQBQVVfeXFMUGR4bmlYdklrQnIzTjBzSk55OW1BMkVCbklsTTFZWVBxUXZwYVFsREFLYVdRZExZQ0dwNnFPVmtCYng5dHBER3lmeHBuU0J3czJ4Q0JnS21COGZET3ZjN21yVXkwRURiTGxwY1RrSWxkdUx2aXh1Tk1nNVB5cE5rSUVaNWNFNFNHYXlMZTVTWW9LMzJoQg?oc=5",
-   "pubDate": "Fri, 01 Jan 2027 10:17:00 GMT",
-   "source": "Modern Ghana"
+   "title": "A geopolitical outlook for 2027 - France 24",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HUktHeWFic1VBM1cwQkh0TWJwaFFtNkpHMjcyU1dGYVl2V0xNUGpFeXlDb0ZYMm1yd1lVZ1F4M3RZZDZDZndqdkFPZEhGdV9LeFJiNkJSRWZuQ2FtVjZ6VGI5aTZWTE5FenpocFRxdEdkanBOZmRCaGdfZjdfbzg?oc=5",
+   "pubDate": "Fri, 01 Jan 2027 09:14:56 GMT",
+   "source": "France 24"
   },
   {
    "title": "Sudan\u2019s War Brings the Complexities of Ukraine\u2019s African Strategy into Focus - horn review",
@@ -4015,16 +4009,10 @@ window.DASHBOARD_DATA = {
    "source": "horn review"
   },
   {
-   "title": "Trump, China, Russia and the world: Five geopolitical flashpoints to watch in 2027 - Open Magazine",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNc0xMZ2s0cnB0OUVpUjhHck9GT3d6Z0REZTllT0EtRUs5aVZtVUlIamlNNENmM2I1QTJfQ2ppSy14eGRuWk9iTDhlSUNqWlNuU1RFRVdINUQ0cFI5dk9vekZWRDV1QXZqMFpDMTJiZXBnRTc3cHpiRnhydE9xNlVSQldMVVBkUy1wU0kyUXZ2UVFBNDEwM2JvWjJZN1luaWNtY29JRk81WkpKZHB0cnk5QnFPMA?oc=5",
-   "pubDate": "Fri, 01 Jan 2027 06:30:00 GMT",
-   "source": "Open Magazine"
-  },
-  {
-   "title": "Reading the December 2026 US Strike on Cuba Through the Geopolitical Viscosity Index - Medium",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTjU3c1luMDZiQUNxTFg5a3VSMXBuejlkYkI5OHZLUjV0QWxFYWpVc2VuVFBtQkdSdnh0QnpQSmpZT21ZZkgtbEZ0WnBBXzlLWm9BX3YxbkNHQjV0UWg5SFNXX3dOcVJ0MzlHMnAzaE1xVDl0THpReVpqSVpaU0F3STRwQ1Nld3p3aVVTbDF1VEpITFUta01veUc5LXRlSnMzMTZPWnBnUWFwQUo0cG1UbklKd0pzUDhldkpJcWY1LVZuakJsLWJUcFVNUDBkei1oSmc?oc=5",
-   "pubDate": "Fri, 01 Jan 2027 01:28:40 GMT",
-   "source": "Medium"
+   "title": "The Neutrality Test: Putin\u2019s Pause and Beijing\u2019s Geopolitical Price - Modern Ghana",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQmlON01uN0dMRzhILU9fdUkwMjJ4ZDlqaDlST2lwZzJDOGtOSnZENkNOSUpQcHU4S2hMM3lzcmQ5U0t5akxqQy1iS0xtay1NZ0VMaXl3MGZ0ak5lTC1XM2tkRlBJcnFaQ2RfTVFldXdnMXI2NDlfQkJDQVRiMU5FZWZCajBXQ3hpa1F4NWhaSVN4UzFJUHfSAZQBQVVfeXFMUGR4bmlYdklrQnIzTjBzSk55OW1BMkVCbklsTTFZWVBxUXZwYVFsREFLYVdRZExZQ0dwNnFPVmtCYng5dHBER3lmeHBuU0J3czJ4Q0JnS21COGZET3ZjN21yVXkwRURiTGxwY1RrSWxkdUx2aXh1Tk1nNVB5cE5rSUVaNWNFNFNHYXlMZTVTWW9LMzJoQg?oc=5",
+   "pubDate": "Fri, 01 Jan 2027 10:17:00 GMT",
+   "source": "Modern Ghana"
   },
   {
    "title": "China preparing for Taiwan invasion, warns US report - Rediff.com",
@@ -4033,10 +4021,22 @@ window.DASHBOARD_DATA = {
    "source": "Rediff.com"
   },
   {
-   "title": "The 6 countries most likely to spark WW3 in 2027 named as horror warning issued - Daily Express",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ISjJnLVAzVW1CY1VKT2RkMVducUNuVUMxVUVFSFFaUHhjTUhhbjhVQmpwWTdkNkt0T3J3VXFzVmFWU2YyUVhIVkMwSmtvbVc5ZF90emUzMUExTS1icDVpTkhDZ1dxaEExM09oLWR4Q202bEpOY0paaGg0OXJJUdIBgwFBVV95cUxNLXZ3a3k1WTFUNjlMLVFXVi1LbTFzVjNYVHAxREJpWnBlUzhSUzVEb1RfLVdUS2luQ0NYZ3lVdTYtbmJINmc3YVc2ZjJoSTJULWVqZThhaFp1YmIxVTlINW1DaGdpTXowOUtWUFQ5RFVIM3ppa0laTEVEQXJNWkVPQU1COA?oc=5",
-   "pubDate": "Fri, 01 Jan 2027 10:42:00 GMT",
-   "source": "Daily Express"
+   "title": "Reading the December 2026 US Strike on Cuba Through the Geopolitical Viscosity Index - Medium",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTjU3c1luMDZiQUNxTFg5a3VSMXBuejlkYkI5OHZLUjV0QWxFYWpVc2VuVFBtQkdSdnh0QnpQSmpZT21ZZkgtbEZ0WnBBXzlLWm9BX3YxbkNHQjV0UWg5SFNXX3dOcVJ0MzlHMnAzaE1xVDl0THpReVpqSVpaU0F3STRwQ1Nld3p3aVVTbDF1VEpITFUta01veUc5LXRlSnMzMTZPWnBnUWFwQUo0cG1UbklKd0pzUDhldkpJcWY1LVZuakJsLWJUcFVNUDBkei1oSmc?oc=5",
+   "pubDate": "Fri, 01 Jan 2027 01:28:40 GMT",
+   "source": "Medium"
+  },
+  {
+   "title": "Trump, China, Russia and the world: Five geopolitical flashpoints to watch in 2027 - Open Magazine",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNc0xMZ2s0cnB0OUVpUjhHck9GT3d6Z0REZTllT0EtRUs5aVZtVUlIamlNNENmM2I1QTJfQ2ppSy14eGRuWk9iTDhlSUNqWlNuU1RFRVdINUQ0cFI5dk9vekZWRDV1QXZqMFpDMTJiZXBnRTc3cHpiRnhydE9xNlVSQldMVVBkUy1wU0kyUXZ2UVFBNDEwM2JvWjJZN1luaWNtY29JRk81WkpKZHB0cnk5QnFPMA?oc=5",
+   "pubDate": "Fri, 01 Jan 2027 06:30:00 GMT",
+   "source": "Open Magazine"
+  },
+  {
+   "title": "Global politics and conflicts in 2027: Hopes for peace versus fears of war - Bangladesh Sangbad Sangstha (BSS)",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTZDJZVWpILXUtWmxzU0xIY1c1QkI0V0VuYjdjNzFSLW9XbjI0NmdpYVVXdHF2dUhGRV9ibnU4elhkN3VUd3FuZ0o2OFR0UDVQdlJv?oc=5",
+   "pubDate": "Fri, 01 Jan 2027 04:48:21 GMT",
+   "source": "Bangladesh Sangbad Sangstha (BSS)"
   }
  ],
  "mna": [
@@ -4157,10 +4157,10 @@ window.DASHBOARD_DATA = {
    "source": "Ottumwa Courier"
   },
   {
-   "title": "Why ATI (ATI) Dipped More Than Broader Market Today - Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTTN5LTY1cHNUTS1tTjBNQVVzenJPY2hRVmxIejdQV3lZakROOVh3c3B0dlBJa3RYSWowTHB5aFVsbjBuZ3NmUlpHWFcyZ0pNT3VleURGX2ZZT01oWnhpckMwTkhZLTVaRF9lbjRJOTJpcGFKamhKUlpWb2tiUnRWbHJB?oc=5",
-   "pubDate": "Thu, 31 Dec 2026 22:15:00 GMT",
-   "source": "Nasdaq"
+   "title": "It\u2019s Time for Another Aegis Moment | Proceedings Proceedings - January 2027 Vol. 153/1/1,487 - U.S. Naval Institute",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRGc3Q08xcnNmZXY4SHlOYmxKYWljMWpFQVFxLVZIS2tIS1cyZ1JFNk10MFFYT1J2dVV2ZzdYa0xtVjZsV3BQMUtpMHd0ZjBCY3JzRHlSQ1l0NjFrUXpYUVZxczhnX0VTNHhIZkNnbWpPdXk5ZDZIdnhUSHNwSm9FakdkNnFXZmtxbjQ3SVlB?oc=5",
+   "pubDate": "Fri, 01 Jan 2027 00:05:21 GMT",
+   "source": "U.S. Naval Institute"
   }
  ],
  "industrialsNews": [
