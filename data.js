@@ -1,5 +1,5 @@
 window.DASHBOARD_DATA = {
- "generatedAt": "2027-01-01T16:59:38.244840+00:00",
+ "generatedAt": "2027-01-01T17:06:53.964718+00:00",
  "threshold": 3.0,
  "verticalOrder": [
   "Prime Contractors",
@@ -230,7 +230,7 @@ window.DASHBOARD_DATA = {
     "price": 2.21,
     "changePct": -0.45
    },
-   "relVol": 2.8,
+   "relVol": 2.7,
    "avgVolume": 8007278,
    "symbol": "RCAT",
    "name": "Red Cat Holdings",
@@ -311,7 +311,7 @@ window.DASHBOARD_DATA = {
     "price": 185.61,
     "changePct": 0.41
    },
-   "relVol": 4.8,
+   "relVol": 4.6,
    "avgVolume": 206997,
    "symbol": "VSEC",
    "name": "VSE Corp",
@@ -392,7 +392,7 @@ window.DASHBOARD_DATA = {
     "price": 11.26,
     "changePct": 0.0
    },
-   "relVol": 2.4,
+   "relVol": 2.3,
    "avgVolume": 2128048,
    "symbol": "UMAC",
    "name": "Unusual Machines",
@@ -473,7 +473,7 @@ window.DASHBOARD_DATA = {
     "price": 8.92,
     "changePct": -0.27
    },
-   "relVol": 3.1,
+   "relVol": 2.9,
    "avgVolume": 6090283,
    "symbol": "LUNR",
    "name": "Intuitive Machines",
@@ -554,7 +554,7 @@ window.DASHBOARD_DATA = {
     "price": 340.73,
     "changePct": -0.07
    },
-   "relVol": 4.6,
+   "relVol": 4.5,
    "avgVolume": 2013376,
    "symbol": "GE",
    "name": "GE Aerospace",
@@ -635,7 +635,7 @@ window.DASHBOARD_DATA = {
     "price": 239.44,
     "changePct": 0.0
    },
-   "relVol": 5.3,
+   "relVol": 5.1,
    "avgVolume": 725004,
    "symbol": "HWM",
    "name": "Howmet Aerospace",
@@ -716,7 +716,7 @@ window.DASHBOARD_DATA = {
     "price": 2.77,
     "changePct": 0.36
    },
-   "relVol": 3.7,
+   "relVol": 3.5,
    "avgVolume": 21067037,
    "symbol": "ACHR",
    "name": "Archer Aviation",
@@ -797,7 +797,7 @@ window.DASHBOARD_DATA = {
     "price": 51.65,
     "changePct": -0.58
    },
-   "relVol": 3.3,
+   "relVol": 3.1,
    "avgVolume": 10278066,
    "symbol": "RKLB",
    "name": "Rocket Lab",
@@ -826,6 +826,12 @@ window.DASHBOARD_DATA = {
      "source": "Yahoo Finance"
     },
     {
+     "title": "Rocket Lab Is Down 65% From Its May High. What Will It Take to Get Back to $150? - TIKR.com",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQanB3Nkd5dkV5NnIteklHTmFLQ015cEcxMVZaMVY4bGVlZzVHdWxKTG9ydzd1QW1kUTJGWHI0QkQ1WkxobjVJLXcxc3doc1NKSm0wRmgyUm9FclNUc2ZGX0lPWEp5WW1DYXIxYjRuZGJXUVlfOFF0bE9nb01JaUpKM1dJcEpGYmxaZlhwLUVRemdQNzJiV2dXZjN5bkV2WVJOZmtIT3Q1TXFYY2JBMmZDQ3gzUjBJdw?oc=5",
+     "pubDate": "Wed, 30 Dec 2026 22:19:39 GMT",
+     "source": "TIKR.com"
+    },
+    {
      "title": "Rocket Lab\u2019s Real Risk Is The Price You Pay - Trefis",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc1RYcWx1a0hRemtwZUZrMUExRHZIM1l6N19NYUFoMWxEdE9sVXZpNktUY1VlNnd3djhzaHNaQ1R2WndlT3k0TzNKeUVCLVI2Nk0xeUxSanBNVllwdUFJblo1R3U3WkRKM2NPaGl6Yk00c1Vld0dnc0lISUdtUnhJMVM2ZXRjQ3Q3eGNlRWJiMDZDSHZsV2pmdUR1bUhTRHpKZVMySGdjcw?oc=5",
      "pubDate": "Tue, 29 Dec 2026 13:32:21 GMT",
@@ -836,12 +842,6 @@ window.DASHBOARD_DATA = {
      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb09BRHF5VURfaVhQYTM2RmIzVjB6UkpuRGF4blZyLW95NzlocFk5TWxqRXd6QjZzQVgzYm5mT2tyNG4xTEpIcVhfWkV0UTZqeGJKTk1YMVdVTE9HSmFIVzdldlJBTERvV2hmbHBHMHYwLVZDRkotb19sX29OWTQycFpLNm12VkVKWkVNQWFTTTZSTng0eTJGRkpPcTR2d25GVXJJcQ?oc=5",
      "pubDate": "Tue, 29 Dec 2026 14:40:58 GMT",
      "source": "Benzinga"
-    },
-    {
-     "title": "$10,000 Invested in Rocket Lab Stock the Day SpaceX Went Public Is Worth This Much Today - Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdXN4SFNTdjJoNE42NjEzbTZCZldmand3MUNxZWRqcnhHalVUUGdRUWI1TzlJZF9OWmtGN3cyYWFyZUs5OERaU2J6MnhaTWFNQzZJNVpscHhhaHlSVWdrTUFMeFI4Qk1BUElZdWtGYVFZeWljNy1SYTR1b3J2dmxqanJpU2d2eklEUjV6Ym54S1lNalhMOVE?oc=5",
-     "pubDate": "Thu, 31 Dec 2026 12:15:02 GMT",
-     "source": "Yahoo Finance"
     }
    ]
   },
@@ -878,7 +878,7 @@ window.DASHBOARD_DATA = {
     "price": 4.81,
     "changePct": -0.41
    },
-   "relVol": 2.2,
+   "relVol": 2.1,
    "avgVolume": 43120142,
    "symbol": "ONDS",
    "name": "Ondas Holdings",
@@ -895,16 +895,16 @@ window.DASHBOARD_DATA = {
    "marketTime": 1798750801,
    "news": [
     {
-     "title": "Ondas vs. AeroVironment: Which Drone Stock Is the Better Buy? - Nasdaq",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVmJSWTQ0MFVndFFVeDBLRWZha0hXQjdSN0ZZSWREemNVSm1uYVVjLVJxUk1POHZ5NlJUNVJROW1rUVVCX1ZVSHpacnVrc0ZUaC1Gakl3dlFJUDliM01TU2wyQ1ZDbExpTDc5a0pfVG5CY3I0Z1g2Ym9TZTdMUmVudFJnRmcwMjE1Mkxn?oc=5",
-     "pubDate": "Mon, 28 Dec 2026 11:46:00 GMT",
-     "source": "Nasdaq"
-    },
-    {
      "title": "ONDS Stock Rises Overnight: Retail Bulls Eye Return To Double-Digit Price As Q2 Results Loom - Stocktwits",
      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYk1EYXlSbGZlVy1DS0FuWkdIdGRTQlI2MElyV2F3LVVzQ2VweW0zYVVDRG95d0t1R0VSNTVXNWF6cmFzekw1Um1tWmg3UHNqT3YyWlR1NU8yV3huQXhHWWkwU0NVNEYyajFFcjBLdVE0VWIwRHVtMkcwTUx4OFVleDU5aGwxcXJFME9iOUNkLTl2MS1qd041NXl5eS1TamZuZ3d3R0JrbW5kWi13UGFYUHR6bkdOWDFaeVM1Y3ZKNXVpT3VJQmFKTFFONDBEbzYtRE5oZnJXTXNBdjJwUnJMejFMQWZvRHdLc05v?oc=5",
      "pubDate": "Fri, 01 Jan 2027 04:19:36 GMT",
      "source": "Stocktwits"
+    },
+    {
+     "title": "Ondas vs. AeroVironment: Which Drone Stock Is the Better Buy? - Nasdaq",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVmJSWTQ0MFVndFFVeDBLRWZha0hXQjdSN0ZZSWREemNVSm1uYVVjLVJxUk1POHZ5NlJUNVJROW1rUVVCX1ZVSHpacnVrc0ZUaC1Gakl3dlFJUDliM01TU2wyQ1ZDbExpTDc5a0pfVG5CY3I0Z1g2Ym9TZTdMUmVudFJnRmcwMjE1Mkxn?oc=5",
+     "pubDate": "Mon, 28 Dec 2026 11:46:00 GMT",
+     "source": "Nasdaq"
     },
     {
      "title": "Ondas Is Up 18% in a Week but Still Down 49% This Year After Winning a Counter-Drone Contract. Can ONDS Hit $6 by 2027? - 24/7 Wall St.",
@@ -959,7 +959,7 @@ window.DASHBOARD_DATA = {
     "price": 1263.37,
     "changePct": 0.0
    },
-   "relVol": 4.4,
+   "relVol": 4.2,
    "avgVolume": 137619,
    "symbol": "TDG",
    "name": "TransDigm",
@@ -1034,7 +1034,7 @@ window.DASHBOARD_DATA = {
     "price": 1.32,
     "changePct": 0.7
    },
-   "relVol": 2.8,
+   "relVol": 2.7,
    "avgVolume": 625421,
    "symbol": "KULR",
    "name": "KULR Technology",
@@ -1109,7 +1109,7 @@ window.DASHBOARD_DATA = {
     "price": 5.94,
     "changePct": -0.45
    },
-   "relVol": 2.6,
+   "relVol": 2.5,
    "avgVolume": 11258844,
    "symbol": "RDW",
    "name": "Redwire",
@@ -1259,7 +1259,7 @@ window.DASHBOARD_DATA = {
     "price": 337.59,
     "changePct": 0.0
    },
-   "relVol": 4.4,
+   "relVol": 4.3,
    "avgVolume": 160037,
    "symbol": "HEI",
    "name": "HEICO",
@@ -1334,7 +1334,7 @@ window.DASHBOARD_DATA = {
     "price": 79.66,
     "changePct": 0.0
    },
-   "relVol": 3.1,
+   "relVol": 3.0,
    "avgVolume": 870411,
    "symbol": "TXT",
    "name": "Textron",
@@ -1409,7 +1409,7 @@ window.DASHBOARD_DATA = {
     "price": 137.29,
     "changePct": 0.0
    },
-   "relVol": 3.2,
+   "relVol": 3.1,
    "avgVolume": 298780,
    "symbol": "OSK",
    "name": "Oshkosh",
@@ -1484,7 +1484,7 @@ window.DASHBOARD_DATA = {
     "price": 71.92,
     "changePct": 0.0
    },
-   "relVol": 4.5,
+   "relVol": 4.3,
    "avgVolume": 182399,
    "symbol": "ATRO",
    "name": "Astronics",
@@ -1559,7 +1559,7 @@ window.DASHBOARD_DATA = {
     "price": 37.17,
     "changePct": 0.0
    },
-   "relVol": 3.3,
+   "relVol": 3.2,
    "avgVolume": 540334,
    "symbol": "DRS",
    "name": "Leonardo DRS",
@@ -1634,7 +1634,7 @@ window.DASHBOARD_DATA = {
     "price": 423.08,
     "changePct": 0.0
    },
-   "relVol": 3.2,
+   "relVol": 3.1,
    "avgVolume": 647164,
    "symbol": "AXON",
    "name": "Axon Enterprise",
@@ -1709,7 +1709,7 @@ window.DASHBOARD_DATA = {
     "price": 3.36,
     "changePct": -0.1
    },
-   "relVol": 3.6,
+   "relVol": 3.4,
    "avgVolume": 17644546,
    "symbol": "JOBY",
    "name": "Joby Aviation",
@@ -1784,7 +1784,7 @@ window.DASHBOARD_DATA = {
     "price": 75.9,
     "changePct": 0.0
    },
-   "relVol": 3.9,
+   "relVol": 3.7,
    "avgVolume": 99111,
    "symbol": "VVX",
    "name": "V2X",
@@ -1859,7 +1859,7 @@ window.DASHBOARD_DATA = {
     "price": 109.92,
     "changePct": 0.0
    },
-   "relVol": 3.4,
+   "relVol": 3.2,
    "avgVolume": 838442,
    "symbol": "BAH",
    "name": "Booz Allen",
@@ -1934,7 +1934,7 @@ window.DASHBOARD_DATA = {
     "price": 158.25,
     "changePct": -0.46
    },
-   "relVol": 3.8,
+   "relVol": 3.7,
    "avgVolume": 4339771,
    "symbol": "BA",
    "name": "Boeing",
@@ -1984,7 +1984,7 @@ window.DASHBOARD_DATA = {
     "price": 319.66,
     "changePct": 0.0
    },
-   "relVol": 2.9,
+   "relVol": 2.8,
    "avgVolume": 185039,
    "symbol": "HII",
    "name": "Huntington Ingalls",
@@ -2059,7 +2059,7 @@ window.DASHBOARD_DATA = {
     "price": 719.45,
     "changePct": 0.0
    },
-   "relVol": 3.9,
+   "relVol": 3.7,
    "avgVolume": 151903,
    "symbol": "CACI",
    "name": "CACI Intl",
@@ -2109,7 +2109,7 @@ window.DASHBOARD_DATA = {
     "price": 136.9,
     "changePct": -0.51
    },
-   "relVol": 4.5,
+   "relVol": 4.4,
    "avgVolume": 451580,
    "symbol": "BWXT",
    "name": "BWX Technologies",
@@ -2159,7 +2159,7 @@ window.DASHBOARD_DATA = {
     "price": 31.51,
     "changePct": -0.91
    },
-   "relVol": 3.1,
+   "relVol": 3.0,
    "avgVolume": 2550661,
    "symbol": "KTOS",
    "name": "Kratos Defense",
@@ -2234,7 +2234,7 @@ window.DASHBOARD_DATA = {
     "price": 37.0,
     "changePct": -0.24
    },
-   "relVol": 3.2,
+   "relVol": 3.1,
    "avgVolume": 916803,
    "symbol": "KBR",
    "name": "KBR",
@@ -2284,7 +2284,7 @@ window.DASHBOARD_DATA = {
     "price": 209.18,
     "changePct": -0.65
    },
-   "relVol": 3.2,
+   "relVol": 3.1,
    "avgVolume": 12392868,
    "symbol": "PLTR",
    "name": "Palantir",
@@ -2359,7 +2359,7 @@ window.DASHBOARD_DATA = {
     "price": 127.34,
     "changePct": -0.02
    },
-   "relVol": 3.5,
+   "relVol": 3.4,
    "avgVolume": 701502,
    "symbol": "AVAV",
    "name": "AeroVironment",
@@ -2434,7 +2434,7 @@ window.DASHBOARD_DATA = {
     "price": 207.39,
     "changePct": -0.13
    },
-   "relVol": 4.3,
+   "relVol": 4.2,
    "avgVolume": 1871216,
    "symbol": "RTX",
    "name": "RTX Corp",
@@ -2509,7 +2509,7 @@ window.DASHBOARD_DATA = {
     "price": 586.22,
     "changePct": 0.0
    },
-   "relVol": 4.0,
+   "relVol": 3.9,
    "avgVolume": 268098,
    "symbol": "NOC",
    "name": "Northrop Grumman",
@@ -2584,7 +2584,7 @@ window.DASHBOARD_DATA = {
     "price": 54.28,
     "changePct": -1.99
    },
-   "relVol": 3.2,
+   "relVol": 3.0,
    "avgVolume": 499947,
    "symbol": "PSN",
    "name": "Parsons",
@@ -2659,7 +2659,7 @@ window.DASHBOARD_DATA = {
     "price": 628.47,
     "changePct": -0.06
    },
-   "relVol": 4.9,
+   "relVol": 4.7,
    "avgVolume": 427795,
    "symbol": "LMT",
    "name": "Lockheed Martin",
@@ -2734,7 +2734,7 @@ window.DASHBOARD_DATA = {
     "price": 140.02,
     "changePct": 0.0
    },
-   "relVol": 4.3,
+   "relVol": 4.1,
    "avgVolume": 365139,
    "symbol": "LDOS",
    "name": "Leidos",
@@ -2809,7 +2809,7 @@ window.DASHBOARD_DATA = {
     "price": 839.18,
     "changePct": 0.0
    },
-   "relVol": 1.9,
+   "relVol": 1.8,
    "avgVolume": 91792,
    "symbol": "ESLT",
    "name": "Elbit Systems",
@@ -2859,7 +2859,7 @@ window.DASHBOARD_DATA = {
     "price": 273.5,
     "changePct": 0.0
    },
-   "relVol": 5.0,
+   "relVol": 4.8,
    "avgVolume": 373404,
    "symbol": "LHX",
    "name": "L3Harris",
@@ -2909,7 +2909,7 @@ window.DASHBOARD_DATA = {
     "price": 380.81,
     "changePct": 0.0
    },
-   "relVol": 4.9,
+   "relVol": 4.8,
    "avgVolume": 442271,
    "symbol": "GD",
    "name": "General Dynamics",
@@ -2984,7 +2984,7 @@ window.DASHBOARD_DATA = {
     "price": 150.23,
     "changePct": 0.0
    },
-   "relVol": 4.2,
+   "relVol": 4.0,
    "avgVolume": 175955,
    "symbol": "SAIC",
    "name": "SAIC",
@@ -3059,7 +3059,7 @@ window.DASHBOARD_DATA = {
     "price": 86.4,
     "changePct": 0.0
    },
-   "relVol": 5.1,
+   "relVol": 5.0,
    "avgVolume": 227218,
    "symbol": "MRCY",
    "name": "Mercury Systems",
@@ -3136,7 +3136,7 @@ window.DASHBOARD_DATA = {
     "price": 2.21,
     "changePct": -0.45
    },
-   "relVol": 2.8,
+   "relVol": 2.7,
    "avgVolume": 8007278,
    "symbol": "RCAT",
    "name": "Red Cat Holdings",
@@ -3217,7 +3217,7 @@ window.DASHBOARD_DATA = {
     "price": 185.61,
     "changePct": 0.41
    },
-   "relVol": 4.8,
+   "relVol": 4.6,
    "avgVolume": 206997,
    "symbol": "VSEC",
    "name": "VSE Corp",
@@ -3298,7 +3298,7 @@ window.DASHBOARD_DATA = {
     "price": 11.26,
     "changePct": 0.0
    },
-   "relVol": 2.4,
+   "relVol": 2.3,
    "avgVolume": 2128048,
    "symbol": "UMAC",
    "name": "Unusual Machines",
@@ -3379,7 +3379,7 @@ window.DASHBOARD_DATA = {
     "price": 8.92,
     "changePct": -0.27
    },
-   "relVol": 3.1,
+   "relVol": 2.9,
    "avgVolume": 6090283,
    "symbol": "LUNR",
    "name": "Intuitive Machines",
@@ -3460,7 +3460,7 @@ window.DASHBOARD_DATA = {
     "price": 340.73,
     "changePct": -0.07
    },
-   "relVol": 4.6,
+   "relVol": 4.5,
    "avgVolume": 2013376,
    "symbol": "GE",
    "name": "GE Aerospace",
@@ -3541,7 +3541,7 @@ window.DASHBOARD_DATA = {
     "price": 239.44,
     "changePct": 0.0
    },
-   "relVol": 5.3,
+   "relVol": 5.1,
    "avgVolume": 725004,
    "symbol": "HWM",
    "name": "Howmet Aerospace",
@@ -3622,7 +3622,7 @@ window.DASHBOARD_DATA = {
     "price": 2.77,
     "changePct": 0.36
    },
-   "relVol": 3.7,
+   "relVol": 3.5,
    "avgVolume": 21067037,
    "symbol": "ACHR",
    "name": "Archer Aviation",
@@ -3703,7 +3703,7 @@ window.DASHBOARD_DATA = {
     "price": 51.65,
     "changePct": -0.58
    },
-   "relVol": 3.3,
+   "relVol": 3.1,
    "avgVolume": 10278066,
    "symbol": "RKLB",
    "name": "Rocket Lab",
@@ -3732,6 +3732,12 @@ window.DASHBOARD_DATA = {
      "source": "Yahoo Finance"
     },
     {
+     "title": "Rocket Lab Is Down 65% From Its May High. What Will It Take to Get Back to $150? - TIKR.com",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQanB3Nkd5dkV5NnIteklHTmFLQ015cEcxMVZaMVY4bGVlZzVHdWxKTG9ydzd1QW1kUTJGWHI0QkQ1WkxobjVJLXcxc3doc1NKSm0wRmgyUm9FclNUc2ZGX0lPWEp5WW1DYXIxYjRuZGJXUVlfOFF0bE9nb01JaUpKM1dJcEpGYmxaZlhwLUVRemdQNzJiV2dXZjN5bkV2WVJOZmtIT3Q1TXFYY2JBMmZDQ3gzUjBJdw?oc=5",
+     "pubDate": "Wed, 30 Dec 2026 22:19:39 GMT",
+     "source": "TIKR.com"
+    },
+    {
      "title": "Rocket Lab\u2019s Real Risk Is The Price You Pay - Trefis",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc1RYcWx1a0hRemtwZUZrMUExRHZIM1l6N19NYUFoMWxEdE9sVXZpNktUY1VlNnd3djhzaHNaQ1R2WndlT3k0TzNKeUVCLVI2Nk0xeUxSanBNVllwdUFJblo1R3U3WkRKM2NPaGl6Yk00c1Vld0dnc0lISUdtUnhJMVM2ZXRjQ3Q3eGNlRWJiMDZDSHZsV2pmdUR1bUhTRHpKZVMySGdjcw?oc=5",
      "pubDate": "Tue, 29 Dec 2026 13:32:21 GMT",
@@ -3742,12 +3748,6 @@ window.DASHBOARD_DATA = {
      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb09BRHF5VURfaVhQYTM2RmIzVjB6UkpuRGF4blZyLW95NzlocFk5TWxqRXd6QjZzQVgzYm5mT2tyNG4xTEpIcVhfWkV0UTZqeGJKTk1YMVdVTE9HSmFIVzdldlJBTERvV2hmbHBHMHYwLVZDRkotb19sX29OWTQycFpLNm12VkVKWkVNQWFTTTZSTng0eTJGRkpPcTR2d25GVXJJcQ?oc=5",
      "pubDate": "Tue, 29 Dec 2026 14:40:58 GMT",
      "source": "Benzinga"
-    },
-    {
-     "title": "$10,000 Invested in Rocket Lab Stock the Day SpaceX Went Public Is Worth This Much Today - Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdXN4SFNTdjJoNE42NjEzbTZCZldmand3MUNxZWRqcnhHalVUUGdRUWI1TzlJZF9OWmtGN3cyYWFyZUs5OERaU2J6MnhaTWFNQzZJNVpscHhhaHlSVWdrTUFMeFI4Qk1BUElZdWtGYVFZeWljNy1SYTR1b3J2dmxqanJpU2d2eklEUjV6Ym54S1lNalhMOVE?oc=5",
-     "pubDate": "Thu, 31 Dec 2026 12:15:02 GMT",
-     "source": "Yahoo Finance"
     }
    ]
   },
@@ -3784,7 +3784,7 @@ window.DASHBOARD_DATA = {
     "price": 4.81,
     "changePct": -0.41
    },
-   "relVol": 2.2,
+   "relVol": 2.1,
    "avgVolume": 43120142,
    "symbol": "ONDS",
    "name": "Ondas Holdings",
@@ -3801,16 +3801,16 @@ window.DASHBOARD_DATA = {
    "marketTime": 1798750801,
    "news": [
     {
-     "title": "Ondas vs. AeroVironment: Which Drone Stock Is the Better Buy? - Nasdaq",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVmJSWTQ0MFVndFFVeDBLRWZha0hXQjdSN0ZZSWREemNVSm1uYVVjLVJxUk1POHZ5NlJUNVJROW1rUVVCX1ZVSHpacnVrc0ZUaC1Gakl3dlFJUDliM01TU2wyQ1ZDbExpTDc5a0pfVG5CY3I0Z1g2Ym9TZTdMUmVudFJnRmcwMjE1Mkxn?oc=5",
-     "pubDate": "Mon, 28 Dec 2026 11:46:00 GMT",
-     "source": "Nasdaq"
-    },
-    {
      "title": "ONDS Stock Rises Overnight: Retail Bulls Eye Return To Double-Digit Price As Q2 Results Loom - Stocktwits",
      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYk1EYXlSbGZlVy1DS0FuWkdIdGRTQlI2MElyV2F3LVVzQ2VweW0zYVVDRG95d0t1R0VSNTVXNWF6cmFzekw1Um1tWmg3UHNqT3YyWlR1NU8yV3huQXhHWWkwU0NVNEYyajFFcjBLdVE0VWIwRHVtMkcwTUx4OFVleDU5aGwxcXJFME9iOUNkLTl2MS1qd041NXl5eS1TamZuZ3d3R0JrbW5kWi13UGFYUHR6bkdOWDFaeVM1Y3ZKNXVpT3VJQmFKTFFONDBEbzYtRE5oZnJXTXNBdjJwUnJMejFMQWZvRHdLc05v?oc=5",
      "pubDate": "Fri, 01 Jan 2027 04:19:36 GMT",
      "source": "Stocktwits"
+    },
+    {
+     "title": "Ondas vs. AeroVironment: Which Drone Stock Is the Better Buy? - Nasdaq",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVmJSWTQ0MFVndFFVeDBLRWZha0hXQjdSN0ZZSWREemNVSm1uYVVjLVJxUk1POHZ5NlJUNVJROW1rUVVCX1ZVSHpacnVrc0ZUaC1Gakl3dlFJUDliM01TU2wyQ1ZDbExpTDc5a0pfVG5CY3I0Z1g2Ym9TZTdMUmVudFJnRmcwMjE1Mkxn?oc=5",
+     "pubDate": "Mon, 28 Dec 2026 11:46:00 GMT",
+     "source": "Nasdaq"
     },
     {
      "title": "Ondas Is Up 18% in a Week but Still Down 49% This Year After Winning a Counter-Drone Contract. Can ONDS Hit $6 by 2027? - 24/7 Wall St.",
@@ -3843,7 +3843,7 @@ window.DASHBOARD_DATA = {
   {
    "title": "What will shape global politics and conflicts in 2027? - DW.com",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPR2pQU0ZFbUFXMjRhWHNBSlRzcHFSMUdVcV83Q2xSenk2a1Y1c2pxdThGTndUazF4bGZjV0RLRnJaYUJBeUdVRkx5ZmltLVVkVzVGNk9yblk0akdiSm0tUDZwN2FyeDF4djRnNzN2c2VsaGV3cmVuUFpOaWxteHpFb1plT2xoVko4eWFfZW5GWVNqQkNC?oc=5",
-   "pubDate": "Fri, 01 Jan 2027 13:08:05 GMT",
+   "pubDate": "Fri, 01 Jan 2027 13:55:01 GMT",
    "source": "DW.com"
   },
   {
