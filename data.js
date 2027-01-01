@@ -1,5 +1,5 @@
 window.DASHBOARD_DATA = {
- "generatedAt": "2027-01-01T17:18:15.568420+00:00",
+ "generatedAt": "2027-01-01T17:24:06.495400+00:00",
  "threshold": 3.0,
  "verticalOrder": [
   "Prime Contractors",
@@ -230,7 +230,7 @@ window.DASHBOARD_DATA = {
     "price": 2.21,
     "changePct": -0.45
    },
-   "relVol": 2.5,
+   "relVol": 2.4,
    "avgVolume": 8007278,
    "symbol": "RCAT",
    "name": "Red Cat Holdings",
@@ -311,7 +311,7 @@ window.DASHBOARD_DATA = {
     "price": 185.61,
     "changePct": 0.41
    },
-   "relVol": 4.3,
+   "relVol": 4.1,
    "avgVolume": 206997,
    "symbol": "VSEC",
    "name": "VSE Corp",
@@ -392,7 +392,7 @@ window.DASHBOARD_DATA = {
     "price": 11.26,
     "changePct": 0.0
    },
-   "relVol": 2.2,
+   "relVol": 2.1,
    "avgVolume": 2128048,
    "symbol": "UMAC",
    "name": "Unusual Machines",
@@ -554,7 +554,7 @@ window.DASHBOARD_DATA = {
     "price": 340.73,
     "changePct": -0.07
    },
-   "relVol": 4.1,
+   "relVol": 4.0,
    "avgVolume": 2013376,
    "symbol": "GE",
    "name": "GE Aerospace",
@@ -635,7 +635,7 @@ window.DASHBOARD_DATA = {
     "price": 239.44,
     "changePct": 0.0
    },
-   "relVol": 4.7,
+   "relVol": 4.6,
    "avgVolume": 725004,
    "symbol": "HWM",
    "name": "Howmet Aerospace",
@@ -651,12 +651,6 @@ window.DASHBOARD_DATA = {
    "fiftyTwoWeekLow": 183.52,
    "marketTime": 1798750973,
    "news": [
-    {
-     "title": "Howmet Aerospace Inc. stock underperforms Thursday when compared to competitors - MarketWatch",
-     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcS0takh1WTY0WnJVRHE1d1hqeVVIUDBLUlltNWpHakFQNUdPR05HdDdzNDlPM1NISURJUnJHU25fVFdzUDVFSndUU2Y1YnNmWlFGZzJZSnFJR09uRm5UVFdYR1ZWSkZBNFpFZko3WWxiZHdRM1VmVzVWTU5zSnA1RFJpR2p3NDR2RGVLWW1SazkyQXJ2OEk3Y0NyN3BsOXZSTmJUT3dGZ19saE82LTByaVBrYjVSQVg5blZ4YUxQakdsZGllcnM0bXJfb3o4X2Qtcm5qYUhwMnoycXQ4YXJ5N1E2Z1Jxa2t5N09WTA?oc=5",
-     "pubDate": "Thu, 31 Dec 2026 21:39:00 GMT",
-     "source": "MarketWatch"
-    },
     {
      "title": "Howmet Aerospace Inc (48Z.DU) stock price, news, quote and history - Yahoo Finance UK",
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xNTZzSHFWcTR0SWw1aG4yTXdLRGJZWmxwUFp2X2JtbEVVNDQxX2xuSVpqVEZ2TlREQWJZRjhXWFNBaHdnQVU3U3VMTV93MW1SblF4ODRzbWtlV1FqZVM5MmMwVQ?oc=5",
@@ -680,6 +674,12 @@ window.DASHBOARD_DATA = {
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY2treTBaZHRNRFM1Nm8wdW1sckpST1NKd253bDJkZ2JUcXFwX01QOGU2YUh1TTNRVTE5RkdNSWtpeHRXblk2RExqclRKc2pnSVlydS11Z05GY2RVRVYwcnpxVU9rZVYxd2tTT1EwNm1rbjVQMzRsUERHQ1RDeGk4RnRoTG5VQk80VWc2RTQ3NnlWWk1aRkU0bHFxNXMzLWpVQ0E?oc=5",
      "pubDate": "Fri, 11 Dec 2026 08:00:00 GMT",
      "source": "Quantisnow"
+    },
+    {
+     "title": "Howmet's Capital Distribution Strategy: Can It Sustain Higher Payouts? - TradingView",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMk81QTlwaDFRbjJ2SjZWREZjR2pScmZFWkVzckMweG5Ca0lYSDQwcXhyVlVGQTE0dmd2Q1BfT09nZWViWXl1OWg1Y1BzT21CSE1SbGxWcjBFcko2R04tUlpPaXg3ZnpqTWRabmpndkYwVzZwRjJ4NHR3bmhQcjZ0VU53RlFLbzdsX0tHdUtqM2pMRG9XU3ktVktreWJ5QXZFU3pHN2UtaFAxd2NPUUtlTmNCSDltTFVMZWJ3aUt3OFg2dw?oc=5",
+     "pubDate": "Thu, 31 Dec 2026 13:51:00 GMT",
+     "source": "TradingView"
     }
    ]
   },
@@ -716,7 +716,7 @@ window.DASHBOARD_DATA = {
     "price": 2.77,
     "changePct": 0.36
    },
-   "relVol": 3.3,
+   "relVol": 3.2,
    "avgVolume": 21067037,
    "symbol": "ACHR",
    "name": "Archer Aviation",
@@ -797,7 +797,7 @@ window.DASHBOARD_DATA = {
     "price": 51.65,
     "changePct": -0.58
    },
-   "relVol": 2.9,
+   "relVol": 2.8,
    "avgVolume": 10278066,
    "symbol": "RKLB",
    "name": "Rocket Lab",
@@ -895,16 +895,16 @@ window.DASHBOARD_DATA = {
    "marketTime": 1798750801,
    "news": [
     {
-     "title": "ONDS Stock Rises Overnight: Retail Bulls Eye Return To Double-Digit Price As Q2 Results Loom - Stocktwits",
-     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYk1EYXlSbGZlVy1DS0FuWkdIdGRTQlI2MElyV2F3LVVzQ2VweW0zYVVDRG95d0t1R0VSNTVXNWF6cmFzekw1Um1tWmg3UHNqT3YyWlR1NU8yV3huQXhHWWkwU0NVNEYyajFFcjBLdVE0VWIwRHVtMkcwTUx4OFVleDU5aGwxcXJFME9iOUNkLTl2MS1qd041NXl5eS1TamZuZ3d3R0JrbW5kWi13UGFYUHR6bkdOWDFaeVM1Y3ZKNXVpT3VJQmFKTFFONDBEbzYtRE5oZnJXTXNBdjJwUnJMejFMQWZvRHdLc05v?oc=5",
-     "pubDate": "Fri, 01 Jan 2027 04:19:36 GMT",
-     "source": "Stocktwits"
-    },
-    {
      "title": "Ondas vs. AeroVironment: Which Drone Stock Is the Better Buy? - Nasdaq",
      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVmJSWTQ0MFVndFFVeDBLRWZha0hXQjdSN0ZZSWREemNVSm1uYVVjLVJxUk1POHZ5NlJUNVJROW1rUVVCX1ZVSHpacnVrc0ZUaC1Gakl3dlFJUDliM01TU2wyQ1ZDbExpTDc5a0pfVG5CY3I0Z1g2Ym9TZTdMUmVudFJnRmcwMjE1Mkxn?oc=5",
      "pubDate": "Mon, 28 Dec 2026 11:46:00 GMT",
      "source": "Nasdaq"
+    },
+    {
+     "title": "ONDS Stock Rises Overnight: Retail Bulls Eye Return To Double-Digit Price As Q2 Results Loom - Stocktwits",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYk1EYXlSbGZlVy1DS0FuWkdIdGRTQlI2MElyV2F3LVVzQ2VweW0zYVVDRG95d0t1R0VSNTVXNWF6cmFzekw1Um1tWmg3UHNqT3YyWlR1NU8yV3huQXhHWWkwU0NVNEYyajFFcjBLdVE0VWIwRHVtMkcwTUx4OFVleDU5aGwxcXJFME9iOUNkLTl2MS1qd041NXl5eS1TamZuZ3d3R0JrbW5kWi13UGFYUHR6bkdOWDFaeVM1Y3ZKNXVpT3VJQmFKTFFONDBEbzYtRE5oZnJXTXNBdjJwUnJMejFMQWZvRHdLc05v?oc=5",
+     "pubDate": "Fri, 01 Jan 2027 04:19:36 GMT",
+     "source": "Stocktwits"
     },
     {
      "title": "Ondas Is Up 18% in a Week but Still Down 49% This Year After Winning a Counter-Drone Contract. Can ONDS Hit $6 by 2027? - 24/7 Wall St.",
@@ -959,7 +959,7 @@ window.DASHBOARD_DATA = {
     "price": 1263.37,
     "changePct": 0.0
    },
-   "relVol": 3.9,
+   "relVol": 3.8,
    "avgVolume": 137619,
    "symbol": "TDG",
    "name": "TransDigm",
@@ -1034,7 +1034,7 @@ window.DASHBOARD_DATA = {
     "price": 1.32,
     "changePct": 0.7
    },
-   "relVol": 2.5,
+   "relVol": 2.4,
    "avgVolume": 625421,
    "symbol": "KULR",
    "name": "KULR Technology",
@@ -1109,7 +1109,7 @@ window.DASHBOARD_DATA = {
     "price": 5.94,
     "changePct": -0.45
    },
-   "relVol": 2.3,
+   "relVol": 2.2,
    "avgVolume": 11258844,
    "symbol": "RDW",
    "name": "Redwire",
@@ -1184,7 +1184,7 @@ window.DASHBOARD_DATA = {
     "price": 493.68,
     "changePct": 0.0
    },
-   "relVol": 2.7,
+   "relVol": 2.6,
    "avgVolume": 149401,
    "symbol": "CW",
    "name": "Curtiss-Wright",
@@ -1259,7 +1259,7 @@ window.DASHBOARD_DATA = {
     "price": 337.59,
     "changePct": 0.0
    },
-   "relVol": 3.9,
+   "relVol": 3.8,
    "avgVolume": 160037,
    "symbol": "HEI",
    "name": "HEICO",
@@ -1334,7 +1334,7 @@ window.DASHBOARD_DATA = {
     "price": 79.66,
     "changePct": 0.0
    },
-   "relVol": 2.8,
+   "relVol": 2.7,
    "avgVolume": 870411,
    "symbol": "TXT",
    "name": "Textron",
@@ -1409,7 +1409,7 @@ window.DASHBOARD_DATA = {
     "price": 137.29,
     "changePct": 0.0
    },
-   "relVol": 2.9,
+   "relVol": 2.8,
    "avgVolume": 298780,
    "symbol": "OSK",
    "name": "Oshkosh",
@@ -1484,7 +1484,7 @@ window.DASHBOARD_DATA = {
     "price": 71.92,
     "changePct": 0.0
    },
-   "relVol": 4.0,
+   "relVol": 3.8,
    "avgVolume": 182399,
    "symbol": "ATRO",
    "name": "Astronics",
@@ -1559,7 +1559,7 @@ window.DASHBOARD_DATA = {
     "price": 37.17,
     "changePct": 0.0
    },
-   "relVol": 2.9,
+   "relVol": 2.8,
    "avgVolume": 540334,
    "symbol": "DRS",
    "name": "Leonardo DRS",
@@ -1634,7 +1634,7 @@ window.DASHBOARD_DATA = {
     "price": 423.08,
     "changePct": 0.0
    },
-   "relVol": 2.8,
+   "relVol": 2.7,
    "avgVolume": 647164,
    "symbol": "AXON",
    "name": "Axon Enterprise",
@@ -1709,7 +1709,7 @@ window.DASHBOARD_DATA = {
     "price": 3.36,
     "changePct": -0.1
    },
-   "relVol": 3.2,
+   "relVol": 3.1,
    "avgVolume": 17644546,
    "symbol": "JOBY",
    "name": "Joby Aviation",
@@ -1784,7 +1784,7 @@ window.DASHBOARD_DATA = {
     "price": 75.9,
     "changePct": 0.0
    },
-   "relVol": 3.5,
+   "relVol": 3.4,
    "avgVolume": 99111,
    "symbol": "VVX",
    "name": "V2X",
@@ -1859,7 +1859,7 @@ window.DASHBOARD_DATA = {
     "price": 109.92,
     "changePct": 0.0
    },
-   "relVol": 3.0,
+   "relVol": 2.9,
    "avgVolume": 838442,
    "symbol": "BAH",
    "name": "Booz Allen",
@@ -1934,7 +1934,7 @@ window.DASHBOARD_DATA = {
     "price": 158.25,
     "changePct": -0.46
    },
-   "relVol": 3.4,
+   "relVol": 3.3,
    "avgVolume": 4339771,
    "symbol": "BA",
    "name": "Boeing",
@@ -1984,7 +1984,7 @@ window.DASHBOARD_DATA = {
     "price": 319.66,
     "changePct": 0.0
    },
-   "relVol": 2.6,
+   "relVol": 2.5,
    "avgVolume": 185039,
    "symbol": "HII",
    "name": "Huntington Ingalls",
@@ -2059,7 +2059,7 @@ window.DASHBOARD_DATA = {
     "price": 719.45,
     "changePct": 0.0
    },
-   "relVol": 3.5,
+   "relVol": 3.4,
    "avgVolume": 151903,
    "symbol": "CACI",
    "name": "CACI Intl",
@@ -2109,7 +2109,7 @@ window.DASHBOARD_DATA = {
     "price": 136.9,
     "changePct": -0.51
    },
-   "relVol": 4.0,
+   "relVol": 3.9,
    "avgVolume": 451580,
    "symbol": "BWXT",
    "name": "BWX Technologies",
@@ -2159,7 +2159,7 @@ window.DASHBOARD_DATA = {
     "price": 31.51,
     "changePct": -0.91
    },
-   "relVol": 2.7,
+   "relVol": 2.6,
    "avgVolume": 2550661,
    "symbol": "KTOS",
    "name": "Kratos Defense",
@@ -2234,7 +2234,7 @@ window.DASHBOARD_DATA = {
     "price": 37.0,
     "changePct": -0.24
    },
-   "relVol": 2.9,
+   "relVol": 2.8,
    "avgVolume": 916803,
    "symbol": "KBR",
    "name": "KBR",
@@ -2284,7 +2284,7 @@ window.DASHBOARD_DATA = {
     "price": 209.18,
     "changePct": -0.65
    },
-   "relVol": 2.8,
+   "relVol": 2.7,
    "avgVolume": 12392868,
    "symbol": "PLTR",
    "name": "Palantir",
@@ -2359,7 +2359,7 @@ window.DASHBOARD_DATA = {
     "price": 127.34,
     "changePct": -0.02
    },
-   "relVol": 3.2,
+   "relVol": 3.0,
    "avgVolume": 701502,
    "symbol": "AVAV",
    "name": "AeroVironment",
@@ -2434,7 +2434,7 @@ window.DASHBOARD_DATA = {
     "price": 207.39,
     "changePct": -0.13
    },
-   "relVol": 3.8,
+   "relVol": 3.7,
    "avgVolume": 1871216,
    "symbol": "RTX",
    "name": "RTX Corp",
@@ -2509,7 +2509,7 @@ window.DASHBOARD_DATA = {
     "price": 586.22,
     "changePct": 0.0
    },
-   "relVol": 3.6,
+   "relVol": 3.4,
    "avgVolume": 268098,
    "symbol": "NOC",
    "name": "Northrop Grumman",
@@ -2584,7 +2584,7 @@ window.DASHBOARD_DATA = {
     "price": 54.28,
     "changePct": -1.99
    },
-   "relVol": 2.8,
+   "relVol": 2.7,
    "avgVolume": 499947,
    "symbol": "PSN",
    "name": "Parsons",
@@ -2659,7 +2659,7 @@ window.DASHBOARD_DATA = {
     "price": 628.47,
     "changePct": -0.06
    },
-   "relVol": 4.4,
+   "relVol": 4.2,
    "avgVolume": 427795,
    "symbol": "LMT",
    "name": "Lockheed Martin",
@@ -2734,7 +2734,7 @@ window.DASHBOARD_DATA = {
     "price": 140.02,
     "changePct": 0.0
    },
-   "relVol": 3.8,
+   "relVol": 3.7,
    "avgVolume": 365139,
    "symbol": "LDOS",
    "name": "Leidos",
@@ -2809,7 +2809,7 @@ window.DASHBOARD_DATA = {
     "price": 839.18,
     "changePct": 0.0
    },
-   "relVol": 1.7,
+   "relVol": 1.6,
    "avgVolume": 91792,
    "symbol": "ESLT",
    "name": "Elbit Systems",
@@ -2859,7 +2859,7 @@ window.DASHBOARD_DATA = {
     "price": 273.5,
     "changePct": 0.0
    },
-   "relVol": 4.5,
+   "relVol": 4.3,
    "avgVolume": 373404,
    "symbol": "LHX",
    "name": "L3Harris",
@@ -2909,7 +2909,7 @@ window.DASHBOARD_DATA = {
     "price": 380.81,
     "changePct": 0.0
    },
-   "relVol": 4.4,
+   "relVol": 4.2,
    "avgVolume": 442271,
    "symbol": "GD",
    "name": "General Dynamics",
@@ -2984,7 +2984,7 @@ window.DASHBOARD_DATA = {
     "price": 150.23,
     "changePct": 0.0
    },
-   "relVol": 3.7,
+   "relVol": 3.6,
    "avgVolume": 175955,
    "symbol": "SAIC",
    "name": "SAIC",
@@ -3059,7 +3059,7 @@ window.DASHBOARD_DATA = {
     "price": 86.4,
     "changePct": 0.0
    },
-   "relVol": 4.6,
+   "relVol": 4.4,
    "avgVolume": 227218,
    "symbol": "MRCY",
    "name": "Mercury Systems",
@@ -3136,7 +3136,7 @@ window.DASHBOARD_DATA = {
     "price": 2.21,
     "changePct": -0.45
    },
-   "relVol": 2.5,
+   "relVol": 2.4,
    "avgVolume": 8007278,
    "symbol": "RCAT",
    "name": "Red Cat Holdings",
@@ -3217,7 +3217,7 @@ window.DASHBOARD_DATA = {
     "price": 185.61,
     "changePct": 0.41
    },
-   "relVol": 4.3,
+   "relVol": 4.1,
    "avgVolume": 206997,
    "symbol": "VSEC",
    "name": "VSE Corp",
@@ -3298,7 +3298,7 @@ window.DASHBOARD_DATA = {
     "price": 11.26,
     "changePct": 0.0
    },
-   "relVol": 2.2,
+   "relVol": 2.1,
    "avgVolume": 2128048,
    "symbol": "UMAC",
    "name": "Unusual Machines",
@@ -3460,7 +3460,7 @@ window.DASHBOARD_DATA = {
     "price": 340.73,
     "changePct": -0.07
    },
-   "relVol": 4.1,
+   "relVol": 4.0,
    "avgVolume": 2013376,
    "symbol": "GE",
    "name": "GE Aerospace",
@@ -3541,7 +3541,7 @@ window.DASHBOARD_DATA = {
     "price": 239.44,
     "changePct": 0.0
    },
-   "relVol": 4.7,
+   "relVol": 4.6,
    "avgVolume": 725004,
    "symbol": "HWM",
    "name": "Howmet Aerospace",
@@ -3557,12 +3557,6 @@ window.DASHBOARD_DATA = {
    "fiftyTwoWeekLow": 183.52,
    "marketTime": 1798750973,
    "news": [
-    {
-     "title": "Howmet Aerospace Inc. stock underperforms Thursday when compared to competitors - MarketWatch",
-     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcS0takh1WTY0WnJVRHE1d1hqeVVIUDBLUlltNWpHakFQNUdPR05HdDdzNDlPM1NISURJUnJHU25fVFdzUDVFSndUU2Y1YnNmWlFGZzJZSnFJR09uRm5UVFdYR1ZWSkZBNFpFZko3WWxiZHdRM1VmVzVWTU5zSnA1RFJpR2p3NDR2RGVLWW1SazkyQXJ2OEk3Y0NyN3BsOXZSTmJUT3dGZ19saE82LTByaVBrYjVSQVg5blZ4YUxQakdsZGllcnM0bXJfb3o4X2Qtcm5qYUhwMnoycXQ4YXJ5N1E2Z1Jxa2t5N09WTA?oc=5",
-     "pubDate": "Thu, 31 Dec 2026 21:39:00 GMT",
-     "source": "MarketWatch"
-    },
     {
      "title": "Howmet Aerospace Inc (48Z.DU) stock price, news, quote and history - Yahoo Finance UK",
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xNTZzSHFWcTR0SWw1aG4yTXdLRGJZWmxwUFp2X2JtbEVVNDQxX2xuSVpqVEZ2TlREQWJZRjhXWFNBaHdnQVU3U3VMTV93MW1SblF4ODRzbWtlV1FqZVM5MmMwVQ?oc=5",
@@ -3586,6 +3580,12 @@ window.DASHBOARD_DATA = {
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY2treTBaZHRNRFM1Nm8wdW1sckpST1NKd253bDJkZ2JUcXFwX01QOGU2YUh1TTNRVTE5RkdNSWtpeHRXblk2RExqclRKc2pnSVlydS11Z05GY2RVRVYwcnpxVU9rZVYxd2tTT1EwNm1rbjVQMzRsUERHQ1RDeGk4RnRoTG5VQk80VWc2RTQ3NnlWWk1aRkU0bHFxNXMzLWpVQ0E?oc=5",
      "pubDate": "Fri, 11 Dec 2026 08:00:00 GMT",
      "source": "Quantisnow"
+    },
+    {
+     "title": "Howmet's Capital Distribution Strategy: Can It Sustain Higher Payouts? - TradingView",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMk81QTlwaDFRbjJ2SjZWREZjR2pScmZFWkVzckMweG5Ca0lYSDQwcXhyVlVGQTE0dmd2Q1BfT09nZWViWXl1OWg1Y1BzT21CSE1SbGxWcjBFcko2R04tUlpPaXg3ZnpqTWRabmpndkYwVzZwRjJ4NHR3bmhQcjZ0VU53RlFLbzdsX0tHdUtqM2pMRG9XU3ktVktreWJ5QXZFU3pHN2UtaFAxd2NPUUtlTmNCSDltTFVMZWJ3aUt3OFg2dw?oc=5",
+     "pubDate": "Thu, 31 Dec 2026 13:51:00 GMT",
+     "source": "TradingView"
     }
    ]
   },
@@ -3622,7 +3622,7 @@ window.DASHBOARD_DATA = {
     "price": 2.77,
     "changePct": 0.36
    },
-   "relVol": 3.3,
+   "relVol": 3.2,
    "avgVolume": 21067037,
    "symbol": "ACHR",
    "name": "Archer Aviation",
@@ -3703,7 +3703,7 @@ window.DASHBOARD_DATA = {
     "price": 51.65,
     "changePct": -0.58
    },
-   "relVol": 2.9,
+   "relVol": 2.8,
    "avgVolume": 10278066,
    "symbol": "RKLB",
    "name": "Rocket Lab",
@@ -3801,16 +3801,16 @@ window.DASHBOARD_DATA = {
    "marketTime": 1798750801,
    "news": [
     {
-     "title": "ONDS Stock Rises Overnight: Retail Bulls Eye Return To Double-Digit Price As Q2 Results Loom - Stocktwits",
-     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYk1EYXlSbGZlVy1DS0FuWkdIdGRTQlI2MElyV2F3LVVzQ2VweW0zYVVDRG95d0t1R0VSNTVXNWF6cmFzekw1Um1tWmg3UHNqT3YyWlR1NU8yV3huQXhHWWkwU0NVNEYyajFFcjBLdVE0VWIwRHVtMkcwTUx4OFVleDU5aGwxcXJFME9iOUNkLTl2MS1qd041NXl5eS1TamZuZ3d3R0JrbW5kWi13UGFYUHR6bkdOWDFaeVM1Y3ZKNXVpT3VJQmFKTFFONDBEbzYtRE5oZnJXTXNBdjJwUnJMejFMQWZvRHdLc05v?oc=5",
-     "pubDate": "Fri, 01 Jan 2027 04:19:36 GMT",
-     "source": "Stocktwits"
-    },
-    {
      "title": "Ondas vs. AeroVironment: Which Drone Stock Is the Better Buy? - Nasdaq",
      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVmJSWTQ0MFVndFFVeDBLRWZha0hXQjdSN0ZZSWREemNVSm1uYVVjLVJxUk1POHZ5NlJUNVJROW1rUVVCX1ZVSHpacnVrc0ZUaC1Gakl3dlFJUDliM01TU2wyQ1ZDbExpTDc5a0pfVG5CY3I0Z1g2Ym9TZTdMUmVudFJnRmcwMjE1Mkxn?oc=5",
      "pubDate": "Mon, 28 Dec 2026 11:46:00 GMT",
      "source": "Nasdaq"
+    },
+    {
+     "title": "ONDS Stock Rises Overnight: Retail Bulls Eye Return To Double-Digit Price As Q2 Results Loom - Stocktwits",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYk1EYXlSbGZlVy1DS0FuWkdIdGRTQlI2MElyV2F3LVVzQ2VweW0zYVVDRG95d0t1R0VSNTVXNWF6cmFzekw1Um1tWmg3UHNqT3YyWlR1NU8yV3huQXhHWWkwU0NVNEYyajFFcjBLdVE0VWIwRHVtMkcwTUx4OFVleDU5aGwxcXJFME9iOUNkLTl2MS1qd041NXl5eS1TamZuZ3d3R0JrbW5kWi13UGFYUHR6bkdOWDFaeVM1Y3ZKNXVpT3VJQmFKTFFONDBEbzYtRE5oZnJXTXNBdjJwUnJMejFMQWZvRHdLc05v?oc=5",
+     "pubDate": "Fri, 01 Jan 2027 04:19:36 GMT",
+     "source": "Stocktwits"
     },
     {
      "title": "Ondas Is Up 18% in a Week but Still Down 49% This Year After Winning a Counter-Drone Contract. Can ONDS Hit $6 by 2027? - 24/7 Wall St.",
@@ -4025,10 +4025,10 @@ window.DASHBOARD_DATA = {
    "source": "\uc7ac\uacbd\uc77c\ubcf4"
   },
   {
-   "title": "It\u2019s Time for Another Aegis Moment | Proceedings Proceedings - January 2027 Vol. 153/1/1,487 - U.S. Naval Institute",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRGc3Q08xcnNmZXY4SHlOYmxKYWljMWpFQVFxLVZIS2tIS1cyZ1JFNk10MFFYT1J2dVV2ZzdYa0xtVjZsV3BQMUtpMHd0ZjBCY3JzRHlSQ1l0NjFrUXpYUVZxczhnX0VTNHhIZkNnbWpPdXk5ZDZIdnhUSHNwSm9FakdkNnFXZmtxbjQ3SVlB?oc=5",
-   "pubDate": "Fri, 01 Jan 2027 00:05:21 GMT",
-   "source": "U.S. Naval Institute"
+   "title": "US intel agencies brief Congress but provide no evidence Cuba was planning an imminent attack - Ottumwa Courier",
+   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOcVFuSlBYVG93YWJGeU9YOW15Z1N1VlVBWkNDWGsyUlZEaXZxbF8xUlZfNnE5U0RfcTQxR21NQnhMRkRXYm5rVVhmcWhUUTRrWnVBdS1NLUI3ZHBJVXVjRHR1c2oyTmU4UlpDamNSWWpIRGF1R3otLWxHWG4zR1lVam51RV9JVjkxc0JybHBYeXRHTzRnWk1sbFZOR1BzQ3prMjB2YWhlQ3hmMkhraVBNd0picFh4dFBSendNTnN3akU1T3M1bS0waV9iMlo2dWxxeXJVai1YWFphUXM4ZHdQWGt6d0FETllCeDg0VnR4VUVEMGNGMVdjTHg4NFpqblQzSS1wc210dGZYbGVJQjUzcWRaLURUNWFaekRGbWpB?oc=5",
+   "pubDate": "Fri, 01 Jan 2027 17:10:46 GMT",
+   "source": "Ottumwa Courier"
   }
  ],
  "industrialsNews": [
@@ -4131,28 +4131,28 @@ window.DASHBOARD_DATA = {
    "source": "Military Times"
   },
   {
-   "title": "US Navy awards Conrad Shipyard $157.6M for two berthing barges - MLQ.ai",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSHFEU04tTkJRaThqUVE1eUhfVDJFcmUySjBlQ2lmWnBxMndSeVVQbXowRnhQWGtmWjlicEtkRm1nSTQwUWprMlRkOXNqdC01bG8xQU1MZUtRYjhKMmxfM2RWMmxKb2dseTR6UXd4c2p2OEswSmVZUXBRd0FIV0hEYUc1MUdRSkJl?oc=5",
-   "pubDate": "Fri, 01 Jan 2027 15:24:20 GMT",
-   "source": "MLQ.ai"
-  },
-  {
    "title": "U.S. Army sets up $150M for WWII-era ammunition plant in Virginia - The Defence Blog",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRmdncTNVVGJhOHFZajBXdmNMcnB1Z1hXZ0JkTE8zU1BoUl9lb0JwVEppSHZ2bkNndHNGeGxzUEhma212NzZlbXZhOHpPLUNmODFXOGdVTVVfRUNIUGxabXRmbTFwVHFsbDNOSHc0RmQ5YXdVeDRaVk9BS1ozY2pPM0tVUF8weHZSbndOWGt5Y0U5LUnSAecCQVVfeXFMUEotdDBGb05wdnhrQ0M5cE9IV1o4UGJ2VnJ6VGNUeXhXb2lFeVl1OFRqTTN2M2tiRVJaZ251WGJzUUJwbjlfdmo1ZjZWMmV3dVNsSjl3UGJ6VGhaNDZ5OENMY2Q0d3JTTHI2eGVvTG95c3JSMlI5VDZTS2l3eTZGZ3JZRlp2MVl3bno3QmFlRzNrYWViZDlwUUJEbnN5SFJMVG9MNWNVTWwxZ2I4eE1MYUpPcUJmVVBIallMQzg1cEdNR0JISE00MnYxbEwtc25US01laWlxd0N1dXRpclV5X0NKdVRoOFRPU2xzeDlPeFk4cFJJVlQ3bzJ5UlRmTWZXaTI0aVdLdHBNS1NjUWZfZ1JmbERxcTlzRFFYNURFdEdSV2lSMTdCb1JSaTNVWG12Wl9SaHJPUGtYbXJXT21xTG9GM1VtRy0tYkU4SFEwUzBOOFF0MVF2V2UwV1lSalFpZldtMl8tU1k?oc=5",
    "pubDate": "Thu, 31 Dec 2026 11:01:45 GMT",
    "source": "The Defence Blog"
   },
   {
-   "title": "US Air Force Orders Six More HH-60W Jolly Green II Helicopters - MiGFlug",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQUx6c0lEQ3p2bkRIZUdyNFRZS0dsNThnaTdaNDNHNlA0TEdTblFqZTVGcFl0VzRIZHdneUVsTEZYdnI4Mm1aSDh4VlBNbm5aVFlwZm52b3pibkRmdU5MSnhxWlRiWE0waUtMaU80MVdIaTh4Q3JrNUsyMFdZdHFsTjIxMkZxazN2TVpPN1l1MkpEWVB5MTd6VFhqNGtsUQ?oc=5",
-   "pubDate": "Fri, 01 Jan 2027 11:44:48 GMT",
-   "source": "MiGFlug"
+   "title": "US Navy awards Conrad Shipyard $157.6M for two berthing barges - MLQ.ai",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSHFEU04tTkJRaThqUVE1eUhfVDJFcmUySjBlQ2lmWnBxMndSeVVQbXowRnhQWGtmWjlicEtkRm1nSTQwUWprMlRkOXNqdC01bG8xQU1MZUtRYjhKMmxfM2RWMmxKb2dseTR6UXd4c2p2OEswSmVZUXBRd0FIV0hEYUc1MUdRSkJl?oc=5",
+   "pubDate": "Fri, 01 Jan 2027 15:24:20 GMT",
+   "source": "MLQ.ai"
   },
   {
    "title": "UK awards contract to sustain Royal Navy minehunting systems - NavalToday",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaXFkbWlMa3NkWWtRNTFnMGswMVp1ajI4UjM3TTdvYVhyNUVsS2NiRC1TcXdIdUFUQVF0bU80RHZfU2RENnduU3VuSzgzell0dWdWcUJzYzVvZ1BGeW14Rm9MdlNZLXNlNGlsTFpoYXgxQnRNZnJCRGpXZFotcERqTmNZVEVPT0pJakdlRGRqbmVEUG1ZaC1YTGlsMzktcjg?oc=5",
    "pubDate": "Fri, 01 Jan 2027 11:15:22 GMT",
    "source": "NavalToday"
+  },
+  {
+   "title": "US Air Force Orders Six More HH-60W Jolly Green II Helicopters - MiGFlug",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQUx6c0lEQ3p2bkRIZUdyNFRZS0dsNThnaTdaNDNHNlA0TEdTblFqZTVGcFl0VzRIZHdneUVsTEZYdnI4Mm1aSDh4VlBNbm5aVFlwZm52b3pibkRmdU5MSnhxWlRiWE0waUtMaU80MVdIaTh4Q3JrNUsyMFdZdHFsTjIxMkZxazN2TVpPN1l1MkpEWVB5MTd6VFhqNGtsUQ?oc=5",
+   "pubDate": "Fri, 01 Jan 2027 11:44:48 GMT",
+   "source": "MiGFlug"
   }
  ],
  "sdaNews": [
