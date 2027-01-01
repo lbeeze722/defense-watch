@@ -1,5 +1,5 @@
 window.DASHBOARD_DATA = {
- "generatedAt": "2027-01-01T20:47:27.791835+00:00",
+ "generatedAt": "2027-01-01T20:53:01.385899+00:00",
  "threshold": 3.0,
  "verticalOrder": [
   "Prime Contractors",
@@ -716,7 +716,7 @@ window.DASHBOARD_DATA = {
     "price": 2.77,
     "changePct": 0.36
    },
-   "relVol": 1.5,
+   "relVol": 1.4,
    "avgVolume": 21067037,
    "symbol": "ACHR",
    "name": "Archer Aviation",
@@ -878,7 +878,7 @@ window.DASHBOARD_DATA = {
     "price": 4.81,
     "changePct": -0.41
    },
-   "relVol": 0.9,
+   "relVol": 0.8,
    "avgVolume": 43120142,
    "symbol": "ONDS",
    "name": "Ondas Holdings",
@@ -1409,7 +1409,7 @@ window.DASHBOARD_DATA = {
     "price": 137.29,
     "changePct": 0.0
    },
-   "relVol": 1.3,
+   "relVol": 1.2,
    "avgVolume": 298780,
    "symbol": "OSK",
    "name": "Oshkosh",
@@ -1484,7 +1484,7 @@ window.DASHBOARD_DATA = {
     "price": 71.92,
     "changePct": 0.0
    },
-   "relVol": 1.8,
+   "relVol": 1.7,
    "avgVolume": 182399,
    "symbol": "ATRO",
    "name": "Astronics",
@@ -2366,7 +2366,7 @@ window.DASHBOARD_DATA = {
     "price": 209.18,
     "changePct": -0.65
    },
-   "relVol": 1.3,
+   "relVol": 1.2,
    "avgVolume": 12392868,
    "symbol": "PLTR",
    "name": "Palantir",
@@ -3041,7 +3041,7 @@ window.DASHBOARD_DATA = {
     "price": 380.81,
     "changePct": 0.0
    },
-   "relVol": 2.0,
+   "relVol": 1.9,
    "avgVolume": 442271,
    "symbol": "GD",
    "name": "General Dynamics",
@@ -3116,7 +3116,7 @@ window.DASHBOARD_DATA = {
     "price": 150.23,
     "changePct": 0.0
    },
-   "relVol": 1.7,
+   "relVol": 1.6,
    "avgVolume": 175955,
    "symbol": "SAIC",
    "name": "SAIC",
@@ -3754,7 +3754,7 @@ window.DASHBOARD_DATA = {
     "price": 2.77,
     "changePct": 0.36
    },
-   "relVol": 1.5,
+   "relVol": 1.4,
    "avgVolume": 21067037,
    "symbol": "ACHR",
    "name": "Archer Aviation",
@@ -3916,7 +3916,7 @@ window.DASHBOARD_DATA = {
     "price": 4.81,
     "changePct": -0.41
    },
-   "relVol": 0.9,
+   "relVol": 0.8,
    "avgVolume": 43120142,
    "symbol": "ONDS",
    "name": "Ondas Holdings",
