@@ -1,5 +1,5 @@
 window.DASHBOARD_DATA = {
- "generatedAt": "2027-01-01T21:16:41.421391+00:00",
+ "generatedAt": "2027-01-01T21:22:37.845300+00:00",
  "threshold": 3.0,
  "verticalOrder": [
   "Prime Contractors",
@@ -652,10 +652,16 @@ window.DASHBOARD_DATA = {
    "marketTime": 1798750973,
    "news": [
     {
-     "title": "Howmet Aerospace Inc (48Z.DU) stock price, news, quote and history - Yahoo Finance UK",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xNTZzSHFWcTR0SWw1aG4yTXdLRGJZWmxwUFp2X2JtbEVVNDQxX2xuSVpqVEZ2TlREQWJZRjhXWFNBaHdnQVU3U3VMTV93MW1SblF4ODRzbWtlV1FqZVM5MmMwVQ?oc=5",
-     "pubDate": "Wed, 30 Dec 2026 12:55:17 GMT",
-     "source": "Yahoo Finance UK"
+     "title": "Howmet Aerospace Inc. stock underperforms Thursday when compared to competitors - MarketWatch",
+     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcS0takh1WTY0WnJVRHE1d1hqeVVIUDBLUlltNWpHakFQNUdPR05HdDdzNDlPM1NISURJUnJHU25fVFdzUDVFSndUU2Y1YnNmWlFGZzJZSnFJR09uRm5UVFdYR1ZWSkZBNFpFZko3WWxiZHdRM1VmVzVWTU5zSnA1RFJpR2p3NDR2RGVLWW1SazkyQXJ2OEk3Y0NyN3BsOXZSTmJUT3dGZ19saE82LTByaVBrYjVSQVg5blZ4YUxQakdsZGllcnM0bXJfb3o4X2Qtcm5qYUhwMnoycXQ4YXJ5N1E2Z1Jxa2t5N09WTA?oc=5",
+     "pubDate": "Thu, 31 Dec 2026 21:39:00 GMT",
+     "source": "MarketWatch"
+    },
+    {
+     "title": "What Is Howmet Aerospace Stock's True Hidden Price? - Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZm05Vm8xN3JMT2dRNWp4S21EeTVjWVJUQkR6TlloOVhyX1hNUmlfZUtta2x5YmFScWNFdjg5cXdlb2d4X1hXNzEzNVBqWW1aWGtDMXJkSXFKMkZ6TU1ObGIxbmJCZ2NtYXpkVUhUYkh4OXJTSW5uUnRXVkVwc2hicmp2NW0ya21fVXF6ZUFKeEVxUG1MUTd2aTlqSGFWX09NelE?oc=5",
+     "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
+     "source": "Yahoo Finance"
     },
     {
      "title": "Strength in Defense Aerospace Market Drives Howmet: Can the Momentum Sustain? - Nasdaq",
@@ -670,16 +676,10 @@ window.DASHBOARD_DATA = {
      "source": "Barchart.com"
     },
     {
-     "title": "Howmet Aerospace upgraded by Wells Fargo with a new price target - Quantisnow",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY2treTBaZHRNRFM1Nm8wdW1sckpST1NKd253bDJkZ2JUcXFwX01QOGU2YUh1TTNRVTE5RkdNSWtpeHRXblk2RExqclRKc2pnSVlydS11Z05GY2RVRVYwcnpxVU9rZVYxd2tTT1EwNm1rbjVQMzRsUERHQ1RDeGk4RnRoTG5VQk80VWc2RTQ3NnlWWk1aRkU0bHFxNXMzLWpVQ0E?oc=5",
-     "pubDate": "Fri, 11 Dec 2026 08:00:00 GMT",
-     "source": "Quantisnow"
-    },
-    {
-     "title": "Howmet Aerospace Inc. stock outperforms competitors on strong trading day - MarketWatch",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWC1vczNUd0RVS3BkV2ZPdXRwWG92cFM1QmJielh1YW1aZ2FYMHhLb3VKTjVkNC1lRTFtMFlHSUg5c19zZU9rY1RtUksxNEw1Z29FVkJfejk2ZGg3QTlpaVpNeWlwT2RuejRJQ1J0bXFvcXZaZzI3OGd2TmFPMmgzVnhvcVZXUUdaZEpRVEZ4Zlk5SFV6bVV0a3c4YnFnekluUXQ4bTktQncycGhVcVV5TEluVE51T2ZKem5iV1hvZUdwZzQzSDNzelhsREU?oc=5",
-     "pubDate": "Wed, 23 Dec 2026 21:40:00 GMT",
-     "source": "MarketWatch"
+     "title": "Howmet's Capital Distribution Strategy: Can It Sustain Higher Payouts? - TradingView",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMk81QTlwaDFRbjJ2SjZWREZjR2pScmZFWkVzckMweG5Ca0lYSDQwcXhyVlVGQTE0dmd2Q1BfT09nZWViWXl1OWg1Y1BzT21CSE1SbGxWcjBFcko2R04tUlpPaXg3ZnpqTWRabmpndkYwVzZwRjJ4NHR3bmhQcjZ0VU53RlFLbzdsX0tHdUtqM2pMRG9XU3ktVktreWJ5QXZFU3pHN2UtaFAxd2NPUUtlTmNCSDltTFVMZWJ3aUt3OFg2dw?oc=5",
+     "pubDate": "Thu, 31 Dec 2026 13:51:00 GMT",
+     "source": "TradingView"
     }
    ]
   },
@@ -815,8 +815,8 @@ window.DASHBOARD_DATA = {
    "news": [
     {
      "title": "A 67-Year-Old Who Bought 1,000 Rocket Lab Shares at $12 Watched a Rough 2026 Send It Down 26%. Here\u2019s What\u2019s Left of His $40,000 Gain - The Globe and Mail",
-     "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPRThNS1ozaWVGUE9tdklEWTQxdGRnaWxQZU9fNURBMGF0S3h2bjJKc3lpNWFNSHYtdU9OWjV0RzhieWRWbG94MjhRMnhJdzN5SC1raDQwNmhUT1NDS01GdEt4YUw3eE9rWGlxa2NaYkc4bXU5RHU3SlllT1dqNjNtV0JtM19kOEdOaEJJQ3pyWjlQVGdtUXlkZlVzekEzWEN4MllOYXhFSF9taEYybUQySm1tWUtOcVdzX2tIQ0VkLVdsNkRmNTlzZy1aS01NYXlNUlVwR2I3d2FZR0ZjRkd3WFRVWHFnaWl3c1RDUm5GbzdsYWdJaV9lcjdEc1pTejhiUnlmWDMwZUx1TmpWU3U4NXJ0b21LcW1TbUFBSURNQlFpakRFdjN4ZlFmdFBUaEVXSWdqRw?oc=5",
-     "pubDate": "Fri, 01 Jan 2027 17:25:04 GMT",
+     "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOMnNET2V3QXUxU2NWSDZwd1dXN2Vxc0lSRG1YdWs3NWxPQ3NhVjJ6RjYzcE80NXZLZU1saTc4NUlnbVd3eTRnbnlqRkc5WWFGYnNwbTA1LVVadzFiaUd1ZkpOTzNhV1daQWp6dVpiT1B6UTlJU0FoQlAySS1LM2QtdlVMRVI1emQ1eEh2SFFJRmRrdnlhUEdrVkF3S0NUT01tcTZHbjZyeFNBdFdQOW9WVGlWb0trTlFKWVVPSmgySmxsdjhxc3VpSDFXMDFWZVBHendpVnhGdGFPT0YtQmNjeWlORzlsbElrYVFIRXZDWGxsWmpEaDB5ZGJRLUhxdm9McURzTW81THh2MUhPcjBNV21EZjJibVoyaUtrQWoxenBHalZXMTRfRS1NVjFDRVlYZlNPMA?oc=5",
+     "pubDate": "Fri, 01 Jan 2027 17:47:07 GMT",
      "source": "The Globe and Mail"
     },
     {
@@ -3690,10 +3690,16 @@ window.DASHBOARD_DATA = {
    "marketTime": 1798750973,
    "news": [
     {
-     "title": "Howmet Aerospace Inc (48Z.DU) stock price, news, quote and history - Yahoo Finance UK",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xNTZzSHFWcTR0SWw1aG4yTXdLRGJZWmxwUFp2X2JtbEVVNDQxX2xuSVpqVEZ2TlREQWJZRjhXWFNBaHdnQVU3U3VMTV93MW1SblF4ODRzbWtlV1FqZVM5MmMwVQ?oc=5",
-     "pubDate": "Wed, 30 Dec 2026 12:55:17 GMT",
-     "source": "Yahoo Finance UK"
+     "title": "Howmet Aerospace Inc. stock underperforms Thursday when compared to competitors - MarketWatch",
+     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcS0takh1WTY0WnJVRHE1d1hqeVVIUDBLUlltNWpHakFQNUdPR05HdDdzNDlPM1NISURJUnJHU25fVFdzUDVFSndUU2Y1YnNmWlFGZzJZSnFJR09uRm5UVFdYR1ZWSkZBNFpFZko3WWxiZHdRM1VmVzVWTU5zSnA1RFJpR2p3NDR2RGVLWW1SazkyQXJ2OEk3Y0NyN3BsOXZSTmJUT3dGZ19saE82LTByaVBrYjVSQVg5blZ4YUxQakdsZGllcnM0bXJfb3o4X2Qtcm5qYUhwMnoycXQ4YXJ5N1E2Z1Jxa2t5N09WTA?oc=5",
+     "pubDate": "Thu, 31 Dec 2026 21:39:00 GMT",
+     "source": "MarketWatch"
+    },
+    {
+     "title": "What Is Howmet Aerospace Stock's True Hidden Price? - Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZm05Vm8xN3JMT2dRNWp4S21EeTVjWVJUQkR6TlloOVhyX1hNUmlfZUtta2x5YmFScWNFdjg5cXdlb2d4X1hXNzEzNVBqWW1aWGtDMXJkSXFKMkZ6TU1ObGIxbmJCZ2NtYXpkVUhUYkh4OXJTSW5uUnRXVkVwc2hicmp2NW0ya21fVXF6ZUFKeEVxUG1MUTd2aTlqSGFWX09NelE?oc=5",
+     "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
+     "source": "Yahoo Finance"
     },
     {
      "title": "Strength in Defense Aerospace Market Drives Howmet: Can the Momentum Sustain? - Nasdaq",
@@ -3708,16 +3714,10 @@ window.DASHBOARD_DATA = {
      "source": "Barchart.com"
     },
     {
-     "title": "Howmet Aerospace upgraded by Wells Fargo with a new price target - Quantisnow",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY2treTBaZHRNRFM1Nm8wdW1sckpST1NKd253bDJkZ2JUcXFwX01QOGU2YUh1TTNRVTE5RkdNSWtpeHRXblk2RExqclRKc2pnSVlydS11Z05GY2RVRVYwcnpxVU9rZVYxd2tTT1EwNm1rbjVQMzRsUERHQ1RDeGk4RnRoTG5VQk80VWc2RTQ3NnlWWk1aRkU0bHFxNXMzLWpVQ0E?oc=5",
-     "pubDate": "Fri, 11 Dec 2026 08:00:00 GMT",
-     "source": "Quantisnow"
-    },
-    {
-     "title": "Howmet Aerospace Inc. stock outperforms competitors on strong trading day - MarketWatch",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWC1vczNUd0RVS3BkV2ZPdXRwWG92cFM1QmJielh1YW1aZ2FYMHhLb3VKTjVkNC1lRTFtMFlHSUg5c19zZU9rY1RtUksxNEw1Z29FVkJfejk2ZGg3QTlpaVpNeWlwT2RuejRJQ1J0bXFvcXZaZzI3OGd2TmFPMmgzVnhvcVZXUUdaZEpRVEZ4Zlk5SFV6bVV0a3c4YnFnekluUXQ4bTktQncycGhVcVV5TEluVE51T2ZKem5iV1hvZUdwZzQzSDNzelhsREU?oc=5",
-     "pubDate": "Wed, 23 Dec 2026 21:40:00 GMT",
-     "source": "MarketWatch"
+     "title": "Howmet's Capital Distribution Strategy: Can It Sustain Higher Payouts? - TradingView",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMk81QTlwaDFRbjJ2SjZWREZjR2pScmZFWkVzckMweG5Ca0lYSDQwcXhyVlVGQTE0dmd2Q1BfT09nZWViWXl1OWg1Y1BzT21CSE1SbGxWcjBFcko2R04tUlpPaXg3ZnpqTWRabmpndkYwVzZwRjJ4NHR3bmhQcjZ0VU53RlFLbzdsX0tHdUtqM2pMRG9XU3ktVktreWJ5QXZFU3pHN2UtaFAxd2NPUUtlTmNCSDltTFVMZWJ3aUt3OFg2dw?oc=5",
+     "pubDate": "Thu, 31 Dec 2026 13:51:00 GMT",
+     "source": "TradingView"
     }
    ]
   },
@@ -3853,8 +3853,8 @@ window.DASHBOARD_DATA = {
    "news": [
     {
      "title": "A 67-Year-Old Who Bought 1,000 Rocket Lab Shares at $12 Watched a Rough 2026 Send It Down 26%. Here\u2019s What\u2019s Left of His $40,000 Gain - The Globe and Mail",
-     "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPRThNS1ozaWVGUE9tdklEWTQxdGRnaWxQZU9fNURBMGF0S3h2bjJKc3lpNWFNSHYtdU9OWjV0RzhieWRWbG94MjhRMnhJdzN5SC1raDQwNmhUT1NDS01GdEt4YUw3eE9rWGlxa2NaYkc4bXU5RHU3SlllT1dqNjNtV0JtM19kOEdOaEJJQ3pyWjlQVGdtUXlkZlVzekEzWEN4MllOYXhFSF9taEYybUQySm1tWUtOcVdzX2tIQ0VkLVdsNkRmNTlzZy1aS01NYXlNUlVwR2I3d2FZR0ZjRkd3WFRVWHFnaWl3c1RDUm5GbzdsYWdJaV9lcjdEc1pTejhiUnlmWDMwZUx1TmpWU3U4NXJ0b21LcW1TbUFBSURNQlFpakRFdjN4ZlFmdFBUaEVXSWdqRw?oc=5",
-     "pubDate": "Fri, 01 Jan 2027 17:25:04 GMT",
+     "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOMnNET2V3QXUxU2NWSDZwd1dXN2Vxc0lSRG1YdWs3NWxPQ3NhVjJ6RjYzcE80NXZLZU1saTc4NUlnbVd3eTRnbnlqRkc5WWFGYnNwbTA1LVVadzFiaUd1ZkpOTzNhV1daQWp6dVpiT1B6UTlJU0FoQlAySS1LM2QtdlVMRVI1emQ1eEh2SFFJRmRrdnlhUEdrVkF3S0NUT01tcTZHbjZyeFNBdFdQOW9WVGlWb0trTlFKWVVPSmgySmxsdjhxc3VpSDFXMDFWZVBHendpVnhGdGFPT0YtQmNjeWlORzlsbElrYVFIRXZDWGxsWmpEaDB5ZGJRLUhxdm9McURzTW81THh2MUhPcjBNV21EZjJibVoyaUtrQWoxenBHalZXMTRfRS1NVjFDRVlYZlNPMA?oc=5",
+     "pubDate": "Fri, 01 Jan 2027 17:47:07 GMT",
      "source": "The Globe and Mail"
     },
     {
@@ -4033,10 +4033,10 @@ window.DASHBOARD_DATA = {
    "source": "Rediff.com"
   },
   {
-   "title": "The 6 countries most likely to spark WW3 in 2027 named as horror warning issued - Daily Express",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ISjJnLVAzVW1CY1VKT2RkMVducUNuVUMxVUVFSFFaUHhjTUhhbjhVQmpwWTdkNkt0T3J3VXFzVmFWU2YyUVhIVkMwSmtvbVc5ZF90emUzMUExTS1icDVpTkhDZ1dxaEExM09oLWR4Q202bEpOY0paaGg0OXJJUdIBgwFBVV95cUxNLXZ3a3k1WTFUNjlMLVFXVi1LbTFzVjNYVHAxREJpWnBlUzhSUzVEb1RfLVdUS2luQ0NYZ3lVdTYtbmJINmc3YVc2ZjJoSTJULWVqZThhaFp1YmIxVTlINW1DaGdpTXowOUtWUFQ5RFVIM3ppa0laTEVEQXJNWkVPQU1COA?oc=5",
-   "pubDate": "Fri, 01 Jan 2027 10:42:00 GMT",
-   "source": "Daily Express"
+   "title": "Global politics and conflicts in 2027: Hopes for peace versus fears of war - Bangladesh Sangbad Sangstha (BSS)",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTZDJZVWpILXUtWmxzU0xIY1c1QkI0V0VuYjdjNzFSLW9XbjI0NmdpYVVXdHF2dUhGRV9ibnU4elhkN3VUd3FuZ0o2OFR0UDVQdlJv?oc=5",
+   "pubDate": "Fri, 01 Jan 2027 04:48:21 GMT",
+   "source": "Bangladesh Sangbad Sangstha (BSS)"
   }
  ],
  "mna": [
@@ -4127,6 +4127,12 @@ window.DASHBOARD_DATA = {
    "source": "Envanter Medya"
   },
   {
+   "title": "From Chunmoo to TAipers: The Origins of K-Defense Weapon Names - \uc870\uc120\uc77c\ubcf4",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSWpnTmdGVWVodUExRWNMRUpXSExEMnAzcmJ2LWJ5VmNRYXBTUDZIeE9fWWpkNUpzdWRRcnlhZ0hlYXVSUjJvejhDZzZRZ2w0SHJtZ1VONVFoaGRlSlRhV2F0UUhmbkR1azN6UzhMQm83M1gxbEt6T1FuVXdBcVE4VEZYRmF0QzB4?oc=5",
+   "pubDate": "Fri, 01 Jan 2027 21:05:00 GMT",
+   "source": "\uc870\uc120\uc77c\ubcf4"
+  },
+  {
    "title": "General Dynamics Shares Close Lower Amid Broad Aerospace Sector Movements - \uc7ac\uacbd\uc77c\ubcf4",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJNkJId2s3dXNxbVkwYmFUaFlWZUcwQmlHZk1wdUVDcFZNdVNZMExkQld4aG1HTjR5akdvZ1pqa3NUYnBqeVMyQTJIWTN5d0VEMkZ0LUVENUtKN3FCZERCbkd3?oc=5",
    "pubDate": "Fri, 01 Jan 2027 19:04:00 GMT",
@@ -4155,12 +4161,6 @@ window.DASHBOARD_DATA = {
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRGc3Q08xcnNmZXY4SHlOYmxKYWljMWpFQVFxLVZIS2tIS1cyZ1JFNk10MFFYT1J2dVV2ZzdYa0xtVjZsV3BQMUtpMHd0ZjBCY3JzRHlSQ1l0NjFrUXpYUVZxczhnX0VTNHhIZkNnbWpPdXk5ZDZIdnhUSHNwSm9FakdkNnFXZmtxbjQ3SVlB?oc=5",
    "pubDate": "Fri, 01 Jan 2027 00:05:21 GMT",
    "source": "U.S. Naval Institute"
-  },
-  {
-   "title": "For the first time in three years, Russia has cut back on production of Su-35S fighter jets - www.unian.info",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVXVzd1FwV2lnVlNqUU5fUWhuVUZ1QUc0bGx0aFY1d3J1M0I5T1U4TWFtdFVzeWlRWHlJS1ZFQWl4N0hweW52XzJwQUNqQkVTRFlXVkFQZ2VUY3JMMmhQR2RaeWdxc3JDY1JYYk03b3V5b3pjZjZld3F6OXFWU01sd0czQ3AyV0RPOTJ5YjdkNGM5bDEzS0gxdHlmVHZLNmZi?oc=5",
-   "pubDate": "Fri, 01 Jan 2027 15:28:00 GMT",
-   "source": "www.unian.info"
   }
  ],
  "industrialsNews": [
@@ -4275,16 +4275,16 @@ window.DASHBOARD_DATA = {
    "source": "The Defence Blog"
   },
   {
+   "title": "UK awards contract to sustain Royal Navy minehunting systems - NavalToday",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaXFkbWlMa3NkWWtRNTFnMGswMVp1ajI4UjM3TTdvYVhyNUVsS2NiRC1TcXdIdUFUQVF0bU80RHZfU2RENnduU3VuSzgzell0dWdWcUJzYzVvZ1BGeW14Rm9MdlNZLXNlNGlsTFpoYXgxQnRNZnJCRGpXZFotcERqTmNZVEVPT0pJakdlRGRqbmVEUG1ZaC1YTGlsMzktcjg?oc=5",
+   "pubDate": "Fri, 01 Jan 2027 11:15:22 GMT",
+   "source": "NavalToday"
+  },
+  {
    "title": "US Air Force Orders Six More HH-60W Jolly Green II Helicopters - MiGFlug",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQUx6c0lEQ3p2bkRIZUdyNFRZS0dsNThnaTdaNDNHNlA0TEdTblFqZTVGcFl0VzRIZHdneUVsTEZYdnI4Mm1aSDh4VlBNbm5aVFlwZm52b3pibkRmdU5MSnhxWlRiWE0waUtMaU80MVdIaTh4Q3JrNUsyMFdZdHFsTjIxMkZxazN2TVpPN1l1MkpEWVB5MTd6VFhqNGtsUQ?oc=5",
    "pubDate": "Fri, 01 Jan 2027 11:44:48 GMT",
    "source": "MiGFlug"
-  },
-  {
-   "title": "US Navy awards Conrad Shipyard $157.6M for two berthing barges - MLQ.ai",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSHFEU04tTkJRaThqUVE1eUhfVDJFcmUySjBlQ2lmWnBxMndSeVVQbXowRnhQWGtmWjlicEtkRm1nSTQwUWprMlRkOXNqdC01bG8xQU1MZUtRYjhKMmxfM2RWMmxKb2dseTR6UXd4c2p2OEswSmVZUXBRd0FIV0hEYUc1MUdRSkJl?oc=5",
-   "pubDate": "Fri, 01 Jan 2027 15:24:20 GMT",
-   "source": "MLQ.ai"
   }
  ],
  "sdaNews": [
