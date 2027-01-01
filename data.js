@@ -1,5 +1,5 @@
 window.DASHBOARD_DATA = {
- "generatedAt": "2027-01-01T20:09:28.590225+00:00",
+ "generatedAt": "2027-01-01T20:14:59.427550+00:00",
  "threshold": 3.0,
  "verticalOrder": [
   "Prime Contractors",
@@ -473,7 +473,7 @@ window.DASHBOARD_DATA = {
     "price": 8.92,
     "changePct": -0.27
    },
-   "relVol": 1.4,
+   "relVol": 1.3,
    "avgVolume": 6090283,
    "symbol": "LUNR",
    "name": "Intuitive Machines",
@@ -878,7 +878,7 @@ window.DASHBOARD_DATA = {
     "price": 4.81,
     "changePct": -0.41
    },
-   "relVol": 1.0,
+   "relVol": 0.9,
    "avgVolume": 43120142,
    "symbol": "ONDS",
    "name": "Ondas Holdings",
@@ -1484,7 +1484,7 @@ window.DASHBOARD_DATA = {
     "price": 71.92,
     "changePct": 0.0
    },
-   "relVol": 2.0,
+   "relVol": 1.9,
    "avgVolume": 182399,
    "symbol": "ATRO",
    "name": "Astronics",
@@ -1709,7 +1709,7 @@ window.DASHBOARD_DATA = {
     "price": 3.36,
     "changePct": -0.1
    },
-   "relVol": 1.6,
+   "relVol": 1.5,
    "avgVolume": 17644546,
    "symbol": "JOBY",
    "name": "Joby Aviation",
@@ -1934,7 +1934,7 @@ window.DASHBOARD_DATA = {
     "price": 158.25,
     "changePct": -0.46
    },
-   "relVol": 1.7,
+   "relVol": 1.6,
    "avgVolume": 4339771,
    "symbol": "BA",
    "name": "Boeing",
@@ -2441,7 +2441,7 @@ window.DASHBOARD_DATA = {
     "price": 127.34,
     "changePct": -0.02
    },
-   "relVol": 1.6,
+   "relVol": 1.5,
    "avgVolume": 701502,
    "symbol": "AVAV",
    "name": "AeroVironment",
@@ -2591,7 +2591,7 @@ window.DASHBOARD_DATA = {
     "price": 586.22,
     "changePct": 0.0
    },
-   "relVol": 1.8,
+   "relVol": 1.7,
    "avgVolume": 268098,
    "symbol": "NOC",
    "name": "Northrop Grumman",
@@ -2741,7 +2741,7 @@ window.DASHBOARD_DATA = {
     "price": 628.47,
     "changePct": -0.06
    },
-   "relVol": 2.2,
+   "relVol": 2.1,
    "avgVolume": 427795,
    "symbol": "LMT",
    "name": "Lockheed Martin",
@@ -2816,7 +2816,7 @@ window.DASHBOARD_DATA = {
     "price": 140.02,
     "changePct": 0.0
    },
-   "relVol": 1.9,
+   "relVol": 1.8,
    "avgVolume": 365139,
    "symbol": "LDOS",
    "name": "Leidos",
@@ -3041,7 +3041,7 @@ window.DASHBOARD_DATA = {
     "price": 380.81,
     "changePct": 0.0
    },
-   "relVol": 2.2,
+   "relVol": 2.1,
    "avgVolume": 442271,
    "symbol": "GD",
    "name": "General Dynamics",
@@ -3116,7 +3116,7 @@ window.DASHBOARD_DATA = {
     "price": 150.23,
     "changePct": 0.0
    },
-   "relVol": 1.9,
+   "relVol": 1.8,
    "avgVolume": 175955,
    "symbol": "SAIC",
    "name": "SAIC",
@@ -3191,7 +3191,7 @@ window.DASHBOARD_DATA = {
     "price": 86.4,
     "changePct": 0.0
    },
-   "relVol": 2.3,
+   "relVol": 2.2,
    "avgVolume": 227218,
    "symbol": "MRCY",
    "name": "Mercury Systems",
@@ -3511,7 +3511,7 @@ window.DASHBOARD_DATA = {
     "price": 8.92,
     "changePct": -0.27
    },
-   "relVol": 1.4,
+   "relVol": 1.3,
    "avgVolume": 6090283,
    "symbol": "LUNR",
    "name": "Intuitive Machines",
@@ -3916,7 +3916,7 @@ window.DASHBOARD_DATA = {
     "price": 4.81,
     "changePct": -0.41
    },
-   "relVol": 1.0,
+   "relVol": 0.9,
    "avgVolume": 43120142,
    "symbol": "ONDS",
    "name": "Ondas Holdings",
