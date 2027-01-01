@@ -1,5 +1,5 @@
 window.DASHBOARD_DATA = {
- "generatedAt": "2027-01-01T20:59:28.045197+00:00",
+ "generatedAt": "2027-01-01T21:05:23.139986+00:00",
  "threshold": 3.0,
  "verticalOrder": [
   "Prime Contractors",
@@ -433,10 +433,10 @@ window.DASHBOARD_DATA = {
      "source": "Seeking Alpha"
     },
     {
-     "title": "Why ONDS, RCAT And Other Drone Stocks Are Surging In Overnight Trading - Stocktwits",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTzBPVlRrNkFSM3Zhd2luYi16OHN5ak80blQ4MmxXNTJTVERlSEVRakVDRC1fZ0hFRXZybjdCNXhPaUFYNE5JeEo5SHppYkFiTUh2Y1c0ZTZxcm9kMFd1UURMR01rTlJ2elFRNTdfYXREaWRYYTVzVDFhdUFPRm9BRW1XMXl0M040eUo2TFhseFlsNjgzM0liLU94WDBfZWp2YzVMVWk4aTg1MUdoSENKNkxBWXVEakItU2FLckgzcWwxNzVDU0h6d3BoR1YyZw?oc=5",
-     "pubDate": "Fri, 01 Jan 2027 13:34:54 GMT",
-     "source": "Stocktwits"
+     "title": "Unusual Machines (UMAC) Stock Could Be Fully Priced On Current Sales - Simply Wall St",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPT29XY1YxOFNnekpicV9RYTFTRGQxeGZOOE0zQUhjT05vNnh1S2hZSWM4WkIwSzU0SUJKaGpwQU5FRWFxU2xHbnJ0M0Z0VWx4ME5TUlpfWG9PdThOQXhyekFTaHlyQUJ4ZDlaOHhQSjhqd3NvbHhiMkxpZlJucjB5Sk1tQW5qem52bUY1Vld5X3RQTmFiYzRUVUJYaU8wa0Y4cVR0Rkdva1FmLTNOSWJQY0dYdDRUV0owYnBKcjgwR09XOWFzTVFTTEZDcFnSAdIBQVVfeXFMT0ZDc2pZVnU3Yk9Nb1FvN1M0Q1paRV9zLUI5TlRFRW9WMGVJTm9OYlNIMzY2RmRIbkVnLUw3Z1RHeDh0eUNfUlVDU3dYTWVXQnZNcUxlWG9Eaks1LVdrX3ZuS0NOME1jWU1yQkRGV3FiOWw5XzhRSnJiajZ6V2FFb3BPMXpWVjJ6N3ByalFBdmM1QnBvMlZ2R21pZzRTQnJaNTNMUlJBdzZPRHhUaDdiU1UxcEU3aWVtenBmcHFhQi1BaDVwb1ZzUngwVXhyZzdRYlJB?oc=5",
+     "pubDate": "Wed, 30 Dec 2026 15:12:13 GMT",
+     "source": "Simply Wall St"
     }
    ]
   },
@@ -676,10 +676,10 @@ window.DASHBOARD_DATA = {
      "source": "Quantisnow"
     },
     {
-     "title": "Howmet's Capital Distribution Strategy: Can It Sustain Higher Payouts? - TradingView",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMk81QTlwaDFRbjJ2SjZWREZjR2pScmZFWkVzckMweG5Ca0lYSDQwcXhyVlVGQTE0dmd2Q1BfT09nZWViWXl1OWg1Y1BzT21CSE1SbGxWcjBFcko2R04tUlpPaXg3ZnpqTWRabmpndkYwVzZwRjJ4NHR3bmhQcjZ0VU53RlFLbzdsX0tHdUtqM2pMRG9XU3ktVktreWJ5QXZFU3pHN2UtaFAxd2NPUUtlTmNCSDltTFVMZWJ3aUt3OFg2dw?oc=5",
-     "pubDate": "Thu, 31 Dec 2026 13:51:00 GMT",
-     "source": "TradingView"
+     "title": "Howmet Aerospace Inc. stock outperforms competitors on strong trading day - MarketWatch",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWC1vczNUd0RVS3BkV2ZPdXRwWG92cFM1QmJielh1YW1aZ2FYMHhLb3VKTjVkNC1lRTFtMFlHSUg5c19zZU9rY1RtUksxNEw1Z29FVkJfejk2ZGg3QTlpaVpNeWlwT2RuejRJQ1J0bXFvcXZaZzI3OGd2TmFPMmgzVnhvcVZXUUdaZEpRVEZ4Zlk5SFV6bVV0a3c4YnFnekluUXQ4bTktQncycGhVcVV5TEluVE51T2ZKem5iV1hvZUdwZzQzSDNzelhsREU?oc=5",
+     "pubDate": "Wed, 23 Dec 2026 21:40:00 GMT",
+     "source": "MarketWatch"
     }
    ]
   },
@@ -1559,7 +1559,7 @@ window.DASHBOARD_DATA = {
     "price": 37.17,
     "changePct": 0.0
    },
-   "relVol": 1.3,
+   "relVol": 1.2,
    "avgVolume": 540334,
    "symbol": "DRS",
    "name": "Leonardo DRS",
@@ -1934,7 +1934,7 @@ window.DASHBOARD_DATA = {
     "price": 158.25,
     "changePct": -0.46
    },
-   "relVol": 1.5,
+   "relVol": 1.4,
    "avgVolume": 4339771,
    "symbol": "BA",
    "name": "Boeing",
@@ -2516,7 +2516,7 @@ window.DASHBOARD_DATA = {
     "price": 207.39,
     "changePct": -0.13
    },
-   "relVol": 1.7,
+   "relVol": 1.6,
    "avgVolume": 1871216,
    "symbol": "RTX",
    "name": "RTX Corp",
@@ -3471,10 +3471,10 @@ window.DASHBOARD_DATA = {
      "source": "Seeking Alpha"
     },
     {
-     "title": "Why ONDS, RCAT And Other Drone Stocks Are Surging In Overnight Trading - Stocktwits",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTzBPVlRrNkFSM3Zhd2luYi16OHN5ak80blQ4MmxXNTJTVERlSEVRakVDRC1fZ0hFRXZybjdCNXhPaUFYNE5JeEo5SHppYkFiTUh2Y1c0ZTZxcm9kMFd1UURMR01rTlJ2elFRNTdfYXREaWRYYTVzVDFhdUFPRm9BRW1XMXl0M040eUo2TFhseFlsNjgzM0liLU94WDBfZWp2YzVMVWk4aTg1MUdoSENKNkxBWXVEakItU2FLckgzcWwxNzVDU0h6d3BoR1YyZw?oc=5",
-     "pubDate": "Fri, 01 Jan 2027 13:34:54 GMT",
-     "source": "Stocktwits"
+     "title": "Unusual Machines (UMAC) Stock Could Be Fully Priced On Current Sales - Simply Wall St",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPT29XY1YxOFNnekpicV9RYTFTRGQxeGZOOE0zQUhjT05vNnh1S2hZSWM4WkIwSzU0SUJKaGpwQU5FRWFxU2xHbnJ0M0Z0VWx4ME5TUlpfWG9PdThOQXhyekFTaHlyQUJ4ZDlaOHhQSjhqd3NvbHhiMkxpZlJucjB5Sk1tQW5qem52bUY1Vld5X3RQTmFiYzRUVUJYaU8wa0Y4cVR0Rkdva1FmLTNOSWJQY0dYdDRUV0owYnBKcjgwR09XOWFzTVFTTEZDcFnSAdIBQVVfeXFMT0ZDc2pZVnU3Yk9Nb1FvN1M0Q1paRV9zLUI5TlRFRW9WMGVJTm9OYlNIMzY2RmRIbkVnLUw3Z1RHeDh0eUNfUlVDU3dYTWVXQnZNcUxlWG9Eaks1LVdrX3ZuS0NOME1jWU1yQkRGV3FiOWw5XzhRSnJiajZ6V2FFb3BPMXpWVjJ6N3ByalFBdmM1QnBvMlZ2R21pZzRTQnJaNTNMUlJBdzZPRHhUaDdiU1UxcEU3aWVtenBmcHFhQi1BaDVwb1ZzUngwVXhyZzdRYlJB?oc=5",
+     "pubDate": "Wed, 30 Dec 2026 15:12:13 GMT",
+     "source": "Simply Wall St"
     }
    ]
   },
@@ -3714,10 +3714,10 @@ window.DASHBOARD_DATA = {
      "source": "Quantisnow"
     },
     {
-     "title": "Howmet's Capital Distribution Strategy: Can It Sustain Higher Payouts? - TradingView",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMk81QTlwaDFRbjJ2SjZWREZjR2pScmZFWkVzckMweG5Ca0lYSDQwcXhyVlVGQTE0dmd2Q1BfT09nZWViWXl1OWg1Y1BzT21CSE1SbGxWcjBFcko2R04tUlpPaXg3ZnpqTWRabmpndkYwVzZwRjJ4NHR3bmhQcjZ0VU53RlFLbzdsX0tHdUtqM2pMRG9XU3ktVktreWJ5QXZFU3pHN2UtaFAxd2NPUUtlTmNCSDltTFVMZWJ3aUt3OFg2dw?oc=5",
-     "pubDate": "Thu, 31 Dec 2026 13:51:00 GMT",
-     "source": "TradingView"
+     "title": "Howmet Aerospace Inc. stock outperforms competitors on strong trading day - MarketWatch",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWC1vczNUd0RVS3BkV2ZPdXRwWG92cFM1QmJielh1YW1aZ2FYMHhLb3VKTjVkNC1lRTFtMFlHSUg5c19zZU9rY1RtUksxNEw1Z29FVkJfejk2ZGg3QTlpaVpNeWlwT2RuejRJQ1J0bXFvcXZaZzI3OGd2TmFPMmgzVnhvcVZXUUdaZEpRVEZ4Zlk5SFV6bVV0a3c4YnFnekluUXQ4bTktQncycGhVcVV5TEluVE51T2ZKem5iV1hvZUdwZzQzSDNzelhsREU?oc=5",
+     "pubDate": "Wed, 23 Dec 2026 21:40:00 GMT",
+     "source": "MarketWatch"
     }
    ]
   },
@@ -4033,10 +4033,10 @@ window.DASHBOARD_DATA = {
    "source": "Rediff.com"
   },
   {
-   "title": "Global politics and conflicts in 2027: Hopes for peace versus fears of war - Bangladesh Sangbad Sangstha (BSS)",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTZDJZVWpILXUtWmxzU0xIY1c1QkI0V0VuYjdjNzFSLW9XbjI0NmdpYVVXdHF2dUhGRV9ibnU4elhkN3VUd3FuZ0o2OFR0UDVQdlJv?oc=5",
-   "pubDate": "Fri, 01 Jan 2027 04:48:21 GMT",
-   "source": "Bangladesh Sangbad Sangstha (BSS)"
+   "title": "The 6 countries most likely to spark WW3 in 2027 named as horror warning issued - Daily Express",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ISjJnLVAzVW1CY1VKT2RkMVducUNuVUMxVUVFSFFaUHhjTUhhbjhVQmpwWTdkNkt0T3J3VXFzVmFWU2YyUVhIVkMwSmtvbVc5ZF90emUzMUExTS1icDVpTkhDZ1dxaEExM09oLWR4Q202bEpOY0paaGg0OXJJUdIBgwFBVV95cUxNLXZ3a3k1WTFUNjlMLVFXVi1LbTFzVjNYVHAxREJpWnBlUzhSUzVEb1RfLVdUS2luQ0NYZ3lVdTYtbmJINmc3YVc2ZjJoSTJULWVqZThhaFp1YmIxVTlINW1DaGdpTXowOUtWUFQ5RFVIM3ppa0laTEVEQXJNWkVPQU1COA?oc=5",
+   "pubDate": "Fri, 01 Jan 2027 10:42:00 GMT",
+   "source": "Daily Express"
   }
  ],
  "mna": [
@@ -4121,12 +4121,6 @@ window.DASHBOARD_DATA = {
    "source": "Reuters"
   },
   {
-   "title": "Building a stronger aerospace supply chain - Aerospace Manufacturing and Design",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOb1hqaUQ1U2FCeDZ4anB1cGJGT3d0VHQyUmwzTmg0ZHJTWTR4RjFaVFBwNTEyQW1XVnpiblhJcVFTZDhRTUZXQmJEYWtSYjFuOHYxcUdYY3FFdk0tRm9OWlM3VlplZHljYmRSNzVIVUZZS2NLWXh5WXNrSWRkNHRSc2NqT016T0VFVVFmcmI5aC1QeklVS3VfT0ZR?oc=5",
-   "pubDate": "Thu, 31 Dec 2026 21:00:00 GMT",
-   "source": "Aerospace Manufacturing and Design"
-  },
-  {
    "title": "ASELSAN vs Leonardo: History, Ownership and Industry Focus - Envanter Medya",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sczhrdDFxakhlNmNLUDRXZG1uMS1LcFBlUTVBTk9hN0hRME5Sd1JqdW9IWWNJNkI5cWNFTTBVcDBwSzBmSms3bjJmUVZqajZDZWdkWHFKQVJpRUFwUjdHSWV4c1FGQS1Qa1FqMDRpVElmbzZLeVhGMUJMdw?oc=5",
    "pubDate": "Fri, 01 Jan 2027 20:20:00 GMT",
@@ -4161,6 +4155,12 @@ window.DASHBOARD_DATA = {
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRGc3Q08xcnNmZXY4SHlOYmxKYWljMWpFQVFxLVZIS2tIS1cyZ1JFNk10MFFYT1J2dVV2ZzdYa0xtVjZsV3BQMUtpMHd0ZjBCY3JzRHlSQ1l0NjFrUXpYUVZxczhnX0VTNHhIZkNnbWpPdXk5ZDZIdnhUSHNwSm9FakdkNnFXZmtxbjQ3SVlB?oc=5",
    "pubDate": "Fri, 01 Jan 2027 00:05:21 GMT",
    "source": "U.S. Naval Institute"
+  },
+  {
+   "title": "For the first time in three years, Russia has cut back on production of Su-35S fighter jets - www.unian.info",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVXVzd1FwV2lnVlNqUU5fUWhuVUZ1QUc0bGx0aFY1d3J1M0I5T1U4TWFtdFVzeWlRWHlJS1ZFQWl4N0hweW52XzJwQUNqQkVTRFlXVkFQZ2VUY3JMMmhQR2RaeWdxc3JDY1JYYk03b3V5b3pjZjZld3F6OXFWU01sd0czQ3AyV0RPOTJ5YjdkNGM5bDEzS0gxdHlmVHZLNmZi?oc=5",
+   "pubDate": "Fri, 01 Jan 2027 15:28:00 GMT",
+   "source": "www.unian.info"
   }
  ],
  "industrialsNews": [
