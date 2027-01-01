@@ -1,5 +1,5 @@
 window.DASHBOARD_DATA = {
- "generatedAt": "2027-01-01T20:14:59.427550+00:00",
+ "generatedAt": "2027-01-01T20:20:46.563567+00:00",
  "threshold": 3.0,
  "verticalOrder": [
   "Prime Contractors",
@@ -247,16 +247,16 @@ window.DASHBOARD_DATA = {
    "marketTime": 1798750800,
    "news": [
     {
-     "title": "Red Cat Slides 5% as a Shareholder Lawsuit Deadline Nears, Leaving the Drone Maker Down 73% in 2026 - The Globe and Mail",
-     "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPbzlNclpGcjVwbmhZR0VOQlBHOUdtZHRROUNQMHNhZUJmbENFWXNRZ3pENjQtUlU0MW54Mld5TEp5WDQzTmZSZHg4MWhpbkFZcmNpaThXeEF3Wi1EVTJYVUlKZHVOaFduUjczTVR2c28yR09BaU1Calc4aThDRFBHcmdNT1FsU3RpaEdpRkVsbktwY2lELTdoZXdPOG0wZlVTRWVpaF94QWR5RHJpWTJyaHFNTGhvOHhrS1EyOGJZUDJwZEJEd2taaDJNaWQ4RkFwMndRU3hJdEZkdHMzS0NsZTc1Y0N3cmNPV19pQjlINUNoUXRoLTA2S0lOSWNrRHdHOGs2MWdudGlQYWc5Y0E?oc=5",
-     "pubDate": "Fri, 01 Jan 2027 11:48:45 GMT",
-     "source": "The Globe and Mail"
-    },
-    {
      "title": "Robbins LLP Urges RCAT Stockholders Who Lost Money Investing in Red Cat Holdings, Inc. to Contact the Firm for Information About Leading the Class Action - Morningstar",
      "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPSEUxX2oxLWRUZFpzNndmUFNwdjNpRFFVTVlSZW1XMTBOYy1adHJvcGk3S1VuSm5TRDFoUk1Ua3RYYzVUZ2xRV2p0bjFaMzZuaWtibWV1UWhUTExtWTJJUk9uNERGZFM2R3pPcDEtOHN5UThXQy1kelFERmFqdzIzWkItdHdvRVRTcFNkSUVKRUVNWmQ0WDRXZVBWV0FZMDg0UDAyTFBEX0JNNnhMN2QzOFB5RUdwOUNoU2dZMjVrUFNOeGExNklHWV96b2NfZFZSV1loSjU2MnFoNzhPcEtRTEJXaFdENXNBZFJDWjFJT2xxSkd1S1dFZ3RBSlgwd3pJSXI3VEdialAzRUQtSWhoNy1GaXZsWmxJeGg0NGRjVmhHbDV1TzYwcWJBeHpBNFg4UkJoTmtWRQ?oc=5",
      "pubDate": "Thu, 31 Dec 2026 01:37:13 GMT",
      "source": "Morningstar"
+    },
+    {
+     "title": "Red Cat Slides 5% as a Shareholder Lawsuit Deadline Nears, Leaving the Drone Maker Down 73% in 2026 - The Globe and Mail",
+     "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPbzlNclpGcjVwbmhZR0VOQlBHOUdtZHRROUNQMHNhZUJmbENFWXNRZ3pENjQtUlU0MW54Mld5TEp5WDQzTmZSZHg4MWhpbkFZcmNpaThXeEF3Wi1EVTJYVUlKZHVOaFduUjczTVR2c28yR09BaU1Calc4aThDRFBHcmdNT1FsU3RpaEdpRkVsbktwY2lELTdoZXdPOG0wZlVTRWVpaF94QWR5RHJpWTJyaHFNTGhvOHhrS1EyOGJZUDJwZEJEd2taaDJNaWQ4RkFwMndRU3hJdEZkdHMzS0NsZTc1Y0N3cmNPV19pQjlINUNoUXRoLTA2S0lOSWNrRHdHOGs2MWdudGlQYWc5Y0E?oc=5",
+     "pubDate": "Fri, 01 Jan 2027 11:48:45 GMT",
+     "source": "The Globe and Mail"
     },
     {
      "title": "Red Cat Is Down 7% Today and 72% This Year as Drone Stocks Slide After the Fed Minutes. What Will It Take to Get RCAT Stock Back to $3? - 24/7 Wall St.",
@@ -311,7 +311,7 @@ window.DASHBOARD_DATA = {
     "price": 185.61,
     "changePct": 0.41
    },
-   "relVol": 2.1,
+   "relVol": 2.0,
    "avgVolume": 206997,
    "symbol": "VSEC",
    "name": "VSE Corp",
@@ -392,7 +392,7 @@ window.DASHBOARD_DATA = {
     "price": 11.26,
     "changePct": 0.0
    },
-   "relVol": 1.1,
+   "relVol": 1.0,
    "avgVolume": 2128048,
    "symbol": "UMAC",
    "name": "Unusual Machines",
@@ -652,6 +652,12 @@ window.DASHBOARD_DATA = {
    "marketTime": 1798750973,
    "news": [
     {
+     "title": "HWM Stock Sells Off On SpaceX Foundry News, Then Steadies On Deutsche Bank\u2019s Top-Idea Call - Stocktwits",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMTExb2NuNW5ZY1M3UEhDQmFIclptRVVva0lvenIxSXoySFFobXZBNzV1OWFrcXZ6Mk13TVdsakNLTlRwVExBUWlWSjJ5cUgtNm5aQWtNRWcxZHNoVjVmTUREMnBaRnNwRnFQbnE5ODZmTFNxcVIwMk9vdXlPZEw2MlpXTHhDSGllLTJxV2hhek1RX2tRb09Xb3l4MUEtdXFQamhWMk1LVV9wNnprcjU3U2pzbzNDbGNzcE5qR3FrODA0UDYxQWtKWFdMS2k2VUhjeXM2Sm9Ta3ZCWUFyTVl3UGY2M0dCOWNuOXc?oc=5",
+     "pubDate": "Fri, 01 Jan 2027 04:52:39 GMT",
+     "source": "Stocktwits"
+    },
+    {
      "title": "Howmet Aerospace Inc (48Z.DU) stock price, news, quote and history - Yahoo Finance UK",
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xNTZzSHFWcTR0SWw1aG4yTXdLRGJZWmxwUFp2X2JtbEVVNDQxX2xuSVpqVEZ2TlREQWJZRjhXWFNBaHdnQVU3U3VMTV93MW1SblF4ODRzbWtlV1FqZVM5MmMwVQ?oc=5",
      "pubDate": "Wed, 30 Dec 2026 12:55:17 GMT",
@@ -674,12 +680,6 @@ window.DASHBOARD_DATA = {
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY2treTBaZHRNRFM1Nm8wdW1sckpST1NKd253bDJkZ2JUcXFwX01QOGU2YUh1TTNRVTE5RkdNSWtpeHRXblk2RExqclRKc2pnSVlydS11Z05GY2RVRVYwcnpxVU9rZVYxd2tTT1EwNm1rbjVQMzRsUERHQ1RDeGk4RnRoTG5VQk80VWc2RTQ3NnlWWk1aRkU0bHFxNXMzLWpVQ0E?oc=5",
      "pubDate": "Fri, 11 Dec 2026 08:00:00 GMT",
      "source": "Quantisnow"
-    },
-    {
-     "title": "Howmet's Capital Distribution Strategy: Can It Sustain Higher Payouts? - TradingView",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMk81QTlwaDFRbjJ2SjZWREZjR2pScmZFWkVzckMweG5Ca0lYSDQwcXhyVlVGQTE0dmd2Q1BfT09nZWViWXl1OWg1Y1BzT21CSE1SbGxWcjBFcko2R04tUlpPaXg3ZnpqTWRabmpndkYwVzZwRjJ4NHR3bmhQcjZ0VU53RlFLbzdsX0tHdUtqM2pMRG9XU3ktVktreWJ5QXZFU3pHN2UtaFAxd2NPUUtlTmNCSDltTFVMZWJ3aUt3OFg2dw?oc=5",
-     "pubDate": "Thu, 31 Dec 2026 13:51:00 GMT",
-     "source": "TradingView"
     }
    ]
   },
@@ -1334,7 +1334,7 @@ window.DASHBOARD_DATA = {
     "price": 79.66,
     "changePct": 0.0
    },
-   "relVol": 1.4,
+   "relVol": 1.3,
    "avgVolume": 870411,
    "symbol": "TXT",
    "name": "Textron",
@@ -1634,7 +1634,7 @@ window.DASHBOARD_DATA = {
     "price": 423.08,
     "changePct": 0.0
    },
-   "relVol": 1.4,
+   "relVol": 1.3,
    "avgVolume": 647164,
    "symbol": "AXON",
    "name": "Axon Enterprise",
@@ -1859,7 +1859,7 @@ window.DASHBOARD_DATA = {
     "price": 109.92,
     "changePct": 0.0
    },
-   "relVol": 1.5,
+   "relVol": 1.4,
    "avgVolume": 838442,
    "symbol": "BAH",
    "name": "Booz Allen",
@@ -2009,7 +2009,7 @@ window.DASHBOARD_DATA = {
     "price": 319.66,
     "changePct": 0.0
    },
-   "relVol": 1.3,
+   "relVol": 1.2,
    "avgVolume": 185039,
    "symbol": "HII",
    "name": "Huntington Ingalls",
@@ -2141,7 +2141,7 @@ window.DASHBOARD_DATA = {
     "price": 136.9,
     "changePct": -0.51
    },
-   "relVol": 2.0,
+   "relVol": 1.9,
    "avgVolume": 451580,
    "symbol": "BWXT",
    "name": "BWX Technologies",
@@ -2516,7 +2516,7 @@ window.DASHBOARD_DATA = {
     "price": 207.39,
     "changePct": -0.13
    },
-   "relVol": 1.9,
+   "relVol": 1.8,
    "avgVolume": 1871216,
    "symbol": "RTX",
    "name": "RTX Corp",
@@ -2666,7 +2666,7 @@ window.DASHBOARD_DATA = {
     "price": 54.28,
     "changePct": -1.99
    },
-   "relVol": 1.4,
+   "relVol": 1.3,
    "avgVolume": 499947,
    "symbol": "PSN",
    "name": "Parsons",
@@ -2966,7 +2966,7 @@ window.DASHBOARD_DATA = {
     "price": 273.5,
     "changePct": 0.0
    },
-   "relVol": 2.2,
+   "relVol": 2.1,
    "avgVolume": 373404,
    "symbol": "LHX",
    "name": "L3Harris",
@@ -3285,16 +3285,16 @@ window.DASHBOARD_DATA = {
    "marketTime": 1798750800,
    "news": [
     {
-     "title": "Red Cat Slides 5% as a Shareholder Lawsuit Deadline Nears, Leaving the Drone Maker Down 73% in 2026 - The Globe and Mail",
-     "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPbzlNclpGcjVwbmhZR0VOQlBHOUdtZHRROUNQMHNhZUJmbENFWXNRZ3pENjQtUlU0MW54Mld5TEp5WDQzTmZSZHg4MWhpbkFZcmNpaThXeEF3Wi1EVTJYVUlKZHVOaFduUjczTVR2c28yR09BaU1Calc4aThDRFBHcmdNT1FsU3RpaEdpRkVsbktwY2lELTdoZXdPOG0wZlVTRWVpaF94QWR5RHJpWTJyaHFNTGhvOHhrS1EyOGJZUDJwZEJEd2taaDJNaWQ4RkFwMndRU3hJdEZkdHMzS0NsZTc1Y0N3cmNPV19pQjlINUNoUXRoLTA2S0lOSWNrRHdHOGs2MWdudGlQYWc5Y0E?oc=5",
-     "pubDate": "Fri, 01 Jan 2027 11:48:45 GMT",
-     "source": "The Globe and Mail"
-    },
-    {
      "title": "Robbins LLP Urges RCAT Stockholders Who Lost Money Investing in Red Cat Holdings, Inc. to Contact the Firm for Information About Leading the Class Action - Morningstar",
      "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPSEUxX2oxLWRUZFpzNndmUFNwdjNpRFFVTVlSZW1XMTBOYy1adHJvcGk3S1VuSm5TRDFoUk1Ua3RYYzVUZ2xRV2p0bjFaMzZuaWtibWV1UWhUTExtWTJJUk9uNERGZFM2R3pPcDEtOHN5UThXQy1kelFERmFqdzIzWkItdHdvRVRTcFNkSUVKRUVNWmQ0WDRXZVBWV0FZMDg0UDAyTFBEX0JNNnhMN2QzOFB5RUdwOUNoU2dZMjVrUFNOeGExNklHWV96b2NfZFZSV1loSjU2MnFoNzhPcEtRTEJXaFdENXNBZFJDWjFJT2xxSkd1S1dFZ3RBSlgwd3pJSXI3VEdialAzRUQtSWhoNy1GaXZsWmxJeGg0NGRjVmhHbDV1TzYwcWJBeHpBNFg4UkJoTmtWRQ?oc=5",
      "pubDate": "Thu, 31 Dec 2026 01:37:13 GMT",
      "source": "Morningstar"
+    },
+    {
+     "title": "Red Cat Slides 5% as a Shareholder Lawsuit Deadline Nears, Leaving the Drone Maker Down 73% in 2026 - The Globe and Mail",
+     "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPbzlNclpGcjVwbmhZR0VOQlBHOUdtZHRROUNQMHNhZUJmbENFWXNRZ3pENjQtUlU0MW54Mld5TEp5WDQzTmZSZHg4MWhpbkFZcmNpaThXeEF3Wi1EVTJYVUlKZHVOaFduUjczTVR2c28yR09BaU1Calc4aThDRFBHcmdNT1FsU3RpaEdpRkVsbktwY2lELTdoZXdPOG0wZlVTRWVpaF94QWR5RHJpWTJyaHFNTGhvOHhrS1EyOGJZUDJwZEJEd2taaDJNaWQ4RkFwMndRU3hJdEZkdHMzS0NsZTc1Y0N3cmNPV19pQjlINUNoUXRoLTA2S0lOSWNrRHdHOGs2MWdudGlQYWc5Y0E?oc=5",
+     "pubDate": "Fri, 01 Jan 2027 11:48:45 GMT",
+     "source": "The Globe and Mail"
     },
     {
      "title": "Red Cat Is Down 7% Today and 72% This Year as Drone Stocks Slide After the Fed Minutes. What Will It Take to Get RCAT Stock Back to $3? - 24/7 Wall St.",
@@ -3349,7 +3349,7 @@ window.DASHBOARD_DATA = {
     "price": 185.61,
     "changePct": 0.41
    },
-   "relVol": 2.1,
+   "relVol": 2.0,
    "avgVolume": 206997,
    "symbol": "VSEC",
    "name": "VSE Corp",
@@ -3430,7 +3430,7 @@ window.DASHBOARD_DATA = {
     "price": 11.26,
     "changePct": 0.0
    },
-   "relVol": 1.1,
+   "relVol": 1.0,
    "avgVolume": 2128048,
    "symbol": "UMAC",
    "name": "Unusual Machines",
@@ -3690,6 +3690,12 @@ window.DASHBOARD_DATA = {
    "marketTime": 1798750973,
    "news": [
     {
+     "title": "HWM Stock Sells Off On SpaceX Foundry News, Then Steadies On Deutsche Bank\u2019s Top-Idea Call - Stocktwits",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMTExb2NuNW5ZY1M3UEhDQmFIclptRVVva0lvenIxSXoySFFobXZBNzV1OWFrcXZ6Mk13TVdsakNLTlRwVExBUWlWSjJ5cUgtNm5aQWtNRWcxZHNoVjVmTUREMnBaRnNwRnFQbnE5ODZmTFNxcVIwMk9vdXlPZEw2MlpXTHhDSGllLTJxV2hhek1RX2tRb09Xb3l4MUEtdXFQamhWMk1LVV9wNnprcjU3U2pzbzNDbGNzcE5qR3FrODA0UDYxQWtKWFdMS2k2VUhjeXM2Sm9Ta3ZCWUFyTVl3UGY2M0dCOWNuOXc?oc=5",
+     "pubDate": "Fri, 01 Jan 2027 04:52:39 GMT",
+     "source": "Stocktwits"
+    },
+    {
      "title": "Howmet Aerospace Inc (48Z.DU) stock price, news, quote and history - Yahoo Finance UK",
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xNTZzSHFWcTR0SWw1aG4yTXdLRGJZWmxwUFp2X2JtbEVVNDQxX2xuSVpqVEZ2TlREQWJZRjhXWFNBaHdnQVU3U3VMTV93MW1SblF4ODRzbWtlV1FqZVM5MmMwVQ?oc=5",
      "pubDate": "Wed, 30 Dec 2026 12:55:17 GMT",
@@ -3712,12 +3718,6 @@ window.DASHBOARD_DATA = {
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY2treTBaZHRNRFM1Nm8wdW1sckpST1NKd253bDJkZ2JUcXFwX01QOGU2YUh1TTNRVTE5RkdNSWtpeHRXblk2RExqclRKc2pnSVlydS11Z05GY2RVRVYwcnpxVU9rZVYxd2tTT1EwNm1rbjVQMzRsUERHQ1RDeGk4RnRoTG5VQk80VWc2RTQ3NnlWWk1aRkU0bHFxNXMzLWpVQ0E?oc=5",
      "pubDate": "Fri, 11 Dec 2026 08:00:00 GMT",
      "source": "Quantisnow"
-    },
-    {
-     "title": "Howmet's Capital Distribution Strategy: Can It Sustain Higher Payouts? - TradingView",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMk81QTlwaDFRbjJ2SjZWREZjR2pScmZFWkVzckMweG5Ca0lYSDQwcXhyVlVGQTE0dmd2Q1BfT09nZWViWXl1OWg1Y1BzT21CSE1SbGxWcjBFcko2R04tUlpPaXg3ZnpqTWRabmpndkYwVzZwRjJ4NHR3bmhQcjZ0VU53RlFLbzdsX0tHdUtqM2pMRG9XU3ktVktreWJ5QXZFU3pHN2UtaFAxd2NPUUtlTmNCSDltTFVMZWJ3aUt3OFg2dw?oc=5",
-     "pubDate": "Thu, 31 Dec 2026 13:51:00 GMT",
-     "source": "TradingView"
     }
    ]
   },
@@ -4033,10 +4033,10 @@ window.DASHBOARD_DATA = {
    "source": "Rediff.com"
   },
   {
-   "title": "Global politics and conflicts in 2027: Hopes for peace versus fears of war - Bangladesh Sangbad Sangstha (BSS)",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTZDJZVWpILXUtWmxzU0xIY1c1QkI0V0VuYjdjNzFSLW9XbjI0NmdpYVVXdHF2dUhGRV9ibnU4elhkN3VUd3FuZ0o2OFR0UDVQdlJv?oc=5",
-   "pubDate": "Fri, 01 Jan 2027 04:48:21 GMT",
-   "source": "Bangladesh Sangbad Sangstha (BSS)"
+   "title": "The 6 countries most likely to spark WW3 in 2027 named as horror warning issued - Daily Express",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ISjJnLVAzVW1CY1VKT2RkMVducUNuVUMxVUVFSFFaUHhjTUhhbjhVQmpwWTdkNkt0T3J3VXFzVmFWU2YyUVhIVkMwSmtvbVc5ZF90emUzMUExTS1icDVpTkhDZ1dxaEExM09oLWR4Q202bEpOY0paaGg0OXJJUdIBgwFBVV95cUxNLXZ3a3k1WTFUNjlMLVFXVi1LbTFzVjNYVHAxREJpWnBlUzhSUzVEb1RfLVdUS2luQ0NYZ3lVdTYtbmJINmc3YVc2ZjJoSTJULWVqZThhaFp1YmIxVTlINW1DaGdpTXowOUtWUFQ5RFVIM3ppa0laTEVEQXJNWkVPQU1COA?oc=5",
+   "pubDate": "Fri, 01 Jan 2027 10:42:00 GMT",
+   "source": "Daily Express"
   }
  ],
  "mna": [
@@ -4257,16 +4257,16 @@ window.DASHBOARD_DATA = {
    "source": "TheStreet"
   },
   {
-   "title": "\u2018Tis the season: USS Rafael Peralta sailor asks Trump for more missiles in Christmas call - Military Times",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVXA4aFJYeWliMWNOMDYteml1dU1qT1E1VnJnM2pnS3kydVhxcGh5TmIzTU9VeHFVb0swX2M2eXFaSUVhR3BBYmJLUVc0RGo4WWhmV0c2OG1TYWFyV05neHUtU3p1TVh1eEx3N3lHNldxV3BmaWhiY21TOGdRYmN2N04tTkZwU0FDY0pBRGpjN1pFVU1iRVZXczc2aEhuYWZBNW13RGUzcHpJWlNCdkgzN2ZYNDRFTlQ5cE1VMzk1Und2UEdhNFRGR2hCRXM3MXdNMUdXeWZjdFhoR2p5QWZVVnVB?oc=5",
-   "pubDate": "Wed, 30 Dec 2026 15:44:06 GMT",
-   "source": "Military Times"
-  },
-  {
    "title": "SpaceX Awarded $2 Billion Contract from DoD a Week Before Elon Musk Was Made Director of Military Project - Yahoo",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOazVFOTFtUHA1ZXNCbmFzbTQ3Rndtd1ByOG9rZ3FZRHRfMVR6X01YY2pmS1VHYXpHRkoyRkJCckxWQ3k0dFFReEFvOEF6Mm4yNWw4TE9WX1hwMUpNN3kxRXhWWDZ5Vm0xVUVnRVVlLTNIRDE4TEZHRXl6cjhPSDY4M2pBOXFfd1RZVmh6enNwZjhyY09yNVREWg?oc=5",
    "pubDate": "Thu, 31 Dec 2026 19:43:37 GMT",
    "source": "Yahoo"
+  },
+  {
+   "title": "\u2018Tis the season: USS Rafael Peralta sailor asks Trump for more missiles in Christmas call - Military Times",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVXA4aFJYeWliMWNOMDYteml1dU1qT1E1VnJnM2pnS3kydVhxcGh5TmIzTU9VeHFVb0swX2M2eXFaSUVhR3BBYmJLUVc0RGo4WWhmV0c2OG1TYWFyV05neHUtU3p1TVh1eEx3N3lHNldxV3BmaWhiY21TOGdRYmN2N04tTkZwU0FDY0pBRGpjN1pFVU1iRVZXczc2aEhuYWZBNW13RGUzcHpJWlNCdkgzN2ZYNDRFTlQ5cE1VMzk1Und2UEdhNFRGR2hCRXM3MXdNMUdXeWZjdFhoR2p5QWZVVnVB?oc=5",
+   "pubDate": "Wed, 30 Dec 2026 15:44:06 GMT",
+   "source": "Military Times"
   },
   {
    "title": "U.S. Army sets up $150M for WWII-era ammunition plant in Virginia - The Defence Blog",
